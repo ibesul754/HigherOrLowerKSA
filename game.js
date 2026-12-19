@@ -1,0 +1,243 @@
+'use strict';
+const $ = s => document.querySelector(s);
+const all = s => [...document.querySelectorAll(s)];
+const icons = {
+  left:'M20 12H4m7-7-7 7 7 7', up:'M12 21V3m-7 7 7-7 7 7',down:'M12 3v18m-7-7 7 7 7-7',
+  gear:'M9 3l1-1h4l1 3 2 1 3-.5 2 4-2 2v2l2 2-2 4-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-4 2-2v-2l-2-2 2-4 3 .5 2-1z M16 12a4 4 0 1 0-8 0 4 4 0 0 0 8 0',
+  home:'M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9',
+  again:'M4 10a8 8 0 1 1 1 7M4 4v6h6',
+  share:'M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2',
+  moon:'M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+  sound:'M3 9h4l5-5v16l-5-5H3zM16 9q3 3 0 6m3-9q6 6 0 12',
+  mute:'M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6',
+  cars:'M3 17V9l3-5h12l3 5v8H3zm0-8h18M6 13h2m8 0h2M5 17v3m14-3v3',
+  tv:'M2 6h20v14H2zM8 2l4 4 4-4M10 10l5 3-5 3z',
+  football:'M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M12 7l5 4-2 5H9l-2-5zM12 7V2m5 9 5-1m-7 6 3 4M9 16l-3 4m1-9-5-1',
+  history:'M3 21V4h3v3h3V4h6v3h3V4h3v17H3zm6 0v-6a3 3 0 0 1 6 0v6'
+};
+function icon(name){
+  return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[name]+'"/></svg>';
+}
+all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
+const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات'};
+const metrics={event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
+const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
+const prefs={mode:'mix',category:'tv',difficulty:'normal',dark:false,mute:false,bests:{}};
+try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
+function save(){try{localStorage.setItem('ksa-game-v1',JSON.stringify(prefs))}catch{}}
+const mode=()=>prefs.mode==='mix'?'mix':prefs.category;
+function toggle(id,label,name){
+  const b=$(id);
+  b.title=label;
+  b.setAttribute('aria-label',label);
+  b.innerHTML=icon(name);
+}
+function settings(){
+  document.documentElement.classList.toggle('dark',prefs.dark);
+  toggle('#theme',prefs.dark?'الوضع الفاتح':'الوضع الداكن',prefs.dark?'sun':'moon');
+  toggle('#sound',prefs.mute?'تشغيل الصوت':'كتم الصوت',prefs.mute?'mute':'sound');
+  $('[data-key=category]').hidden=prefs.mode==='mix';
+  all('[data-key] button').forEach(b=>b.setAttribute('aria-pressed',prefs[b.parentElement.dataset.key]===b.value));
+  $('#active').textContent=categories[mode()]+'   •   '+levels[prefs.difficulty];
+}
+settings();
+all('[data-key] button').forEach(b=>b.onclick=()=>{
+  prefs[b.parentElement.dataset.key]=b.value;
+  settings(); save();
+});
+for(const [id,key] of [['theme','dark'],['sound','mute']]){
+  $('#'+id).onclick=()=>{prefs[key]=!prefs[key];settings();save()};
+}
+$('#options').onclick=()=>$('#settings').showModal();
+$('#about').onclick=()=>$('#info').showModal();
+all('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+all('dialog').forEach(d=>d.onclick=e=>{
+  const r=d.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();
+});
+let context;
+function tone(frequency,duration=.07,delay=0){
+  if(prefs.mute||!window.AudioContext)return;
+  try{
+    context??=new AudioContext();
+    if(context.state==='suspended')context.resume();
+    const oscillator=context.createOscillator(), volume=context.createGain();
+    const t=context.currentTime+delay;
+    oscillator.frequency.value=frequency;
+    volume.gain.setValueAtTime(.001,t);
+    volume.gain.exponentialRampToValueAtTime(.065,t+.009);
+    volume.gain.exponentialRampToValueAtTime(.001,t+duration);
+    oscillator.connect(volume).connect(context.destination);
+    oscillator.start(t);oscillator.stop(t+duration);
+  }catch{}
+}
+document.addEventListener('click',e=>{if(e.target.closest('button'))tone(390)},true);
+
+// Each unordered pair is a question. The same decks survive restarts and mode changes.
+const decks=[],pick=list=>list[Math.floor(Math.random()*list.length)];
+let previous=[];
+function prepare(rows){
+  const groups=new Map(),ids=new Set();
+  for(const row of rows){
+    if(ids.has(row.id)||!Number.isFinite(row.value)||!metrics[row.metricGroup]||!categories[row.category])throw Error('Invalid item');
+    ids.add(row.id);
+    const key=JSON.stringify([row.category,row.metricGroup,row.displayUnit]);
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push(row);
+  }
+  for(const items of groups.values()){
+    if(items.length<2)continue;
+    const pairs=[];
+    items.forEach((a,i)=>items.slice(i+1).forEach(b=>pairs.push({a,b,gap:Math.abs(a.value-b.value)})));
+    pairs.sort((x,y)=>x.gap-y.gap);
+    decks.push({category:items[0].category,pairs,queues:{}});
+  }
+}
+// Schedule the full set before showing it. Retry a stranded tail without
+// exposing a duplicate question to the player.
+function schedule(deck){
+  const sorted=deck.pairs;
+  const size=Math.ceil(sorted.length*.4);
+  const stock=prefs.difficulty==='hard'?sorted.slice(0,size):
+              prefs.difficulty==='easy'?sorted.slice(-size):sorted;
+  for(let attempt=0;attempt<50;attempt++){
+    const pool=[...stock],queue=[];
+    let last=previous;
+    while(pool.length){
+      const valid=pool.filter(p=>!last.includes(p.a)&&!last.includes(p.b));
+      if(!valid.length)break;
+      const pair=pick(valid);
+      queue.push(pair);
+      pool.splice(pool.indexOf(pair),1);
+      last=[pair.a,pair.b];
+    }
+    if(!pool.length)return queue;
+  }
+  // Smaller custom groups may not admit a full ordering.
+  if(stock!==sorted){
+    const full={pairs:sorted};
+    return unrestricted(full);
+  }
+  return unrestricted(deck);
+}
+function unrestricted(deck){
+  return deck.pairs.filter(p=>!previous.includes(p.a)&&!previous.includes(p.b)).slice(0,1);
+}
+function draw(){
+  const category=mode()==='mix'?pick([...new Set(decks.map(d=>d.category))]):mode();
+  const deck=pick(decks.filter(d=>d.category===category));
+  const key=prefs.difficulty;
+  let queue=deck.queues[key];
+  if(!queue?.length)queue=deck.queues[key]=schedule(deck);
+  // A different difficulty may have used the next card in this deck.
+  const index=queue.findIndex(p=>!previous.includes(p.a)&&!previous.includes(p.b));
+  const pair=index<0?unrestricted(deck)[0]:queue.splice(index,1)[0];
+  previous=Math.random()<.5?[pair.a,pair.b]:[pair.b,pair.a];
+  return previous;
+}
+let phase='home',score=0,reference,target,win,timer,frame,toastTimer;
+const best=()=>prefs.bests[mode()]||0;
+function screen(name){
+  clearTimeout(timer);cancelAnimationFrame(frame);
+  all('section').forEach(s=>s.hidden=s.id!==name);
+  $('#options').hidden=name!=='home';
+  $('#toast').textContent='';
+  phase=name;
+}
+function number(el,value,item){
+  el.textContent=value+' ';
+  const unit=document.createElement('span');
+  unit.textContent=item.displayUnit==='مواسم'&&value>10?'موسمًا':item.displayUnit;
+  el.append(unit);
+}
+function round(){
+  screen('play');
+  [reference,target]=draw();
+  $('#score').textContent=score;
+  $('#best').textContent=best();
+  $('#question').textContent=metrics[target.metricGroup]+(target.displayUnit==='م'?' (ميلادي)':'')+' — أعلى أو أقل؟';
+  $('#vs').className='';
+  $('#vs').textContent='ضد';
+  all('article').forEach((card,index)=>{
+    const item=index?target:reference;
+    card.className=item.category;
+    card.innerHTML='<small>'+icon(item.category)+categories[item.category]+'</small><h3></h3><p></p><div class="number">؟</div>';
+    card.querySelector('h3').textContent=item.title;
+    card.querySelector('p').textContent=item.subtitle;
+    if(!index)return number(card.lastChild,item.value,item);
+    card.insertAdjacentHTML('beforeend','<div class="actions"><button id="up">'+icon('up')+'أعلى</button><button id="down">'+icon('down')+'أقل</button></div>');
+    $('#up').onclick=()=>answer(1);
+    $('#down').onclick=()=>answer(-1);
+  });
+  const cards=$('.cards');
+  cards.classList.remove('enter');void cards.offsetWidth;cards.classList.add('enter');
+}
+function answer(direction){
+  if(phase!=='play')return;
+  phase='count';
+  win=(target.value-reference.value)*direction>=0;
+  $('.actions').style.visibility='hidden';
+  const el=$('article+article .number'),start=performance.now();
+  function tick(now){
+    const t=matchMedia('(prefers-reduced-motion:reduce)').matches?1:Math.min(1,Math.max(0,(now-start)/600));
+    number(el,Math.round(target.value*(1-(1-t)**3)),target);
+    if(t<1)frame=requestAnimationFrame(tick);
+    else reveal();
+  }
+  frame=requestAnimationFrame(tick);
+}
+function reveal(){
+  phase='revealed';
+  if(win){
+    tone(544,.15);tone(816,.2,.09);
+    score++;
+    prefs.bests[mode()]=Math.max(score,best());save();
+    $('#score').textContent=score;$('#best').textContent=best();
+  }else{tone(260,.16);tone(175,.25,.1)}
+  $('#vs').className=win?'win':'loss';
+  $('#vs').textContent=win?'✓':'×';
+  $('.actions').outerHTML='<div class="note" aria-live="polite"></div><button id="next">التالي</button>';
+  $('.note').textContent=(target.value===reference.value?'تعادل! ':'')+target.note;
+  $('#next').onclick=next;
+  timer=setTimeout(next,1250);
+}
+function next(){
+  if(phase!=='revealed')return;
+  if(win)return round();
+  screen('end');
+  $('#result').textContent=score;
+  $('#record').textContent='أفضل سلسلة لك في '+categories[mode()]+' • '+best();
+  $('#quip').textContent=score===0?'نعتبرها تسخين؟':score<=3?'بداية طيبة، باقي نضبط الحدس!':score<=7?'قربت تصير مرجع العائلة!':'وش هالذاكرة؟ مخبّي موسوعة؟';
+  $('#copy').hidden=true;
+}
+$('#start').onclick=$('#again').onclick=()=>{score=0;round()};
+all('[data-home]').forEach(b=>b.onclick=()=>screen('home'));
+$('#share').onclick=async()=>{
+  const message='جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+location.origin+location.pathname;
+  try{await navigator.clipboard.writeText(message)}
+  catch{
+    const box=$('#copy');box.value=message;box.hidden=false;box.select();
+    if(!document.execCommand('copy'))return;
+    box.hidden=true;
+  }
+  clearTimeout(toastTimer);$('#toast').textContent='تم النسخ!';
+  toastTimer=setTimeout(()=>$('#toast').textContent='',1800);
+};
+document.addEventListener('keydown',e=>{
+  if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||$('dialog[open]')||e.target.matches('textarea'))return;
+  let action;
+  if(phase==='play'){
+    if(['ArrowUp','KeyW'].includes(e.code))action=$('#up');
+    if(['ArrowDown','KeyS'].includes(e.code))action=$('#down');
+  }
+  if(['Enter','Space'].includes(e.code)){
+    if(e.target.matches('button:focus-visible') && !e.target.matches('#sound,#theme'))return;
+    action=phase==='revealed'?$('#next'):phase==='end'?$('#again'):null;
+  }
+  if(action){e.preventDefault();action.click()}
+});
+fetch('./data.json').then(r=>r.json()).then(rows=>{
+  prepare(rows);
+  $('#start').disabled=false;
+}).catch(()=>{$('#active').textContent='تعذّر تحميل الأسئلة. افتح اللعبة عبر خادم ويب.'});
