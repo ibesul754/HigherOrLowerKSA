@@ -65,8 +65,9 @@
     "displayUnit": "م",
     "note": "يجمعه بالتعاون ديربي بريدة.",
     "source": "https://www.wikidata.org/wiki/Q2986998",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club5.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/Saleh-Alshikh/Saudi_Pro_League_teams_2023_2024/HEAD/Alraed_0.png"
   },
   {
     "id": "club6",
@@ -568,8 +569,9 @@
     "displayUnit": "مواسم",
     "note": "انتهى عرضه عام 2004.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Friends",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons1.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/dikshachauhan008/Friends/HEAD/images/Friends_logo.svg.png"
   },
   {
     "id": "seasons2",
@@ -581,8 +583,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في ألباكركي.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Breaking Bad",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons2.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/MariaSJ/breaking-bad-characters-website/HEAD/docs/assets/images/breaking-bad.png"
   },
   {
     "id": "seasons3",
@@ -594,8 +597,9 @@
     "displayUnit": "مواسم",
     "note": "صُوّر بأسلوب وثائقي ساخر.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · The Office (U.S.)",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons3.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/PurabiMili/Dunderfam/HEAD/officelogo.png"
   },
   {
     "id": "seasons4",
@@ -607,8 +611,9 @@
     "displayUnit": "مواسم",
     "note": "يدور حول عالم الإعلان في نيويورك.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Mad Men",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons4.svg",
+    "imageType": "logo",
+    "illustration": "briefcase tie"
   },
   {
     "id": "seasons5",
@@ -620,8 +625,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداث المسلسل الأصلي في ميامي.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Dexter",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons5.svg",
+    "imageType": "logo",
+    "illustration": "fingerprint droplet"
   },
   {
     "id": "seasons6",
@@ -633,8 +639,9 @@
     "displayUnit": "مواسم",
     "note": "تلاه مسلسل المؤسس عثمان.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Resurrection: Ertugrul",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons6.svg",
+    "imageType": "logo",
+    "illustration": "swords horse"
   },
   {
     "id": "seasons7",
@@ -646,8 +653,9 @@
     "displayUnit": "مواسم",
     "note": "مقتبس من مسلسل بريطاني.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · House of Cards",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons7.svg",
+    "imageType": "logo",
+    "illustration": "cards building-bank"
   },
   {
     "id": "seasons8",
@@ -659,8 +667,9 @@
     "displayUnit": "مواسم",
     "note": "شخصية فريزر ظهرت أولًا في تشيرز.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Frasier",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons8.svg",
+    "imageType": "logo",
+    "illustration": "microphone armchair"
   },
   {
     "id": "seasons9",
@@ -672,8 +681,9 @@
     "displayUnit": "مواسم",
     "note": "تبدأ القصة مع المحقق جيم غوردون.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gotham",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons9.svg",
+    "imageType": "logo",
+    "illustration": "building-skyscraper moon"
   },
   {
     "id": "seasons10",
@@ -685,8 +695,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في لوس أنجلوس.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · New Girl",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons10.svg",
+    "imageType": "logo",
+    "illustration": "sofa key"
   },
   {
     "id": "premiere1",
@@ -698,8 +709,9 @@
     "displayUnit": "م",
     "note": "من بطولة ناصر القصبي وعبدالله السدحان.",
     "source": "مرجع للمراجعة · السينما.كوم، طاش ما طاش ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere1.svg",
+    "imageType": "logo",
+    "illustration": "masks-theater device-tv"
   },
   {
     "id": "premiere2",
@@ -711,8 +723,9 @@
     "displayUnit": "م",
     "note": "أدّى ناصر القصبي شخصية دوخي.",
     "source": "مرجع للمراجعة · السينما.كوم، مخرج 7",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere2.svg",
+    "imageType": "logo",
+    "illustration": "road-sign car"
   },
   {
     "id": "premiere3",
@@ -724,8 +737,9 @@
     "displayUnit": "م",
     "note": "عُرض أول مواسمه في رمضان.",
     "source": "مرجع للمراجعة · السينما.كوم، سيلفي ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere3.svg",
+    "imageType": "logo",
+    "illustration": "camera-selfie sparkles"
   },
   {
     "id": "premiere4",
@@ -737,8 +751,9 @@
     "displayUnit": "م",
     "note": "تبدأ حكايته في الرياض في السبعينيات.",
     "source": "مرجع للمراجعة · السينما.كوم، العاصوف ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere4.svg",
+    "imageType": "logo",
+    "illustration": "wind building-community"
   },
   {
     "id": "premiere5",
@@ -750,8 +765,9 @@
     "displayUnit": "م",
     "note": "أدى يعقوب الفرحان دور البطولة.",
     "source": "مرجع للمراجعة · السينما.كوم، رشاش",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere5.svg",
+    "imageType": "logo",
+    "illustration": "road car"
   },
   {
     "id": "premiere6",
@@ -763,8 +779,9 @@
     "displayUnit": "م",
     "note": "تدور أحداثه في حارة الضبع.",
     "source": "مرجع للمراجعة · السينما.كوم، باب الحارة ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere6.svg",
+    "imageType": "logo",
+    "illustration": "door key"
   },
   {
     "id": "premiere7",
@@ -776,8 +793,9 @@
     "displayUnit": "م",
     "note": "جمع أيمن زيدان ونورمان أسعد.",
     "source": "مرجع للمراجعة · السينما.كوم، يوميات جميل وهناء",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere7.svg",
+    "imageType": "logo",
+    "illustration": "heart coffee"
   },
   {
     "id": "premiere8",
@@ -789,8 +807,9 @@
     "displayUnit": "م",
     "note": "من بطولة عبدالحسين عبدالرضا وسعد الفرج.",
     "source": "مرجع للمراجعة · السينما.كوم، درب الزلق",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere8.svg",
+    "imageType": "logo",
+    "illustration": "sailboat fish"
   },
   {
     "id": "premiere9",
@@ -802,8 +821,9 @@
     "displayUnit": "م",
     "note": "كتب المسلسل أسامة أنور عكاشة.",
     "source": "مرجع للمراجعة · السينما.كوم، ليالي الحلمية ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere9.svg",
+    "imageType": "logo",
+    "illustration": "moon building-arch"
   },
   {
     "id": "premiere10",
@@ -815,8 +835,9 @@
     "displayUnit": "م",
     "note": "تدور أحداثه في قرية المزاريطة.",
     "source": "مرجع للمراجعة · السينما.كوم، الكبير أوي ج1",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere10.svg",
+    "imageType": "logo",
+    "illustration": "moustache tractor"
   },
   {
     "id": "event1",
@@ -828,8 +849,9 @@
     "displayUnit": "م",
     "note": "بدأ عهد الإمام محمد بن سعود.",
     "source": "مرجع للمراجعة · يوم التأسيس، قصة التأسيس",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event1.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/layan-ms/Discover-the-Kingdom/HEAD/diriyah-at-turaif-2.jpg"
   },
   {
     "id": "event2",
@@ -841,8 +863,9 @@
     "displayUnit": "م",
     "note": "أسسها الإمام تركي بن عبدالله.",
     "source": "مرجع للمراجعة · سعوديبيديا، الدولة السعودية الثانية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event2.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/aliharery/saudi_founding_day_300/HEAD/images/diriyah.jpg"
   },
   {
     "id": "event3",
@@ -854,8 +877,9 @@
     "displayUnit": "م",
     "note": "ارتبط الحدث بقصر المصمك.",
     "source": "مرجع للمراجعة · سعوديبيديا، استرداد الرياض",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event3.svg",
+    "imageType": "logo",
+    "illustration": "building-fortress key"
   },
   {
     "id": "event4",
@@ -867,8 +891,9 @@
     "displayUnit": "م",
     "note": "يوافق اليوم الوطني 23 سبتمبر.",
     "source": "مرجع للمراجعة · سعوديبيديا، اليوم الوطني السعودي",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event4.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/RaghadRashid/saudiday94/HEAD/king-abdulaziz.jpg"
   },
   {
     "id": "event5",
@@ -880,8 +905,9 @@
     "displayUnit": "م",
     "note": "تحقق الاكتشاف في بئر الدمام رقم 7.",
     "source": "مرجع للمراجعة · أرامكو، تاريخنا",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event5.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/MisbahAbdullMohsen/Khuta-Interactive-Saudi-Arabian-History-/HEAD/assets/2.jpg"
   },
   {
     "id": "event6",
@@ -893,8 +919,9 @@
     "displayUnit": "م",
     "note": "كانت المملكة من الدول المؤسسة.",
     "source": "مرجع للمراجعة · الأمم المتحدة، الدول الأعضاء",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event6.svg",
+    "imageType": "logo",
+    "illustration": "world users-group"
   },
   {
     "id": "event7",
@@ -906,8 +933,9 @@
     "displayUnit": "م",
     "note": "أول جامعة في المملكة.",
     "source": "مرجع للمراجعة · جامعة الملك سعود، نشأة الجامعة",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event7.svg",
+    "imageType": "logo",
+    "illustration": "school books"
   },
   {
     "id": "event8",
@@ -919,8 +947,9 @@
     "displayUnit": "م",
     "note": "شاركت السعودية في تأسيسها ببغداد.",
     "source": "مرجع للمراجعة · أوبك، موجز تاريخ المنظمة",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event8.svg",
+    "imageType": "logo",
+    "illustration": "droplet world"
   },
   {
     "id": "event9",
@@ -932,8 +961,9 @@
     "displayUnit": "م",
     "note": "بدأ الإرسال بالأبيض والأسود.",
     "source": "مرجع للمراجعة · سعوديبيديا، التلفزيون السعودي",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event9.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/picons/picons/HEAD/build-source/logos/saudi1.default.png"
   },
   {
     "id": "event10",
@@ -945,8 +975,9 @@
     "displayUnit": "م",
     "note": "طار سلطان بن سلمان على متن ديسكفري.",
     "source": "مرجع للمراجعة · ناسا، STS-51G",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event10.svg",
+    "imageType": "logo",
+    "illustration": "rocket planet"
   },
   {
     "id": "event11",
@@ -958,8 +989,9 @@
     "displayUnit": "م",
     "note": "يربط الجسر السعودية بالبحرين.",
     "source": "مرجع للمراجعة · المؤسسة العامة لجسر الملك فهد، عن الجسر",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event11.svg",
+    "imageType": "logo",
+    "illustration": "building-bridge road"
   },
   {
     "id": "event12",
@@ -971,8 +1003,9 @@
     "displayUnit": "م",
     "note": "يقع في مركز الملك عبدالعزيز التاريخي.",
     "source": "مرجع للمراجعة · هيئة المتاحف، المتحف الوطني السعودي",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event12.png",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/hadeel-alanazi/discover-riyadh/HEAD/Eng/img/ksa-national-museum.png"
   },
   {
     "id": "event13",
@@ -984,8 +1017,9 @@
     "displayUnit": "م",
     "note": "أول موقع سعودي في قائمة التراث العالمي.",
     "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1293",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event13.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/layan-ms/Discover-the-Kingdom/HEAD/hegra-madain-salih-alula-1.jpg"
   },
   {
     "id": "event14",
@@ -997,8 +1031,9 @@
     "displayUnit": "م",
     "note": "يتميّز الحي بعمارته النجدية.",
     "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1329",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event14.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/layan-ms/Discover-the-Kingdom/HEAD/diriyah-at-turaif-1.jpg"
   },
   {
     "id": "event15",
@@ -1010,8 +1045,9 @@
     "displayUnit": "م",
     "note": "تشتهر ببيوتها ذات الرواشين الخشبية.",
     "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1361",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event15.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/layan-ms/Discover-the-Kingdom/HEAD/al-balad-historic-jeddah-2.jpg"
   },
   {
     "id": "event16",
@@ -1023,8 +1059,9 @@
     "displayUnit": "م",
     "note": "أُعلنت الرؤية في شهر أبريل.",
     "source": "مرجع للمراجعة · رؤية السعودية 2030، قصة الرؤية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event16.jpg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/MisbahAbdullMohsen/Khuta-Interactive-Saudi-Arabian-History-/HEAD/assets/10_detail.jpg"
   },
   {
     "id": "event17",
@@ -1036,8 +1073,9 @@
     "displayUnit": "م",
     "note": "أُعلن المشروع في مبادرة مستقبل الاستثمار.",
     "source": "مرجع للمراجعة · صندوق الاستثمارات العامة، نيوم",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event17.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/MohamedAshraf4653/MFCCO-SA.com/HEAD/web-con/images/Neom-Logo-Vector.svg--280x300.png"
   },
   {
     "id": "event18",
@@ -1049,8 +1087,9 @@
     "displayUnit": "م",
     "note": "يربط مكة المكرمة بالمدينة المنورة.",
     "source": "مرجع للمراجعة · وكالة الأنباء السعودية، تدشين قطار الحرمين",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event18.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/NorahAlShaikhMubarak/Haramain-High-Speed-Rail/HEAD/Haramain%20High%20Speed%20Rail/Haramain%20High%20Speed%20Rail/img/logo1.png"
   },
   {
     "id": "event19",
@@ -1062,8 +1101,9 @@
     "displayUnit": "م",
     "note": "عُقدت القمة افتراضيًا في نوفمبر.",
     "source": "مرجع للمراجعة · مجموعة العشرين، قمة الرياض",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event19.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/MisbahAbdullMohsen/Khuta-Interactive-Saudi-Arabian-History-/HEAD/assets/16_detail.jpg"
   },
   {
     "id": "event20",
@@ -1075,8 +1115,9 @@
     "displayUnit": "م",
     "note": "تضم الشبكة ستة مسارات.",
     "source": "مرجع للمراجعة · الهيئة الملكية لمدينة الرياض، قطار الرياض",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event20.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/sh-alharbi/Riyadh-Metro-Website-/HEAD/Riyadh_Metro_Logo.svg.png"
   },
   {
     "id": "club21",
@@ -1088,8 +1129,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في جدة.",
     "source": "https://www.wikidata.org/wiki/Q722557",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club21.svg",
+    "imageType": "logo",
+    "illustration": "anchor ball-football"
   },
   {
     "id": "club22",
@@ -1101,8 +1143,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في المدينة المنورة.",
     "source": "https://www.wikidata.org/wiki/Q2027736",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club22.svg",
+    "imageType": "logo",
+    "illustration": "mountain ball-football"
   },
   {
     "id": "club23",
@@ -1114,8 +1157,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في مكة المكرمة.",
     "source": "https://www.wikidata.org/wiki/Q812713",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club23.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/Saleh-Alshikh/Saudi_Pro_League_teams_2023_2024/HEAD/z6vh1qlr.png"
   },
   {
     "id": "club24",
@@ -1141,8 +1185,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في الهفوف.",
     "source": "https://www.wikidata.org/wiki/Q2359560",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club25.svg",
+    "imageType": "logo",
+    "illustration": "tree ball-football"
   },
   {
     "id": "club26",
@@ -1280,8 +1325,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في صفوى.",
     "source": "https://www.wikidata.org/wiki/Q7272740",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/club35.svg",
+    "imageType": "logo",
+    "illustration": "ripple ball-football"
   },
   {
     "id": "launch21",
@@ -1503,8 +1549,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في بلدة ميستيك فولز.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · The Vampire Diaries",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons11.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/Chaithyaaiyappa/Vampire-Diaries-website-/HEAD/TVD_cast.jpg"
   },
   {
     "id": "seasons12",
@@ -1516,8 +1563,9 @@
     "displayUnit": "مواسم",
     "note": "يجمع شخصيات من حكايات شعبية مختلفة.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Once Upon a Time",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons12.svg",
+    "imageType": "logo",
+    "illustration": "book wand"
   },
   {
     "id": "seasons13",
@@ -1529,8 +1577,9 @@
     "displayUnit": "مواسم",
     "note": "تبدأ القصة بآلة تتوقع الجرائم.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Person of Interest",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons13.svg",
+    "imageType": "logo",
+    "illustration": "device-cctv eye"
   },
   {
     "id": "seasons14",
@@ -1542,8 +1591,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداث النسخة الأصلية في نيويورك.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gossip Girl",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons14.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/tehfedaykin/GossipGirlNG/HEAD/src/assets/img/logo.png"
   },
   {
     "id": "seasons15",
@@ -1555,8 +1605,9 @@
     "displayUnit": "مواسم",
     "note": "تدور الحكاية حول لوريلاي وابنتها روري.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gilmore Girls",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons15.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/smashlee011/gilmore-girls-countdown/HEAD/img/GilmoreGirlsLogo.png"
   },
   {
     "id": "seasons16",
@@ -1568,8 +1619,9 @@
     "displayUnit": "مواسم",
     "note": "تقود السفينة الكابتن جانواي.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Star Trek: Voyager",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons16.svg",
+    "imageType": "logo",
+    "illustration": "ufo galaxy"
   },
   {
     "id": "seasons17",
@@ -1581,8 +1633,9 @@
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في ولاية ويسكونسن.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · That '70s Show",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons17.svg",
+    "imageType": "logo",
+    "illustration": "vinyl flower"
   },
   {
     "id": "seasons18",
@@ -1594,8 +1647,9 @@
     "displayUnit": "مواسم",
     "note": "تلعب كيري واشنطن دور أوليفيا بوب.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Scandal",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons18.svg",
+    "imageType": "logo",
+    "illustration": "building-bank files"
   },
   {
     "id": "seasons19",
@@ -1607,8 +1661,9 @@
     "displayUnit": "مواسم",
     "note": "يتابع ناديًا للغناء في مدرسة ثانوية.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Glee",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons19.svg",
+    "imageType": "logo",
+    "illustration": "microphone music"
   },
   {
     "id": "seasons20",
@@ -1620,8 +1675,9 @@
     "displayUnit": "مواسم",
     "note": "من شخصياته الطبيب فريزر كرين.",
     "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Cheers",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/seasons20.svg",
+    "imageType": "logo",
+    "illustration": "armchair bell"
   },
   {
     "id": "premiere11",
@@ -1633,8 +1689,9 @@
     "displayUnit": "م",
     "note": "أدّت حياة الفهد دور قماشة.",
     "source": "مرجع للمراجعة · السينما.كوم، خالتي قماشة",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere11.svg",
+    "imageType": "logo",
+    "illustration": "home eye"
   },
   {
     "id": "premiere12",
@@ -1646,8 +1703,9 @@
     "displayUnit": "م",
     "note": "يجسّد نور الشريف شخصية عبدالغفور البرعي.",
     "source": "مرجع للمراجعة · السينما.كوم، لن أعيش في جلباب أبي",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere12.svg",
+    "imageType": "logo",
+    "illustration": "needle-thread building-store"
   },
   {
     "id": "premiere13",
@@ -1659,8 +1717,9 @@
     "displayUnit": "م",
     "note": "كتب المسلسل مصطفى محرم.",
     "source": "مرجع للمراجعة · السينما.كوم، عائلة الحاج متولي",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere13.svg",
+    "imageType": "logo",
+    "illustration": "building-store users"
   },
   {
     "id": "premiere14",
@@ -1672,8 +1731,9 @@
     "displayUnit": "م",
     "note": "من شخصياته مفرح ومناحي.",
     "source": "مرجع للمراجعة · السينما.كوم، بيني وبينك",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere14.svg",
+    "imageType": "logo",
+    "illustration": "car map"
   },
   {
     "id": "premiere15",
@@ -1685,8 +1745,9 @@
     "displayUnit": "م",
     "note": "مقتبس من روايات أحمد خالد توفيق.",
     "source": "مرجع للمراجعة · السينما.كوم، ما وراء الطبيعة",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/premiere15.svg",
+    "imageType": "logo",
+    "illustration": "eye moon-stars"
   },
   {
     "id": "event21",
@@ -1698,8 +1759,9 @@
     "displayUnit": "م",
     "note": "حضَر الملك عبدالعزيز مراسم شحن الناقلة.",
     "source": "مرجع للمراجعة · أرامكو، تصدير أول شحنة نفط",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event21.svg",
+    "imageType": "logo",
+    "illustration": "ship droplet"
   },
   {
     "id": "event22",
@@ -1711,8 +1773,9 @@
     "displayUnit": "م",
     "note": "بدأت بطائرة من طراز دي سي 3.",
     "source": "مرجع للمراجعة · الخطوط السعودية، انطلاق الخطوط السعودية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event22.svg",
+    "imageType": "logo",
+    "illustration": "plane-departure cloud"
   },
   {
     "id": "event23",
@@ -1724,8 +1787,9 @@
     "displayUnit": "م",
     "note": "اسمها اليوم البنك المركزي السعودي.",
     "source": "مرجع للمراجعة · البنك المركزي السعودي، تأسيس مؤسسة النقد",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event23.svg",
+    "imageType": "logo",
+    "illustration": "building-bank coin"
   },
   {
     "id": "event24",
@@ -1737,8 +1801,9 @@
     "displayUnit": "م",
     "note": "كان الملك فهد أول وزير للمعارف.",
     "source": "مرجع للمراجعة · وزارة التعليم، إنشاء وزارة المعارف",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event24.svg",
+    "imageType": "logo",
+    "illustration": "book pencil"
   },
   {
     "id": "event25",
@@ -1750,8 +1815,9 @@
     "displayUnit": "م",
     "note": "أصبحت جامعة الملك فهد للبترول والمعادن.",
     "source": "مرجع للمراجعة · جامعة الملك فهد للبترول والمعادن، إنشاء كلية البترول والمعادن",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event25.svg",
+    "imageType": "logo",
+    "illustration": "school droplet"
   },
   {
     "id": "event26",
@@ -1763,8 +1829,9 @@
     "displayUnit": "م",
     "note": "تولت تطوير المدينتين الصناعيتين.",
     "source": "مرجع للمراجعة · الهيئة الملكية للجبيل وينبع، إنشاء الهيئة الملكية للجبيل وينبع",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event26.svg",
+    "imageType": "logo",
+    "illustration": "building-factory-2 settings"
   },
   {
     "id": "event27",
@@ -1776,8 +1843,9 @@
     "displayUnit": "م",
     "note": "تستضيف الرياض مقر الأمانة العامة للمجلس.",
     "source": "مرجع للمراجعة · مجلس التعاون الخليجي، انعقاد أول قمة خليجية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event27.svg",
+    "imageType": "logo",
+    "illustration": "users-group world"
   },
   {
     "id": "event28",
@@ -1789,8 +1857,9 @@
     "displayUnit": "م",
     "note": "يقع شمال مدينة الرياض.",
     "source": "مرجع للمراجعة · مطارات الرياض، افتتاح مطار الملك خالد",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event28.svg",
+    "imageType": "logo",
+    "illustration": "plane building-airport"
   },
   {
     "id": "event29",
@@ -1802,8 +1871,9 @@
     "displayUnit": "م",
     "note": "صدر بالأمر الملكي رقم أ/90.",
     "source": "مرجع للمراجعة · هيئة الخبراء بمجلس الوزراء، صدور النظام الأساسي للحكم",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event29.svg",
+    "imageType": "logo",
+    "illustration": "script scale"
   },
   {
     "id": "event30",
@@ -1815,8 +1885,9 @@
     "displayUnit": "م",
     "note": "تأهل الأخضر إلى دور الـ16.",
     "source": "مرجع للمراجعة · فيفا، أول مشاركة سعودية في كأس العالم",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event30.svg",
+    "imageType": "logo",
+    "illustration": "ball-football trophy"
   },
   {
     "id": "event31",
@@ -1828,8 +1899,9 @@
     "displayUnit": "م",
     "note": "أصبحت المملكة العضو رقم 149.",
     "source": "مرجع للمراجعة · منظمة التجارة العالمية، انضمام السعودية لمنظمة التجارة العالمية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event31.svg",
+    "imageType": "logo",
+    "illustration": "world arrows-exchange"
   },
   {
     "id": "event32",
@@ -1841,8 +1913,9 @@
     "displayUnit": "م",
     "note": "تقع على ساحل البحر الأحمر.",
     "source": "مرجع للمراجعة · جامعة الملك عبدالله للعلوم والتقنية، افتتاح جامعة كاوست",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event32.svg",
+    "imageType": "logo",
+    "illustration": "building-arch microscope"
   },
   {
     "id": "event33",
@@ -1854,8 +1927,9 @@
     "displayUnit": "م",
     "note": "يضم الموقع رسومًا ونقوشًا صخرية.",
     "source": "مرجع للمراجعة · اليونسكو 1472، تسجيل الفنون الصخرية بحائل",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event33.svg",
+    "imageType": "logo",
+    "illustration": "mountain writing-sign"
   },
   {
     "id": "event34",
@@ -1867,8 +1941,9 @@
     "displayUnit": "م",
     "note": "تقع على طريق قديم للقوافل.",
     "source": "مرجع للمراجعة · اليونسكو 1619، تسجيل منطقة حِمى الثقافية",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event34.svg",
+    "imageType": "logo",
+    "illustration": "route map-pin"
   },
   {
     "id": "event35",
@@ -1880,8 +1955,9 @@
     "displayUnit": "م",
     "note": "أول موقع طبيعي سعودي في قائمة التراث العالمي.",
     "source": "مرجع للمراجعة · اليونسكو 1699، تسجيل محمية عروق بني معارض",
-    "image": "assets/images/history.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/event35.svg",
+    "imageType": "logo",
+    "illustration": "deer sun"
   },
   {
     "id": "debut1",
@@ -2005,8 +2081,9 @@
     "displayUnit": "م",
     "note": "صدر أول جزء على بلايستيشن.",
     "source": "مرجع للمراجعة · كراش بانديكوت، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut9.svg",
+    "imageType": "logo",
+    "illustration": "box rotate-clockwise"
   },
   {
     "id": "debut10",
@@ -2074,8 +2151,9 @@
     "displayUnit": "م",
     "note": "بدأت على أجهزة آيفون.",
     "source": "مرجع للمراجعة · أنغري بيردز، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut14.svg",
+    "imageType": "logo",
+    "illustration": "feather target"
   },
   {
     "id": "debut15",
@@ -2087,8 +2165,9 @@
     "displayUnit": "م",
     "note": "طوّرها استوديو أسترالي.",
     "source": "مرجع للمراجعة · فروت نينجا، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut15.svg",
+    "imageType": "logo",
+    "illustration": "lemon slice"
   },
   {
     "id": "debut16",
@@ -2100,8 +2179,9 @@
     "displayUnit": "م",
     "note": "تدور المطاردة بين مسارات القطارات.",
     "source": "مرجع للمراجعة · صبواي سيرفرز، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut16.svg",
+    "imageType": "logo",
+    "illustration": "train shoe"
   },
   {
     "id": "debut17",
@@ -2113,8 +2193,9 @@
     "displayUnit": "م",
     "note": "بدأت ضمن تلفزيون البحرين.",
     "source": "مرجع للمراجعة · سبيستون، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut17.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/picons/picons/HEAD/build-source/logos/spacetoon.default.png"
   },
   {
     "id": "debut18",
@@ -2126,8 +2207,9 @@
     "displayUnit": "م",
     "note": "أخرج المسلسل هاياو ميازاكي.",
     "source": "مرجع للمراجعة · عدنان ولينا، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut18.svg",
+    "imageType": "logo",
+    "illustration": "sailboat sun"
   },
   {
     "id": "debut19",
@@ -2139,8 +2221,9 @@
     "displayUnit": "م",
     "note": "اقتبس المسلسل من مانغا غوشو أوياما.",
     "source": "مرجع للمراجعة · المحقق كونان، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut19.svg",
+    "imageType": "logo",
+    "illustration": "zoom-question eyeglass"
   },
   {
     "id": "debut20",
@@ -2152,8 +2235,9 @@
     "displayUnit": "م",
     "note": "ابتكره عالم أحياء بحرية.",
     "source": "مرجع للمراجعة · سبونج بوب، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut20.svg",
+    "imageType": "logo",
+    "illustration": "bubble fish"
   },
   {
     "id": "debut21",
@@ -2165,8 +2249,9 @@
     "displayUnit": "م",
     "note": "تدور الأحداث في مدينة تاونسفيل.",
     "source": "مرجع للمراجعة · فتيات القوة، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut21.svg",
+    "imageType": "logo",
+    "illustration": "hearts flask"
   },
   {
     "id": "debut22",
@@ -2178,8 +2263,9 @@
     "displayUnit": "م",
     "note": "بدأ المسلسل بعد ألعاب غيم بوي.",
     "source": "مرجع للمراجعة · بوكيمون، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo"
+    "image": "assets/images/cards/debut22.svg",
+    "imageType": "logo",
+    "illustration": "bolt ball-basketball"
   },
   {
     "id": "debut23",
@@ -2364,1123 +2450,520 @@
     "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/apple.svg"
   },
   {
-    "id": "uk26-1",
-    "category": "creators",
-    "title": "دان تي دي إم",
-    "subtitle": "DanTDM",
-    "value": 29.1,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اشتهر بسلسلة مغامرات ماينكرافت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · DanTDM",
-    "image": "assets/images/channels/uk26-1.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-3",
-    "category": "creators",
-    "title": "مستر ماكس",
-    "subtitle": "Mister Max",
-    "value": 25.2,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "مقاطع عائلية وتحديات مع أخته كاتي.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mister Max",
-    "image": "assets/images/channels/uk26-3.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-4",
-    "category": "creators",
-    "title": "جيلي",
-    "subtitle": "Jelly",
-    "value": 23.3,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "صانع محتوى ألعاب من هولندا.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jelly",
-    "image": "assets/images/channels/uk26-4.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-5",
-    "category": "creators",
-    "title": "ميس كاتي",
-    "subtitle": "Miss Katy",
-    "value": 25.6,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تشارك أخاها ماكس مغامرات عائلية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Miss Katy",
-    "image": "assets/images/channels/uk26-5.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-7",
-    "category": "creators",
-    "title": "دان رودز",
-    "subtitle": "Dan Rhodes",
-    "value": 26.2,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يقدّم خدعًا بصرية في مقاطع قصيرة.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Dan Rhodes",
-    "image": "assets/images/channels/uk26-7.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-8",
-    "category": "creators",
-    "title": "علي إيه",
-    "subtitle": "Ali-A",
-    "value": 19.7,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "من أشهر ألعابه فورتنايت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Ali-A",
-    "image": "assets/images/channels/uk26-8.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-9",
-    "category": "creators",
-    "title": "غابي وأليكس",
-    "subtitle": "Gaby and Alex",
-    "value": 17.3,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تجمع القناة بين التجارب واللعب.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Gaby and Alex",
-    "image": "assets/images/channels/uk26-9.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-12",
-    "category": "creators",
-    "title": "كي إس آي",
-    "subtitle": "KSI",
-    "value": 18.5,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "هذه قناته المعروفة سابقًا باسم JJ Olatunji.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · KSI",
-    "image": "assets/images/channels/uk26-12.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-14",
-    "category": "creators",
-    "title": "بي بي سي نيوز",
-    "subtitle": "BBC News",
-    "value": 19.8,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "القناة الإخبارية باللغة الإنجليزية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC News",
-    "image": "assets/images/channels/uk26-14.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-15",
-    "category": "creators",
-    "title": "بي بي سي",
-    "subtitle": "BBC",
-    "value": 15.5,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تنشر مقتطفات من برامج الهيئة البريطانية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC",
-    "image": "assets/images/channels/uk26-15.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-18",
-    "category": "creators",
-    "title": "كولن فرز",
-    "subtitle": "colinfurze",
-    "value": 13.3,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "بنى نفقًا أسفل حديقة منزله.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · colinfurze",
-    "image": "assets/images/channels/uk26-18.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-19",
-    "category": "creators",
-    "title": "مستر هوز ذا بوس",
-    "subtitle": "Mrwhosetheboss",
-    "value": 22.6,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يقارن آرون مايني الهواتف والتقنيات.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mrwhosetheboss",
-    "image": "assets/images/channels/uk26-19.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-20",
-    "category": "creators",
-    "title": "تومي إنيت",
-    "subtitle": "TommyInnit",
-    "value": 15.0,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اشتهر ببث مغامرات ماينكرافت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · TommyInnit",
-    "image": "assets/images/channels/uk26-20.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-21",
-    "category": "creators",
-    "title": "مورغز",
-    "subtitle": "Morgz",
-    "value": 12.6,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اشتهر بمقاطع التحديات مع عائلته.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Morgz",
-    "image": "assets/images/channels/uk26-21.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-22",
-    "category": "creators",
-    "title": "تيانا",
-    "subtitle": "Tiana",
-    "value": 11.3,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "بدأت بمقاطع استعراض الألعاب.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Tiana",
-    "image": "assets/images/channels/uk26-22.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-25",
-    "category": "creators",
-    "title": "سلوغو",
-    "subtitle": "Slogo",
-    "value": 11.7,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "كان اسم القناة سابقًا Slogoman.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Slogo",
-    "image": "assets/images/channels/uk26-25.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-28",
-    "category": "creators",
-    "title": "بي بي سي نيوز عربي",
-    "subtitle": "BBC News عربي",
-    "value": 13.1,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تقدّم الأخبار والتقارير بالعربية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC News عربي",
-    "image": "assets/images/channels/uk26-28.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-29",
-    "category": "creators",
-    "title": "مستر بين الكلاسيكي",
-    "subtitle": "Classic Mr Bean",
-    "value": 11.0,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تجمع مشاهد من المسلسل الكوميدي الأصلي.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Classic Mr Bean",
-    "image": "assets/images/channels/uk26-29.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-30",
-    "category": "creators",
-    "title": "سينديكيت",
-    "subtitle": "Syndicate",
-    "value": 9.53,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اسمه الحقيقي توم كاسل.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Syndicate",
-    "image": "assets/images/channels/uk26-30.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-32",
-    "category": "creators",
-    "title": "وودي وكلايني",
-    "subtitle": "Woody & Kleiny",
-    "value": 15.8,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ثنائي بريطاني يقدّم مقاطع كوميدية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Woody & Kleiny",
-    "image": "assets/images/channels/uk26-32.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-33",
-    "category": "creators",
-    "title": "جنغل بيت",
-    "subtitle": "Jungle Beat",
-    "value": 13.4,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تروي الرسوم مغامرات حيوانات الغابة.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jungle Beat",
-    "image": "assets/images/channels/uk26-33.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-35",
-    "category": "creators",
-    "title": "الإنجليزية مع لوسي",
-    "subtitle": "English with Lucy",
-    "value": 13.8,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تشرح لوسي النطق البريطاني.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · English with Lucy",
-    "image": "assets/images/channels/uk26-35.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-36",
-    "category": "creators",
-    "title": "شون ذا شيب",
-    "subtitle": "Shaun the Sheep Official",
-    "value": 13.8,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "تُصوّر حلقاته بتحريك المجسّمات.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Shaun the Sheep Official",
-    "image": "assets/images/channels/uk26-36.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-38",
-    "category": "creators",
-    "title": "مامبو جامبو",
-    "subtitle": "Mumbo Jumbo",
-    "value": 9.77,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يبتكر آلات داخل ماينكرافت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mumbo Jumbo",
-    "image": "assets/images/channels/uk26-38.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-39",
-    "category": "creators",
-    "title": "توب غير",
-    "subtitle": "Top Gear",
-    "value": 9.51,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "قناة برنامج السيارات البريطاني.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Top Gear",
-    "image": "assets/images/channels/uk26-39.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-42",
-    "category": "creators",
-    "title": "غريان",
-    "subtitle": "Grian",
-    "value": 8.9,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يشرح طرق البناء في ماينكرافت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Grian",
-    "image": "assets/images/channels/uk26-42.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-43",
-    "category": "creators",
-    "title": "داز غيمز",
-    "subtitle": "Daz Games",
-    "value": 9.5,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يقدّم داز بلاك الألعاب وردود الفعل.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Daz Games",
-    "image": "assets/images/channels/uk26-43.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-44",
-    "category": "creators",
-    "title": "فيك ستار",
-    "subtitle": "Vikkstar123",
-    "value": 7.56,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "أحد أعضاء فريق سايدمن.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Vikkstar123",
-    "image": "assets/images/channels/uk26-44.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-46",
-    "category": "creators",
-    "title": "كار واو",
-    "subtitle": "carwow",
-    "value": 11.0,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اشتهرت القناة بسباقات التسارع.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · carwow",
-    "image": "assets/images/channels/uk26-46.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-47",
-    "category": "creators",
-    "title": "جيريمي لينش",
-    "subtitle": "Jeremy Lynch",
-    "value": 13.1,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يستعرض مهارات كرة القدم الحرة.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jeremy Lynch",
-    "image": "assets/images/channels/uk26-47.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-48",
-    "category": "creators",
-    "title": "توم سكا",
-    "subtitle": "TomSka",
-    "value": 7.57,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يجمع بين الكوميديا والرسوم القصيرة.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · TomSka",
-    "image": "assets/images/channels/uk26-48.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-49",
-    "category": "creators",
-    "title": "يوغسكاست",
-    "subtitle": "The Yogscast",
-    "value": 7.06,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "بدأ الفريق بمقاطع ألعاب جماعية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · The Yogscast",
-    "image": "assets/images/channels/uk26-49.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-50",
-    "category": "creators",
-    "title": "إل دي شادو ليدي",
-    "subtitle": "LDShadowLady",
-    "value": 7.48,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "اشتهرت ليزي بتحديات ماينكرافت.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · LDShadowLady",
-    "image": "assets/images/channels/uk26-50.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-53",
-    "category": "creators",
-    "title": "ميس يورسيلف",
-    "subtitle": "MessYourself",
-    "value": 6.89,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "يقدّم براندون مقاطع ألعاب كوميدية.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · MessYourself",
-    "image": "assets/images/channels/uk26-53.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "uk26-54",
-    "category": "creators",
-    "title": "مور سايدمن",
-    "subtitle": "MoreSidemen",
-    "value": 9.74,
-    "metricGroup": "subsOct26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "قناة إضافية لفريق سايدمن.",
-    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · MoreSidemen",
-    "image": "assets/images/channels/uk26-54.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCOmHUn--16B90oW2L6FRR3A",
-    "category": "creators",
-    "title": "بلاك بينك",
-    "subtitle": "BLACKPINK",
-    "value": 102.0,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 1 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · BLACKPINK",
-    "image": "assets/images/channels/music-UCOmHUn--16B90oW2L6FRR3A.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCLkAepWjdylmXSltofFvsYQ",
-    "category": "creators",
-    "title": "بي تي إس",
-    "subtitle": "BTS",
-    "value": 86.7,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 2 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · BTS",
-    "image": "assets/images/channels/music-UCLkAepWjdylmXSltofFvsYQ.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCIwFjwMjI0y7PDBVEO9-bkQ",
-    "category": "creators",
-    "title": "جاستن بيبر",
-    "subtitle": "Justin Bieber",
-    "value": 79.8,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 3 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Justin Bieber",
-    "image": "assets/images/channels/music-UCIwFjwMjI0y7PDBVEO9-bkQ.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCfM3zsQsOnfWNUppiycmBuw",
-    "category": "creators",
-    "title": "إمينيم",
-    "subtitle": "Eminem",
-    "value": 67.6,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 4 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Eminem",
-    "image": "assets/images/channels/music-UCfM3zsQsOnfWNUppiycmBuw.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCqECaJ8Gagnn7YCbPEzWH6g",
-    "category": "creators",
-    "title": "تايلور سويفت",
-    "subtitle": "Taylor Swift",
-    "value": 63.6,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 5 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Taylor Swift",
-    "image": "assets/images/channels/music-UCqECaJ8Gagnn7YCbPEzWH6g.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UC0C-w0YjGpqDXGB8IHb662A",
-    "category": "creators",
-    "title": "إد شيران",
-    "subtitle": "Ed Sheeran",
-    "value": 59.3,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 6 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ed Sheeran",
-    "image": "assets/images/channels/music-UC0C-w0YjGpqDXGB8IHb662A.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCiGm_E4ZwYSHV3bcW1pnSeQ",
-    "category": "creators",
-    "title": "بيلي إيليش",
-    "subtitle": "Billie Eilish",
-    "value": 58.8,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 7 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Billie Eilish",
-    "image": "assets/images/channels/music-UCiGm_E4ZwYSHV3bcW1pnSeQ.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCEdvpU2pFRCVqU6yIPyTpMQ",
-    "category": "creators",
-    "title": "مارشميلو",
-    "subtitle": "Marshmello",
-    "value": 58.7,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 8 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Marshmello",
-    "image": "assets/images/channels/music-UCEdvpU2pFRCVqU6yIPyTpMQ.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UC9CoOnJkIBMdeijd9qYoT_g",
-    "category": "creators",
-    "title": "أريانا غراندي",
-    "subtitle": "Ariana Grande",
-    "value": 58.5,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 9 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ariana Grande",
-    "image": "assets/images/channels/music-UC9CoOnJkIBMdeijd9qYoT_g.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCYLNGLIzMhRTi6ZOLjAPSmw",
-    "category": "creators",
-    "title": "شاكيرا",
-    "subtitle": "Shakira",
-    "value": 54.7,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 10 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Shakira",
-    "image": "assets/images/channels/music-UCYLNGLIzMhRTi6ZOLjAPSmw.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCmBA_wu8xGg1OfOkfW13Q0Q",
-    "category": "creators",
-    "title": "باد باني",
-    "subtitle": "Bad Bunny",
-    "value": 53.5,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 11 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Bad Bunny",
-    "image": "assets/images/channels/music-UCmBA_wu8xGg1OfOkfW13Q0Q.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCJrOtniJ0-NWz37R30urifQ",
-    "category": "creators",
-    "title": "آلان ووكر",
-    "subtitle": "Alan Walker",
-    "value": 48.0,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 12 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Alan Walker",
-    "image": "assets/images/channels/music-UCJrOtniJ0-NWz37R30urifQ.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCYvmuw-JtVrTZQ-7Y4kd63Q",
-    "category": "creators",
-    "title": "كيتي بيري",
-    "subtitle": "Katy Perry",
-    "value": 47.6,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 13 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Katy Perry",
-    "image": "assets/images/channels/music-UCYvmuw-JtVrTZQ-7Y4kd63Q.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCcgqSM4YEo5vVQpqwN-MaNw",
-    "category": "creators",
-    "title": "ريانا",
-    "subtitle": "Rihanna",
-    "value": 46.8,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 14 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Rihanna",
-    "image": "assets/images/channels/music-UCcgqSM4YEo5vVQpqwN-MaNw.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UC9TO_oo4c_LrOiKNaY6aysA",
-    "category": "creators",
-    "title": "دادي يانكي",
-    "subtitle": "Daddy Yankee",
-    "value": 41.9,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 15 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Daddy Yankee",
-    "image": "assets/images/channels/music-UC9TO_oo4c_LrOiKNaY6aysA.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCb2HGwORFBo94DmRx4oLzow",
-    "category": "creators",
-    "title": "ون دايركشن",
-    "subtitle": "One Direction",
-    "value": 39.9,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 16 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · One Direction",
-    "image": "assets/images/channels/music-UCb2HGwORFBo94DmRx4oLzow.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCjIA3wwhi0QjSOXAZwOXbPA",
-    "category": "creators",
-    "title": "أوزونا",
-    "subtitle": "Ozuna",
-    "value": 38.4,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 17 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ozuna",
-    "image": "assets/images/channels/music-UCjIA3wwhi0QjSOXAZwOXbPA.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCBVjMGOIkavEAhyqpxJ73Dw",
-    "category": "creators",
-    "title": "مارون 5",
-    "subtitle": "Maroon 5",
-    "value": 38.2,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 18 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Maroon 5",
-    "image": "assets/images/channels/music-UCBVjMGOIkavEAhyqpxJ73Dw.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "music-UCt-k6JwNWHMXDBGm9IYHdsg",
-    "category": "creators",
-    "title": "جي بالفين",
-    "subtitle": "J Balvin",
-    "value": 35.3,
-    "metricGroup": "subsDec26",
-    "displayUnit": "مليون مشترك",
-    "approximate": true,
-    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 19 من 19.",
-    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · J Balvin",
-    "image": "assets/images/channels/music-UCt-k6JwNWHMXDBGm9IYHdsg.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel1",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "عائلة مشيع",
-    "subtitle": "mmoshaya",
-    "value": 2010,
-    "displayUnit": "م",
-    "note": "يشارك محمد مشيع يوميات عائلته.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · mmoshaya",
-    "image": "assets/images/channels/channel1.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel2",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "بندريتا",
-    "subtitle": "BanderitaX",
-    "value": 2013,
-    "displayUnit": "م",
-    "note": "اشتهر بتجربة الألعاب والتحديات.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · BanderitaX",
-    "image": "assets/images/channels/channel2.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel4",
+    "id": "arab1",
     "category": "creators",
     "metricGroup": "channelYear",
     "title": "أبو فلة",
-    "subtitle": "AboFlah",
+    "subtitle": "تحديات وألعاب",
+    "note": "نظّم بثًا خيريًا من غرفة زجاجية.",
     "value": 2016,
     "displayUnit": "م",
-    "note": "نظّم بثًا خيريًا من غرفة زجاجية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · AboFlah",
-    "image": "assets/images/channels/channel4.svg",
-    "imageType": "logo"
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · AboFlah",
+    "image": "assets/images/cards/arab1.svg",
+    "imageType": "logo",
+    "illustration": "snowflake heart"
   },
   {
-    "id": "channel5",
+    "id": "arab2",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "بندريتا",
+    "subtitle": "ألعاب",
+    "note": "يجرّب ألعاب المغامرات والرعب بتعليق ساخر.",
+    "value": 2013,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · BanderitaX",
+    "image": "assets/images/cards/arab2.svg",
+    "imageType": "logo",
+    "illustration": "device-gamepad-2 flame"
+  },
+  {
+    "id": "arab3",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "عائلة مشيع",
+    "subtitle": "يوميات عائلية",
+    "note": "يشارك محمد مشيع يومياته مع أبنائه.",
+    "value": 2010,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · mmoshaya",
+    "image": "assets/images/cards/arab3.svg",
+    "imageType": "logo",
+    "illustration": "home heart"
+  },
+  {
+    "id": "arab4",
     "category": "creators",
     "metricGroup": "channelYear",
     "title": "نور ستارز",
-    "subtitle": "Noor Stars",
+    "subtitle": "يوميات وتحديات",
+    "note": "تقدّم أيضًا بودكاست ستارز.",
     "value": 2014,
     "displayUnit": "م",
-    "note": "تجمع بين اليوميات والتحديات.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Noor Stars",
-    "image": "assets/images/channels/channel5.svg",
-    "imageType": "logo"
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · Noor Stars",
+    "image": "assets/images/cards/arab4.svg",
+    "imageType": "logo",
+    "illustration": "stars microphone"
   },
   {
-    "id": "channel6",
+    "id": "arab5",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "شفا",
-    "subtitle": "shfa",
+    "title": "أنس وأصالة",
+    "subtitle": "يوميات عائلية",
+    "note": "يجمع اسم القناة بين اسمي أنس وأصالة.",
+    "value": 2017,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · Anasala I أنس و أصالة",
+    "image": "assets/images/cards/arab5.svg",
+    "imageType": "logo",
+    "illustration": "camera-heart balloon"
+  },
+  {
+    "id": "arab6",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "شبكة ألعاب العرب",
+    "subtitle": "ألعاب",
+    "note": "من سلاسلها تجارب ألعاب المحاكاة.",
+    "value": 2013,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · شبكة العاب العرب | Arab Games Network",
+    "image": "assets/images/cards/arab6.svg",
+    "imageType": "logo",
+    "illustration": "steering-wheel device-gamepad"
+  },
+  {
+    "id": "arab7",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "حقائق وأسرار",
+    "subtitle": "معلومات عامة",
+    "note": "تعرض حقائق متنوّعة بأسلوب القوائم.",
+    "value": 2016,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · حقائق وأسرار",
+    "image": "assets/images/cards/arab7.svg",
+    "imageType": "logo",
+    "illustration": "bulb zoom-question"
+  },
+  {
+    "id": "arab8",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "شفا 2",
+    "subtitle": "محتوى عائلي",
+    "note": "هذه قناة شفا الثانية.",
+    "value": 2017,
+    "displayUnit": "م",
+    "source": "https://github.com/surya0901/youtube-channels/blob/HEAD/data/channels.csv · shfa2 - شفا",
+    "image": "assets/images/cards/arab8.svg",
+    "imageType": "logo",
+    "illustration": "horse-toy star"
+  },
+  {
+    "id": "arab9",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "الدحيح",
+    "subtitle": "أحمد الغندور",
+    "note": "بدأ المشروع بحلقات علمية قصيرة على يوتيوب.",
+    "value": 2014,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · الدحيح",
+    "image": "assets/images/cards/arab9.svg",
+    "imageType": "logo",
+    "illustration": "microscope atom",
+    "approximate": true
+  },
+  {
+    "id": "arab10",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "دروس أونلاين",
+    "subtitle": "أحمد أبو زيد",
+    "note": "من أوائل موضوعاته تعلّم الإنجليزية والتصميم.",
+    "value": 2012,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · دروس أونلاين",
+    "image": "assets/images/cards/arab10.jpg",
+    "imageType": "photo",
+    "imageSource": "https://raw.githubusercontent.com/AhmedSayed911/Droos-Online-Website/HEAD/images/avatar.jpg",
+    "approximate": true
+  },
+  {
+    "id": "arab11",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "الزيرو ويب سكول",
+    "subtitle": "أسامة محمد",
+    "note": "تجمع القناة دروس البرمجة في مسارات مرتّبة.",
+    "value": 2014,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · الزيرو ويب سكول",
+    "image": "assets/images/cards/arab11.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/ifhadii/elzero-academy-clone/HEAD/assets/images/logo.png",
+    "approximate": true
+  },
+  {
+    "id": "arab12",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "إيجيكولوجي",
+    "subtitle": "أحمد سمير",
+    "note": "يمزج بين تبسيط العلوم والفلسفة.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · إيجيكولوجي",
+    "image": "assets/images/cards/arab12.svg",
+    "imageType": "logo",
+    "illustration": "atom books",
+    "approximate": true
+  },
+  {
+    "id": "arab13",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "عمر فاروق",
+    "subtitle": "عمر فاروق",
+    "note": "يجرّب عمر مهنًا وتحديات من ثقافات مختلفة.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · عمر فاروق",
+    "image": "assets/images/cards/arab13.svg",
+    "imageType": "logo",
+    "illustration": "backpack world",
+    "approximate": true
+  },
+  {
+    "id": "arab14",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "جو حطاب",
+    "subtitle": "سفر ووثائقيات",
+    "note": "يسافر لتوثيق حياة المجتمعات المحلية.",
+    "value": 2012,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · جو حطاب",
+    "image": "assets/images/cards/arab14.svg",
+    "imageType": "logo",
+    "illustration": "plane globe",
+    "approximate": true
+  },
+  {
+    "id": "arab15",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "ابن حتوتة",
+    "subtitle": "قاسم الحتو",
+    "note": "استوحى الاسم من الرحّالة ابن بطوطة.",
+    "value": 2015,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · ابن حتوتة",
+    "image": "assets/images/cards/arab15.svg",
+    "imageType": "logo",
+    "illustration": "map pin",
+    "approximate": true
+  },
+  {
+    "id": "arab16",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "أحمد الشقيري",
+    "subtitle": "برامج اجتماعية",
+    "note": "من أشهر برامجه خواطر وسين.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · أحمد الشقيري",
+    "image": "assets/images/cards/arab16.svg",
+    "imageType": "logo",
+    "illustration": "message-circle bulb",
+    "approximate": true
+  },
+  {
+    "id": "arab17",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "فيصل السيف",
+    "subtitle": "تقنية · UTD Saudi",
+    "note": "يغطّي مؤتمرات التقنية وإطلاق الأجهزة.",
+    "value": 2009,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · فيصل السيف",
+    "image": "assets/images/cards/arab17.svg",
+    "imageType": "logo",
+    "illustration": "device-mobile cpu",
+    "approximate": true
+  },
+  {
+    "id": "arab18",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "عبدالله السبع",
+    "subtitle": "تقنية",
+    "note": "يشرح حيل الهواتف وتطبيقاتها.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · عبدالله السبع",
+    "image": "assets/images/cards/arab18.svg",
+    "imageType": "logo",
+    "illustration": "device-mobile-cog sparkles",
+    "approximate": true
+  },
+  {
+    "id": "arab19",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "سعودي ريبورترز",
+    "subtitle": "عبدالله وعبدالعزيز بكر",
+    "note": "يقدّم الأخوان تجارب وتحديات كوميدية.",
+    "value": 2010,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · سعودي ريبورترز",
+    "image": "assets/images/cards/arab19.svg",
+    "imageType": "logo",
+    "illustration": "microphone-2 confetti",
+    "approximate": true
+  },
+  {
+    "id": "arab20",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "تلفاز 11",
+    "subtitle": "كوميديا سعودية",
+    "note": "من أعمال الفريق برنامج لا يكثر.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · تلفاز 11",
+    "image": "assets/images/cards/arab20.svg",
+    "imageType": "logo",
+    "illustration": "movie number-11-small",
+    "approximate": true
+  },
+  {
+    "id": "arab21",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "يوتيرن",
+    "subtitle": "برامج سعودية",
+    "note": "قدّمت برامج مثل إيش اللي وعلى الطاير.",
+    "value": 2010,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · يوتيرن",
+    "image": "assets/images/cards/arab21.svg",
+    "imageType": "logo",
+    "illustration": "arrow-back-up video",
+    "approximate": true
+  },
+  {
+    "id": "arab22",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "ثمانية",
+    "subtitle": "بودكاست ووثائقيات",
+    "note": "من برامجها الحوارية بودكاست فنجان.",
+    "value": 2016,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · ثمانية",
+    "image": "assets/images/cards/arab22.svg",
+    "imageType": "logo",
+    "illustration": "coffee headphones",
+    "approximate": true
+  },
+  {
+    "id": "arab23",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "باسم يوسف",
+    "subtitle": "بي بلس شو",
+    "note": "بدأ بتسجيل حلقات ساخرة من منزله.",
+    "value": 2011,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · باسم يوسف",
+    "image": "assets/images/cards/arab23.svg",
+    "imageType": "logo",
+    "illustration": "plane-tilt microphone",
+    "approximate": true
+  },
+  {
+    "id": "arab24",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "عائلة بدر",
+    "subtitle": "يوميات عائلية",
+    "note": "شارك أفراد العائلة تجاربهم في أمريكا.",
+    "value": 2015,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · عائلة بدر",
+    "image": "assets/images/cards/arab24.svg",
+    "imageType": "logo",
+    "illustration": "home-2 camera",
+    "approximate": true
+  },
+  {
+    "id": "arab25",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "مستر شنب",
+    "subtitle": "تحديات سعودية",
+    "note": "يشارك متابعيه تجارب السفر والمغامرات.",
+    "value": 2012,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · مستر شنب",
+    "image": "assets/images/cards/arab25.svg",
+    "imageType": "logo",
+    "illustration": "device-gamepad-3 trophy",
+    "approximate": true
+  },
+  {
+    "id": "arab26",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "دحومي 999",
+    "subtitle": "ألعاب",
+    "note": "من أوائل صناع محتوى الألعاب بالسعودية.",
+    "value": 2008,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · دحومي 999",
+    "image": "assets/images/cards/arab26.svg",
+    "imageType": "logo",
+    "illustration": "device-gamepad-2 bolt",
+    "approximate": true
+  },
+  {
+    "id": "arab27",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "علي شاكر",
+    "subtitle": "يوميات واحد عراقي",
+    "note": "يقدّم مقاطع ساخرة باللهجة العراقية.",
+    "value": 2015,
+    "displayUnit": "م",
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · علي شاكر",
+    "image": "assets/images/cards/arab27.svg",
+    "imageType": "logo",
+    "illustration": "device-gamepad-2 flag",
+    "approximate": true
+  },
+  {
+    "id": "arab28",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "أبو الرُّب",
+    "subtitle": "أحمد أبو الرُّب",
+    "note": "يقدّم تجارب اجتماعية ومقاطع كوميدية.",
     "value": 2018,
     "displayUnit": "م",
-    "note": "تقدّم قصصًا ومقاطع عائلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · shfa",
-    "image": "assets/images/channels/channel6.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · أبو الرُّب",
+    "image": "assets/images/cards/arab28.svg",
+    "imageType": "logo",
+    "illustration": "mood-smile video",
+    "approximate": true
   },
   {
-    "id": "channel7",
+    "id": "arab29",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "طيور الجنة",
-    "subtitle": "Toyoraljanahtv",
-    "value": 2008,
+    "title": "صبا شمعة",
+    "subtitle": "تحديات ويوميات",
+    "note": "من محتواها تجارب وتحديات مع أصدقائها.",
+    "value": 2016,
     "displayUnit": "م",
-    "note": "بدأت كقناة تلفزيونية للأطفال.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Toyoraljanahtv",
-    "image": "assets/images/channels/channel7.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · صبا شمعة",
+    "image": "assets/images/cards/arab29.svg",
+    "imageType": "logo",
+    "illustration": "sun camera",
+    "approximate": true
   },
   {
-    "id": "channel8",
+    "id": "arab30",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "سوبركار بلوندي",
-    "subtitle": "Supercar Blondie",
-    "value": 2007,
-    "displayUnit": "م",
-    "note": "تعرض سيارات نادرة ونماذج مستقبلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Supercar Blondie",
-    "image": "assets/images/channels/channel8.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel9",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "مستر بيست",
-    "subtitle": "MrBeast",
-    "value": 2012,
-    "displayUnit": "م",
-    "note": "اسمه جيمي دونالدسون.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · MrBeast",
-    "image": "assets/images/channels/channel9.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel10",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "بيوديباي",
-    "subtitle": "PewDiePie",
-    "value": 2010,
-    "displayUnit": "م",
-    "note": "بدأ بمقاطع التعليق على الألعاب.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · PewDiePie",
-    "image": "assets/images/channels/channel10.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel11",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "دود بيرفكت",
-    "subtitle": "Dude Perfect",
-    "value": 2009,
-    "displayUnit": "م",
-    "note": "اشتهر الفريق بالرميات الرياضية الصعبة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dude Perfect",
-    "image": "assets/images/channels/channel11.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel12",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "مارك بلاير",
-    "subtitle": "Markiplier",
-    "value": 2012,
-    "displayUnit": "م",
-    "note": "من أشهر مقاطعه تجارب ألعاب الرعب.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Markiplier",
-    "image": "assets/images/channels/channel12.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel13",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "دريم",
-    "subtitle": "Dream",
+    "title": "نارين بيوتي",
+    "subtitle": "يوميات وتحديات",
+    "note": "بدأت بمقاطع الأزياء والجمال.",
     "value": 2014,
     "displayUnit": "م",
-    "note": "اشتهر بمطاردات ماينكرافت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dream",
-    "image": "assets/images/channels/channel13.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · نارين بيوتي",
+    "image": "assets/images/cards/arab30.svg",
+    "imageType": "logo",
+    "illustration": "palette sparkles",
+    "approximate": true
   },
   {
-    "id": "channel15",
+    "id": "arab31",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "مارك روبر",
-    "subtitle": "Mark Rober",
+    "title": "كريزي نت",
+    "subtitle": "تقنية · محمد سكر",
+    "note": "يقدّم شروحات الحاسوب وأنظمة التشغيل.",
     "value": 2011,
     "displayUnit": "م",
-    "note": "عمل مهندسًا في مختبر الدفع النفاث.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mark Rober",
-    "image": "assets/images/channels/channel15.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · كرزي نت",
+    "image": "assets/images/cards/arab31.svg",
+    "imageType": "logo",
+    "illustration": "balloon gift",
+    "approximate": true
   },
   {
-    "id": "channel16",
+    "id": "arab32",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "دانيال لابيل",
-    "subtitle": "Daniel LaBelle",
-    "value": 2009,
-    "displayUnit": "م",
-    "note": "يمثّل مواقف يومية بأسلوب كوميدي صامت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Daniel LaBelle",
-    "image": "assets/images/channels/channel16.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel17",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "بريستون",
-    "subtitle": "Preston",
+    "title": "أنس مروة",
+    "subtitle": "Anas",
+    "note": "نشر محتوى فرديًا قبل القناة العائلية.",
     "value": 2012,
     "displayUnit": "م",
-    "note": "يقدّم تحديات داخل الألعاب وخارجها.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Preston",
-    "image": "assets/images/channels/channel17.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · أنس مروة",
+    "image": "assets/images/cards/arab32.svg",
+    "imageType": "logo",
+    "illustration": "video user",
+    "approximate": true
   },
   {
-    "id": "channel18",
+    "id": "arab33",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "كولينز كي",
-    "subtitle": "Collins Key",
-    "value": 2011,
-    "displayUnit": "م",
-    "note": "بدأ بتقديم عروض الخدع البصرية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Collins Key",
-    "image": "assets/images/channels/channel18.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel19",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "نينجا",
-    "subtitle": "Ninja",
-    "value": 2011,
-    "displayUnit": "م",
-    "note": "اشتهر ببث مباريات فورتنايت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ninja",
-    "image": "assets/images/channels/channel19.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel20",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "فيز رغ",
-    "subtitle": "FaZe Rug",
-    "value": 2012,
-    "displayUnit": "م",
-    "note": "يقدّم مقاطع تحديات مع عائلته.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · FaZe Rug",
-    "image": "assets/images/channels/channel20.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel22",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "آلان بيكر",
-    "subtitle": "Alan Becker",
-    "value": 2006,
-    "displayUnit": "م",
-    "note": "يحرّك شخصيات خطية على شاشة الكمبيوتر.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Alan Becker",
-    "image": "assets/images/channels/channel22.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel23",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "توأم ستوكس",
-    "subtitle": "Stokes Twins",
+    "title": "مصطفى حسني",
+    "subtitle": "برامج اجتماعية",
+    "note": "من برامجه إنسان جديد.",
     "value": 2008,
     "displayUnit": "م",
-    "note": "يقود القناة التوأم آلان وأليكس.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Stokes Twins",
-    "image": "assets/images/channels/channel23.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · مصطفى حسني",
+    "image": "assets/images/cards/arab33.svg",
+    "imageType": "logo",
+    "illustration": "book heart",
+    "approximate": true
   },
   {
-    "id": "channel24",
+    "id": "arab34",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "كورزغيزاغت",
-    "subtitle": "Kurzgesagt",
-    "value": 2013,
+    "title": "أحمد البحيري",
+    "subtitle": "برامج ساخرة",
+    "note": "من سلاسله الشهيرة تعاشب شاي.",
+    "value": 2011,
     "displayUnit": "م",
-    "note": "تشرح القناة العلوم بالرسوم المتحركة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Kurzgesagt",
-    "image": "assets/images/channels/channel24.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · أحمد البحيري",
+    "image": "assets/images/cards/arab34.svg",
+    "imageType": "logo",
+    "illustration": "cup message",
+    "approximate": true
   },
   {
-    "id": "channel25",
+    "id": "arab35",
     "category": "creators",
     "metricGroup": "channelYear",
-    "title": "زاك كينغ",
-    "subtitle": "Zach King",
-    "value": 2013,
+    "title": "أخضر",
+    "subtitle": "تلخيص كتب",
+    "note": "يقدّم أفكار الكتب برسوم مبسّطة.",
+    "value": 2016,
     "displayUnit": "م",
-    "note": "يصنع خدعًا بصرية بالمونتاج.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Zach King",
-    "image": "assets/images/channels/channel25.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel26",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "في سوس",
-    "subtitle": "Vsauce",
-    "value": 2007,
-    "displayUnit": "م",
-    "note": "يبدأ مايكل ستيفنز حلقاته بأسئلة غير مألوفة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Vsauce",
-    "image": "assets/images/channels/channel26.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel28",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "هاو ريديكولس",
-    "subtitle": "How Ridiculous",
-    "value": 2009,
-    "displayUnit": "م",
-    "note": "يجري الفريق الأسترالي تجارب من ارتفاعات كبيرة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · How Ridiculous",
-    "image": "assets/images/channels/channel28.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel30",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "ليزا كوشي",
-    "subtitle": "Liza Koshy",
-    "value": 2013,
-    "displayUnit": "م",
-    "note": "بدأت بمقاطع قصيرة على فاين.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Liza Koshy",
-    "image": "assets/images/channels/channel30.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel31",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "جوردان ماتر",
-    "subtitle": "Jordan Matter",
-    "value": 2006,
-    "displayUnit": "م",
-    "note": "جمع بين التصوير والتحديات العائلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jordan Matter",
-    "image": "assets/images/channels/channel31.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel33",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "فيريتاسيوم",
-    "subtitle": "Veritasium",
-    "value": 2010,
-    "displayUnit": "م",
-    "note": "يقدّم ديريك مولر تجارب علمية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Veritasium",
-    "image": "assets/images/channels/channel33.svg",
-    "imageType": "logo"
-  },
-  {
-    "id": "channel35",
-    "category": "creators",
-    "metricGroup": "channelYear",
-    "title": "كيسي نايستات",
-    "subtitle": "CaseyNeistat",
-    "value": 2010,
-    "displayUnit": "م",
-    "note": "اشتهر بتصوير يومياته في نيويورك.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · CaseyNeistat",
-    "image": "assets/images/channels/channel35.svg",
-    "imageType": "logo"
+    "source": "للمراجعة · تاريخ الانضمام إلى يوتيوب · أخضر",
+    "image": "assets/images/cards/arab35.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/AfnanElhussini/Akhdar-clone/HEAD/assets/icon/green_icon.png",
+    "approximate": true
   }
 ]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs><mask id="m"><rect width="320" height="250" fill="white"/><circle cx="238" cy="164" r="53" fill="black"/></mask></defs>
+ <g mask="url(#m)"><circle cx="137" cy="123" r="107" fill="#82602c" fill-opacity=".10" stroke="#82602c" stroke-width="3"/>
+ <circle cx="137" cy="123" r="98" stroke="#82602c" stroke-width="2" stroke-dasharray="2 7"/>
+ <g transform="translate(137 123) rotate(0) scale(6.917) translate(-12 -12)" stroke="#82602c" stroke-width="1.25">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M14.639 10.258l4.83 -1.294a2 2 0 1 1 1.035 3.863l-14.489 3.883l-4.45 -5.02l2.897 -.776l2.45 1.414l2.897 -.776l-3.743 -6.244l2.898 -.777l5.675 5.727z" />
+  <path d="M3 21h18" />
+</g></g>
+ <circle cx="238" cy="164" r="47" fill="#208065" fill-opacity=".12" stroke="#208065" stroke-width="4"/>
+ <g transform="translate(238 164) rotate(8) scale(2.917) translate(-12 -12)" stroke="#208065" stroke-width="1.25">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6.657 18c-2.572 0 -4.657 -2.007 -4.657 -4.483c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 1.927 -1.551 3.487 -3.465 3.487h-11.878" />
+</g>
+ <path d="M270 44q0 22 21 22-21 0-21 22 0-22-21-22 21 0 21-22M34 182q0 16 15 16-15 0-15 16 0-16-15-16 15 0 15-16" fill="#208065"/></svg>

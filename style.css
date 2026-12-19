@@ -105,7 +105,10 @@ article.nostalgia{--accent:#956329}
 .watermark img,.watermark svg{position:absolute;width:78%;height:78%;object-fit:contain;opacity:.18}
 .watermark svg{stroke-width:1.15}
 .watermark img:not(:only-child){opacity:0}
-.watermark .photo{width:100%;height:100%;object-fit:cover;opacity:.19}
+.watermark .photo{width:96%;height:96%;object-fit:contain;opacity:.21;mask-image:radial-gradient(ellipse closest-side,#000 64%,transparent 142%)}
+.watermark .logo[src*="/cards/"]{width:88%;height:86%}
+:root:not(.dark) .watermark img[src$="/arab11.png"]{filter:brightness(.35)}
+.dark .watermark .logo[src*="/cards/"][src$=".svg"]{filter:brightness(1.6)}
 .watermark::after{content:"";background:linear-gradient(160deg,transparent 5%,color-mix(in srgb,var(--card) 65%,transparent) 49%,transparent 95%)}
 .dark .watermark .logo{filter:brightness(1.7)}
 .number{display:flex;align-items:baseline;justify-content:center;gap:7px;flex-wrap:wrap;row-gap:0}

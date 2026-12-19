@@ -22,8 +22,8 @@ function icon(name){
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[name]+'"/></svg>';
 }
 all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز',nostalgia:'ذكريات'};
-const metrics={subsOct26:'المشتركون · جدول أكتوبر 2026',subsDec26:'المشتركون · ديسمبر 2026',channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
+const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
+const metrics={channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
 const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
 const prefs={mode:'mix',category:'tv',difficulty:'normal',dark:false,mute:false,bests:{}};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
