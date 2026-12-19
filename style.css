@@ -123,3 +123,9 @@ article.nostalgia{--accent:#956329}
 .number .year-unit{transform:translateY(-.24em)}
 .dark .watermark .logo[src*="/brands/"][src$=".svg"]{filter:invert(1)}
 .dark .watermark .logo[src*="/brands/"][src$=".png"]{filter:brightness(1.35) drop-shadow(0 0 1px white)}
+#selectAll{width:100%;border:1px solid var(--line)}
+#hint:not(:empty){display:block;margin-top:8px;color:var(--muted)}
+#settings{overflow-y:auto}
+article.gaming{--accent:#266e6d}
+article.anime{--accent:#ae5438}
+article h3{overflow-wrap:anywhere;text-wrap:balance}

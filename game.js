@@ -2,6 +2,8 @@
 const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const icons = {
+  anime:'M2 12Q12 0 22 12Q12 24 2 12ZM16 12A4 4 0 1 1 8 12A4 4 0 1 1 16 12M16 3L17 5L19 6L17 7L16 9L15 7L13 6L15 5Z',
+  gaming:'M7 6H17Q20 6 21 11L23 18Q22 22 19 19L15 15H9L5 19Q2 22 1 18L3 11Q4 6 7 6ZM6 11H10M8 9V13M16 12h.2M18 10h.2M12 6V3H15',
   creators:'M3 5Q12 3 21 5Q23 12 21 19Q12 21 3 19Q1 12 3 5ZM10 9L15 12L10 15Z',
   nostalgia:'M2 5H22V19H2ZM5 19L7 15H17L19 19M8 12a2 2 0 1 1 0-4 2 2 0 1 1 0 4H16a2 2 0 1 0 0-4 2 2 0 1 0 0 4',
   left:'M20 12H4m7-7-7 7 7 7', up:'M12 21V3m-7 7 7-7 7 7',down:'M12 3v18m-7-7 7 7 7-7',
@@ -22,13 +24,33 @@ function icon(name){
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[name]+'"/></svg>';
 }
 all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
-const metrics={channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
+const categories={gaming:'ألعاب',anime:'أنمي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
+const metrics={subscribers:'عدد المشتركين',release:'سنة إصدار اللعبة',air:'سنة بداية الأنمي',birth:'سنة ميلاد اللاعب',channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
 const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
-const prefs={mode:'mix',category:'tv',difficulty:'normal',dark:false,mute:false,bests:{}};
+const prefs={difficulty:'normal',dark:false,mute:false,bests:{}};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
 function save(){try{localStorage.setItem('ksa-game-v1',JSON.stringify(prefs))}catch{}}
-const mode=()=>prefs.mode==='mix'?'mix':prefs.category;
+const keys=Object.keys(categories);
+const previousSelection=prefs.mode==='single'?[prefs.category]:keys;
+const stored=Array.isArray(prefs.selected)?prefs.selected:previousSelection;
+prefs.selected=keys.filter(k=>stored.includes(k));
+if(!prefs.selected.length)prefs.selected=[...keys];
+delete prefs.mode;
+delete prefs.category;
+const mode=()=>prefs.selected.length===keys.length?'mix':[...prefs.selected].sort().join('+');
+function selectionName(){
+  const n=prefs.selected.length;
+  if(n===keys.length)return 'عشوائي (كل الفئات)';
+  return n===1?categories[prefs.selected[0]]:'مخصص ('+n+' فئات)';
+}
+const choices=$('[data-key=category]');
+for(const k of keys){
+  const button=document.createElement('button');
+  button.value=k;
+  button.textContent=categories[k];
+  choices.append(button);
+}
+$('#selectAll').onclick=()=>{prefs.selected=[...keys];settings();save()};
 function toggle(id,label,name){
   const b=$(id);
   b.title=label;
@@ -39,14 +61,25 @@ function settings(){
   document.documentElement.classList.toggle('dark',prefs.dark);
   toggle('#theme',prefs.dark?'الوضع الفاتح':'الوضع الداكن',prefs.dark?'sun':'moon');
   toggle('#sound',prefs.mute?'تشغيل الصوت':'كتم الصوت',prefs.mute?'mute':'sound');
-  $('[data-key=category]').hidden=prefs.mode==='mix';
-  all('[data-key] button').forEach(b=>b.setAttribute('aria-pressed',prefs[b.parentElement.dataset.key]===b.value));
-  $('#active').textContent=categories[mode()]+'   •   '+levels[prefs.difficulty];
+  $('#hint').textContent='';
+  $('#selectAll').setAttribute('aria-pressed',mode()==='mix');
+  all('[data-key=category] button').forEach(b=>b.setAttribute('aria-pressed',prefs.selected.includes(b.value)));
+  all('[data-key=difficulty] button').forEach(b=>b.setAttribute('aria-pressed',b.value===prefs.difficulty));
+  $('#active').textContent=selectionName()+' • '+levels[prefs.difficulty];
 }
 settings();
 all('[data-key] button').forEach(b=>b.onclick=()=>{
-  prefs[b.parentElement.dataset.key]=b.value;
-  settings(); save();
+  if(b.parentElement===choices){
+    const next=new Set(prefs.selected);
+    if(next.has(b.value))next.delete(b.value);
+    else next.add(b.value);
+    if(!next.size){
+      $('#hint').textContent='خلّ فئة واحدة على الأقل';
+      return;
+    }
+    prefs.selected=[...next];
+  }else prefs.difficulty=b.value;
+  settings();save();
 });
 for(const [id,key] of [['theme','dark'],['sound','mute']]){
   $('#'+id).onclick=()=>{prefs[key]=!prefs[key];settings();save()};
@@ -81,15 +114,22 @@ const decks=[],pick=list=>list[Math.floor(Math.random()*list.length)];
 let previous=[];
 function prepare(rows){
   const groups=new Map(),ids=new Set();
+  // A channel can supply a dated second metric without a duplicate card.
+  const snapshots=rows.filter(r=>r.category==='creators'&&Number.isFinite(r.subscribersMillions)
+    &&/^202[6-9]-[01]\d$/.test(r.asOf)&&r.subscribersSource).map(r=>({
+      ...r,id:r.id+'-subs',metricGroup:'subscribers',value:r.subscribersMillions,
+      displayUnit:'مليون مشترك',approximate:true,source:r.subscribersSource
+    }));
+  rows=rows.concat(snapshots);
   for(const row of rows){
     if(ids.has(row.id)||!Number.isFinite(row.value)||!metrics[row.metricGroup]||!categories[row.category])throw Error('Invalid item');
     ids.add(row.id);
-    const key=JSON.stringify([row.category,row.metricGroup,row.displayUnit]);
+    const key=JSON.stringify([row.category,row.metricGroup,row.displayUnit,row.metricGroup==="subscribers"?row.asOf:null]);
     if(!groups.has(key))groups.set(key,[]);
     groups.get(key).push(row);
   }
   for(const items of groups.values()){
-    if(items.length<2)continue;
+    if(items.length<4)continue;
     const pairs=[];
     items.forEach((a,i)=>items.slice(i+1).forEach(b=>pairs.push({a,b,gap:Math.abs(a.value-b.value)})));
     pairs.sort((x,y)=>x.gap-y.gap);
@@ -131,7 +171,7 @@ function unrestricted(deck){
   return deck.pairs.filter(p=>!previous.includes(p.a)&&!previous.includes(p.b)).slice(0,1);
 }
 function draw(){
-  const category=mode()==='mix'?pick([...new Set(decks.map(d=>d.category))]):mode();
+  const category=pick(prefs.selected);
   const deck=pick(decks.filter(d=>d.category===category));
   const key=prefs.difficulty;
   let queue=deck.queues[key];
@@ -187,7 +227,7 @@ function round(){
   [reference,target]=draw();
   $('#score').textContent=score;
   $('#best').textContent=best();
-  $('#question').textContent=metrics[target.metricGroup]+(target.displayUnit==='م'?' (ميلادي)':'')+' — أعلى أو أقل؟';
+  $('#question').textContent=metrics[target.metricGroup]+(target.metricGroup==='subscribers'?' • '+target.asOf:'')+(target.displayUnit==='م'?' (ميلادي)':'')+' — أعلى أو أقل؟';
   $('#vs').className='';
   $('#vs').textContent='ضد';
   all('article').forEach((card,index)=>{
@@ -239,7 +279,7 @@ function next(){
   if(win)return round();
   screen('end');
   $('#result').textContent=score;
-  $('#record').textContent='أفضل سلسلة لك في '+categories[mode()]+' • '+best();
+  $('#record').textContent='أفضل سلسلة لك في '+selectionName()+' • '+best();
   $('#quip').textContent=score===0?'نعتبرها تسخين؟':score<=3?'بداية طيبة، باقي نضبط الحدس!':score<=7?'قربت تصير مرجع العائلة!':'وش هالذاكرة؟ مخبّي موسوعة؟';
   $('#copy').hidden=true;
 }
