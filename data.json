@@ -8,7 +8,9 @@
     "value": 1927,
     "displayUnit": "م",
     "note": "تأسس في جدة ويُلقّب بالعميد.",
-    "source": "https://www.wikidata.org/wiki/Q309480"
+    "source": "https://www.wikidata.org/wiki/Q309480",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club2",
@@ -19,7 +21,9 @@
     "value": 1937,
     "displayUnit": "م",
     "note": "يلعب ديربي جدة أمام الاتحاد.",
-    "source": "https://www.wikidata.org/wiki/Q44441"
+    "source": "https://www.wikidata.org/wiki/Q44441",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club3",
@@ -30,7 +34,9 @@
     "value": 1945,
     "displayUnit": "م",
     "note": "مقرّه الدمام في المنطقة الشرقية.",
-    "source": "https://www.wikidata.org/wiki/Q72844"
+    "source": "https://www.wikidata.org/wiki/Q72844",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club4",
@@ -41,7 +47,9 @@
     "value": 1947,
     "displayUnit": "م",
     "note": "من ألقابه الليث الأبيض.",
-    "source": "https://www.wikidata.org/wiki/Q2636005"
+    "source": "https://www.wikidata.org/wiki/Q2636005",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club5",
@@ -52,7 +60,9 @@
     "value": 1954,
     "displayUnit": "م",
     "note": "يجمعه بالتعاون ديربي بريدة.",
-    "source": "https://www.wikidata.org/wiki/Q2986998"
+    "source": "https://www.wikidata.org/wiki/Q2986998",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club6",
@@ -63,7 +73,9 @@
     "value": 1955,
     "displayUnit": "م",
     "note": "شارك في أول مونديال للأندية عام 2000.",
-    "source": "https://www.wikidata.org/wiki/Q482764"
+    "source": "https://www.wikidata.org/wiki/Q482764",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club7",
@@ -74,7 +86,9 @@
     "value": 1956,
     "displayUnit": "م",
     "note": "حقق كأس الملك عام 2019.",
-    "source": "https://www.wikidata.org/wiki/Q2613971"
+    "source": "https://www.wikidata.org/wiki/Q2613971",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club8",
@@ -85,7 +99,9 @@
     "value": 1957,
     "displayUnit": "م",
     "note": "كان اسمه الأول الأولمبي.",
-    "source": "https://www.wikidata.org/wiki/Q73965"
+    "source": "https://www.wikidata.org/wiki/Q73965",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club9",
@@ -96,7 +112,9 @@
     "value": 1958,
     "displayUnit": "م",
     "note": "حقق الدوري السعودي عام 2013.",
-    "source": "https://www.wikidata.org/wiki/Q2701659"
+    "source": "https://www.wikidata.org/wiki/Q2701659",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club10",
@@ -107,7 +125,9 @@
     "value": 1878,
     "displayUnit": "م",
     "note": "بدأ باسم نيوتن هيث.",
-    "source": "https://www.wikidata.org/wiki/Q18656"
+    "source": "https://www.wikidata.org/wiki/Q18656",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club11",
@@ -118,7 +138,9 @@
     "value": 1886,
     "displayUnit": "م",
     "note": "أسسه عمال مصنع في وولويتش.",
-    "source": "https://www.wikidata.org/wiki/Q9617"
+    "source": "https://www.wikidata.org/wiki/Q9617",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club12",
@@ -129,7 +151,9 @@
     "value": 1892,
     "displayUnit": "م",
     "note": "يلعب مبارياته على ملعب أنفيلد.",
-    "source": "https://www.wikidata.org/wiki/Q1130849"
+    "source": "https://www.wikidata.org/wiki/Q1130849",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club13",
@@ -140,7 +164,9 @@
     "value": 1897,
     "displayUnit": "م",
     "note": "أسسه طلاب في تورينو.",
-    "source": "https://www.wikidata.org/wiki/Q1422"
+    "source": "https://www.wikidata.org/wiki/Q1422",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club14",
@@ -151,7 +177,9 @@
     "value": 1899,
     "displayUnit": "م",
     "note": "يجمعه بإنتر ديربي ميلانو.",
-    "source": "https://www.wikidata.org/wiki/Q1543"
+    "source": "https://www.wikidata.org/wiki/Q1543",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club15",
@@ -162,7 +190,9 @@
     "value": 1899,
     "displayUnit": "م",
     "note": "كان جوان غامبر من مؤسسيه.",
-    "source": "https://www.wikidata.org/wiki/Q7156"
+    "source": "https://www.wikidata.org/wiki/Q7156",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club16",
@@ -173,7 +203,9 @@
     "value": 1900,
     "displayUnit": "م",
     "note": "فاز بكأس أوروبا ثلاث مرات متتالية في السبعينيات.",
-    "source": "https://www.wikidata.org/wiki/Q15789"
+    "source": "https://www.wikidata.org/wiki/Q15789",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club17",
@@ -184,7 +216,9 @@
     "value": 1902,
     "displayUnit": "م",
     "note": "أُضيف لقب «ريال» عام 1920.",
-    "source": "https://www.wikidata.org/wiki/Q8682"
+    "source": "https://www.wikidata.org/wiki/Q8682",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club18",
@@ -195,7 +229,9 @@
     "value": 1905,
     "displayUnit": "م",
     "note": "ملعبه ستامفورد بريدج في لندن.",
-    "source": "https://www.wikidata.org/wiki/Q9616"
+    "source": "https://www.wikidata.org/wiki/Q9616",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club19",
@@ -206,7 +242,9 @@
     "value": 1908,
     "displayUnit": "م",
     "note": "يشتهر بقميصه الأزرق والأسود.",
-    "source": "https://www.wikidata.org/wiki/Q631"
+    "source": "https://www.wikidata.org/wiki/Q631",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "club20",
@@ -217,7 +255,9 @@
     "value": 1970,
     "displayUnit": "م",
     "note": "يلعب على ملعب حديقة الأمراء.",
-    "source": "https://www.wikidata.org/wiki/Q483020"
+    "source": "https://www.wikidata.org/wiki/Q483020",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch1",
@@ -228,7 +268,9 @@
     "value": 1964,
     "displayUnit": "م",
     "note": "ظهرت في معرض نيويورك العالمي.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Mustang"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Mustang",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch2",
@@ -239,7 +281,9 @@
     "value": 1972,
     "displayUnit": "م",
     "note": "بدأت كسيارة صغيرة ببابين.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Civic"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Civic",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch3",
@@ -250,7 +294,9 @@
     "value": 1974,
     "displayUnit": "م",
     "note": "صمّم جيلها الأول جورجيتو جوجيارو.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Golf"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Golf",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch4",
@@ -261,7 +307,9 @@
     "value": 1976,
     "displayUnit": "م",
     "note": "بدأت بهيكل هاتشباك بثلاثة أبواب.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Accord"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Accord",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch5",
@@ -272,7 +320,9 @@
     "value": 1986,
     "displayUnit": "م",
     "note": "تميّز جيلها الأول بمصابيح مستطيلة.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Wrangler"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Wrangler",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch6",
@@ -283,7 +333,9 @@
     "value": 1997,
     "displayUnit": "م",
     "note": "انطلقت في اليابان بمحرك هجين.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Prius"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Prius",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch7",
@@ -294,7 +346,9 @@
     "value": 1999,
     "displayUnit": "م",
     "note": "عرفها السوق الياباني باسم فيتز.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Yaris"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Yaris",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch8",
@@ -305,7 +359,9 @@
     "value": 2000,
     "displayUnit": "م",
     "note": "سُمّيت باسم مدينة في نيو مكسيكو.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Santa Fe"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Santa Fe",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch9",
@@ -316,7 +372,9 @@
     "value": 2002,
     "displayUnit": "م",
     "note": "أول سيارة دفع رباعي إنتاجية من بورشه.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cayenne"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cayenne",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch10",
@@ -327,7 +385,9 @@
     "value": 2008,
     "displayUnit": "م",
     "note": "جمعت بين السقف المائل والهيكل المرتفع.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · X6"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · X6",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch11",
@@ -338,7 +398,9 @@
     "value": 2009,
     "displayUnit": "م",
     "note": "كُشف عنها في شنغهاي.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Panamera"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Panamera",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch12",
@@ -349,7 +411,9 @@
     "value": 2010,
     "displayUnit": "م",
     "note": "تخفي مقابض الأبواب الخلفية قرب النوافذ.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Juke"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Juke",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch13",
@@ -360,7 +424,9 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "خلفت مورسييلاغو بمحرك من 12 أسطوانة.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Aventador"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Aventador",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch14",
@@ -371,7 +437,9 @@
     "value": 2012,
     "displayUnit": "م",
     "note": "سيارة كهربائية بباب خلفي يفتح مع الزجاج.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model S"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model S",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch15",
@@ -382,7 +450,9 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "تفتح أبوابها الخلفية لأعلى.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model X"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model X",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch16",
@@ -393,7 +463,9 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "بدأ طرحها التجاري في البرازيل.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kicks"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kicks",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch17",
@@ -404,7 +476,9 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "اسمها مستوحى من منطقة في هاواي.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kona"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kona",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch18",
@@ -415,7 +489,9 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "سُلّمت الدفعة الأولى في كاليفورنيا.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model 3"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model 3",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch19",
@@ -426,7 +502,9 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "تحمل اسم ألماسة شهيرة.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cullinan"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cullinan",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "launch20",
@@ -437,7 +515,9 @@
     "value": 2019,
     "displayUnit": "م",
     "note": "شهدت الهند الكشف العالمي الأول عنها.",
-    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Seltos"
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Seltos",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons1",
@@ -448,7 +528,9 @@
     "value": 10,
     "displayUnit": "مواسم",
     "note": "انتهى عرضه عام 2004.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Friends"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Friends",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons2",
@@ -459,7 +541,9 @@
     "value": 5,
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في ألباكركي.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Breaking Bad"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Breaking Bad",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons3",
@@ -470,7 +554,9 @@
     "value": 9,
     "displayUnit": "مواسم",
     "note": "صُوّر بأسلوب وثائقي ساخر.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · The Office (U.S.)"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · The Office (U.S.)",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons4",
@@ -481,7 +567,9 @@
     "value": 7,
     "displayUnit": "مواسم",
     "note": "يدور حول عالم الإعلان في نيويورك.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Mad Men"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Mad Men",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons5",
@@ -492,7 +580,9 @@
     "value": 8,
     "displayUnit": "مواسم",
     "note": "تدور أحداث المسلسل الأصلي في ميامي.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Dexter"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Dexter",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons6",
@@ -503,7 +593,9 @@
     "value": 5,
     "displayUnit": "مواسم",
     "note": "تلاه مسلسل المؤسس عثمان.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Resurrection: Ertugrul"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Resurrection: Ertugrul",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons7",
@@ -514,7 +606,9 @@
     "value": 6,
     "displayUnit": "مواسم",
     "note": "مقتبس من مسلسل بريطاني.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · House of Cards"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · House of Cards",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons8",
@@ -525,7 +619,9 @@
     "value": 11,
     "displayUnit": "مواسم",
     "note": "شخصية فريزر ظهرت أولًا في تشيرز.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Frasier"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Frasier",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons9",
@@ -536,7 +632,9 @@
     "value": 5,
     "displayUnit": "مواسم",
     "note": "تبدأ القصة مع المحقق جيم غوردون.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gotham"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gotham",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "seasons10",
@@ -547,7 +645,9 @@
     "value": 7,
     "displayUnit": "مواسم",
     "note": "تدور أحداثه في لوس أنجلوس.",
-    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · New Girl"
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · New Girl",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere1",
@@ -558,7 +658,9 @@
     "value": 1993,
     "displayUnit": "م",
     "note": "من بطولة ناصر القصبي وعبدالله السدحان.",
-    "source": "مرجع للمراجعة · السينما.كوم، طاش ما طاش ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، طاش ما طاش ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere2",
@@ -569,7 +671,9 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "أدّى ناصر القصبي شخصية دوخي.",
-    "source": "مرجع للمراجعة · السينما.كوم، مخرج 7"
+    "source": "مرجع للمراجعة · السينما.كوم، مخرج 7",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere3",
@@ -580,7 +684,9 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "عُرض أول مواسمه في رمضان.",
-    "source": "مرجع للمراجعة · السينما.كوم، سيلفي ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، سيلفي ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere4",
@@ -591,7 +697,9 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "تبدأ حكايته في الرياض في السبعينيات.",
-    "source": "مرجع للمراجعة · السينما.كوم، العاصوف ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، العاصوف ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere5",
@@ -602,7 +710,9 @@
     "value": 2021,
     "displayUnit": "م",
     "note": "أدى يعقوب الفرحان دور البطولة.",
-    "source": "مرجع للمراجعة · السينما.كوم، رشاش"
+    "source": "مرجع للمراجعة · السينما.كوم، رشاش",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere6",
@@ -613,7 +723,9 @@
     "value": 2006,
     "displayUnit": "م",
     "note": "تدور أحداثه في حارة الضبع.",
-    "source": "مرجع للمراجعة · السينما.كوم، باب الحارة ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، باب الحارة ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere7",
@@ -624,7 +736,9 @@
     "value": 1997,
     "displayUnit": "م",
     "note": "جمع أيمن زيدان ونورمان أسعد.",
-    "source": "مرجع للمراجعة · السينما.كوم، يوميات جميل وهناء"
+    "source": "مرجع للمراجعة · السينما.كوم، يوميات جميل وهناء",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere8",
@@ -635,7 +749,9 @@
     "value": 1977,
     "displayUnit": "م",
     "note": "من بطولة عبدالحسين عبدالرضا وسعد الفرج.",
-    "source": "مرجع للمراجعة · السينما.كوم، درب الزلق"
+    "source": "مرجع للمراجعة · السينما.كوم، درب الزلق",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere9",
@@ -646,7 +762,9 @@
     "value": 1987,
     "displayUnit": "م",
     "note": "كتب المسلسل أسامة أنور عكاشة.",
-    "source": "مرجع للمراجعة · السينما.كوم، ليالي الحلمية ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، ليالي الحلمية ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "premiere10",
@@ -657,7 +775,9 @@
     "value": 2010,
     "displayUnit": "م",
     "note": "تدور أحداثه في قرية المزاريطة.",
-    "source": "مرجع للمراجعة · السينما.كوم، الكبير أوي ج1"
+    "source": "مرجع للمراجعة · السينما.كوم، الكبير أوي ج1",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
   },
   {
     "id": "event1",
@@ -668,7 +788,9 @@
     "value": 1727,
     "displayUnit": "م",
     "note": "بدأ عهد الإمام محمد بن سعود.",
-    "source": "مرجع للمراجعة · يوم التأسيس، قصة التأسيس"
+    "source": "مرجع للمراجعة · يوم التأسيس، قصة التأسيس",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event2",
@@ -679,7 +801,9 @@
     "value": 1824,
     "displayUnit": "م",
     "note": "أسسها الإمام تركي بن عبدالله.",
-    "source": "مرجع للمراجعة · سعوديبيديا، الدولة السعودية الثانية"
+    "source": "مرجع للمراجعة · سعوديبيديا، الدولة السعودية الثانية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event3",
@@ -690,7 +814,9 @@
     "value": 1902,
     "displayUnit": "م",
     "note": "ارتبط الحدث بقصر المصمك.",
-    "source": "مرجع للمراجعة · سعوديبيديا، استرداد الرياض"
+    "source": "مرجع للمراجعة · سعوديبيديا، استرداد الرياض",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event4",
@@ -701,7 +827,9 @@
     "value": 1932,
     "displayUnit": "م",
     "note": "يوافق اليوم الوطني 23 سبتمبر.",
-    "source": "مرجع للمراجعة · سعوديبيديا، اليوم الوطني السعودي"
+    "source": "مرجع للمراجعة · سعوديبيديا، اليوم الوطني السعودي",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event5",
@@ -712,7 +840,9 @@
     "value": 1938,
     "displayUnit": "م",
     "note": "تحقق الاكتشاف في بئر الدمام رقم 7.",
-    "source": "مرجع للمراجعة · أرامكو، تاريخنا"
+    "source": "مرجع للمراجعة · أرامكو، تاريخنا",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event6",
@@ -723,7 +853,9 @@
     "value": 1945,
     "displayUnit": "م",
     "note": "كانت المملكة من الدول المؤسسة.",
-    "source": "مرجع للمراجعة · الأمم المتحدة، الدول الأعضاء"
+    "source": "مرجع للمراجعة · الأمم المتحدة، الدول الأعضاء",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event7",
@@ -734,7 +866,9 @@
     "value": 1957,
     "displayUnit": "م",
     "note": "أول جامعة في المملكة.",
-    "source": "مرجع للمراجعة · جامعة الملك سعود، نشأة الجامعة"
+    "source": "مرجع للمراجعة · جامعة الملك سعود، نشأة الجامعة",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event8",
@@ -745,7 +879,9 @@
     "value": 1960,
     "displayUnit": "م",
     "note": "شاركت السعودية في تأسيسها ببغداد.",
-    "source": "مرجع للمراجعة · أوبك، موجز تاريخ المنظمة"
+    "source": "مرجع للمراجعة · أوبك، موجز تاريخ المنظمة",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event9",
@@ -756,7 +892,9 @@
     "value": 1965,
     "displayUnit": "م",
     "note": "بدأ الإرسال بالأبيض والأسود.",
-    "source": "مرجع للمراجعة · سعوديبيديا، التلفزيون السعودي"
+    "source": "مرجع للمراجعة · سعوديبيديا، التلفزيون السعودي",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event10",
@@ -767,7 +905,9 @@
     "value": 1985,
     "displayUnit": "م",
     "note": "طار سلطان بن سلمان على متن ديسكفري.",
-    "source": "مرجع للمراجعة · ناسا، STS-51G"
+    "source": "مرجع للمراجعة · ناسا، STS-51G",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event11",
@@ -778,7 +918,9 @@
     "value": 1986,
     "displayUnit": "م",
     "note": "يربط الجسر السعودية بالبحرين.",
-    "source": "مرجع للمراجعة · المؤسسة العامة لجسر الملك فهد، عن الجسر"
+    "source": "مرجع للمراجعة · المؤسسة العامة لجسر الملك فهد، عن الجسر",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event12",
@@ -789,7 +931,9 @@
     "value": 1999,
     "displayUnit": "م",
     "note": "يقع في مركز الملك عبدالعزيز التاريخي.",
-    "source": "مرجع للمراجعة · هيئة المتاحف، المتحف الوطني السعودي"
+    "source": "مرجع للمراجعة · هيئة المتاحف، المتحف الوطني السعودي",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event13",
@@ -800,7 +944,9 @@
     "value": 2008,
     "displayUnit": "م",
     "note": "أول موقع سعودي في قائمة التراث العالمي.",
-    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1293"
+    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1293",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event14",
@@ -811,7 +957,9 @@
     "value": 2010,
     "displayUnit": "م",
     "note": "يتميّز الحي بعمارته النجدية.",
-    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1329"
+    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1329",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event15",
@@ -822,7 +970,9 @@
     "value": 2014,
     "displayUnit": "م",
     "note": "تشتهر ببيوتها ذات الرواشين الخشبية.",
-    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1361"
+    "source": "مرجع للمراجعة · مركز التراث العالمي، الموقع 1361",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event16",
@@ -833,7 +983,9 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "أُعلنت الرؤية في شهر أبريل.",
-    "source": "مرجع للمراجعة · رؤية السعودية 2030، قصة الرؤية"
+    "source": "مرجع للمراجعة · رؤية السعودية 2030، قصة الرؤية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event17",
@@ -844,7 +996,9 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "أُعلن المشروع في مبادرة مستقبل الاستثمار.",
-    "source": "مرجع للمراجعة · صندوق الاستثمارات العامة، نيوم"
+    "source": "مرجع للمراجعة · صندوق الاستثمارات العامة، نيوم",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event18",
@@ -855,7 +1009,9 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "يربط مكة المكرمة بالمدينة المنورة.",
-    "source": "مرجع للمراجعة · وكالة الأنباء السعودية، تدشين قطار الحرمين"
+    "source": "مرجع للمراجعة · وكالة الأنباء السعودية، تدشين قطار الحرمين",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event19",
@@ -866,7 +1022,9 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "عُقدت القمة افتراضيًا في نوفمبر.",
-    "source": "مرجع للمراجعة · مجموعة العشرين، قمة الرياض"
+    "source": "مرجع للمراجعة · مجموعة العشرين، قمة الرياض",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
   },
   {
     "id": "event20",
@@ -877,6 +1035,1733 @@
     "value": 2024,
     "displayUnit": "م",
     "note": "تضم الشبكة ستة مسارات.",
-    "source": "مرجع للمراجعة · الهيئة الملكية لمدينة الرياض، قطار الرياض"
+    "source": "مرجع للمراجعة · الهيئة الملكية لمدينة الرياض، قطار الرياض",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club21",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "جدة",
+    "subtitle": "السعودية",
+    "value": 1929,
+    "displayUnit": "م",
+    "note": "مقر النادي في جدة.",
+    "source": "https://www.wikidata.org/wiki/Q722557",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club22",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "أحد",
+    "subtitle": "السعودية",
+    "value": 1936,
+    "displayUnit": "م",
+    "note": "مقر النادي في المدينة المنورة.",
+    "source": "https://www.wikidata.org/wiki/Q2027736",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club23",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الوحدة",
+    "subtitle": "السعودية",
+    "value": 1945,
+    "displayUnit": "م",
+    "note": "مقر النادي في مكة المكرمة.",
+    "source": "https://www.wikidata.org/wiki/Q812713",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club24",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الخليج",
+    "subtitle": "السعودية",
+    "value": 1945,
+    "displayUnit": "م",
+    "note": "مقر النادي في سيهات.",
+    "source": "https://www.wikidata.org/wiki/Q2027718",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club25",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "هجر",
+    "subtitle": "السعودية",
+    "value": 1950,
+    "displayUnit": "م",
+    "note": "مقر النادي في الهفوف.",
+    "source": "https://www.wikidata.org/wiki/Q2359560",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club26",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الفيحاء",
+    "subtitle": "السعودية",
+    "value": 1951,
+    "displayUnit": "م",
+    "note": "مقر النادي في المجمعة.",
+    "source": "https://www.wikidata.org/wiki/Q20081435",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club27",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الرياض",
+    "subtitle": "السعودية",
+    "value": 1953,
+    "displayUnit": "م",
+    "note": "مقر النادي في الرياض.",
+    "source": "https://www.wikidata.org/wiki/Q2655899",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club28",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الفيصلي",
+    "subtitle": "السعودية",
+    "value": 1954,
+    "displayUnit": "م",
+    "note": "مقر النادي في حرمة.",
+    "source": "https://www.wikidata.org/wiki/Q2829334",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club29",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "توتنهام",
+    "subtitle": "إنجلترا",
+    "value": 1882,
+    "displayUnit": "م",
+    "note": "مقر النادي في لندن.",
+    "source": "https://www.wikidata.org/wiki/Q18741",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club30",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "إشبيلية",
+    "subtitle": "إسبانيا",
+    "value": 1890,
+    "displayUnit": "م",
+    "note": "مقر النادي في إشبيلية.",
+    "source": "https://www.wikidata.org/wiki/Q10329",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club31",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "نيوكاسل يونايتد",
+    "subtitle": "إنجلترا",
+    "value": 1892,
+    "displayUnit": "م",
+    "note": "مقر النادي في نيوكاسل.",
+    "source": "https://www.wikidata.org/wiki/Q18716",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club32",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "بورتو",
+    "subtitle": "البرتغال",
+    "value": 1893,
+    "displayUnit": "م",
+    "note": "مقر النادي في بورتو.",
+    "source": "https://www.wikidata.org/wiki/Q128446",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club33",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "بوروسيا دورتموند",
+    "subtitle": "ألمانيا",
+    "value": 1909,
+    "displayUnit": "م",
+    "note": "مقر النادي في دورتموند.",
+    "source": "https://www.wikidata.org/wiki/Q41420",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club34",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "فالنسيا",
+    "subtitle": "إسبانيا",
+    "value": 1919,
+    "displayUnit": "م",
+    "note": "مقر النادي في فالنسيا.",
+    "source": "https://www.wikidata.org/wiki/Q10333",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "club35",
+    "category": "football",
+    "metricGroup": "club",
+    "title": "الصفا",
+    "subtitle": "السعودية",
+    "value": 1947,
+    "displayUnit": "م",
+    "note": "مقر النادي في صفوى.",
+    "source": "https://www.wikidata.org/wiki/Q7272740",
+    "image": "assets/images/football.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch21",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "أستون مارتن DB11",
+    "subtitle": "بريطانيا",
+    "value": 2016,
+    "displayUnit": "م",
+    "note": "خلفت طراز DB9.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · DB11",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch22",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "أودي TT",
+    "subtitle": "ألمانيا",
+    "value": 1998,
+    "displayUnit": "م",
+    "note": "منحتها أقواس العجلات شكلها الدائري المميز.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · TT",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch23",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "أودي Q5",
+    "subtitle": "ألمانيا",
+    "value": 2008,
+    "displayUnit": "م",
+    "note": "ظهر الجيل الأول في معرض بكين.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Q5",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch24",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بي إم دبليو X1",
+    "subtitle": "ألمانيا",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "أصغر من شقيقتها X3.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · X1",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch25",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بي إم دبليو i3",
+    "subtitle": "ألمانيا",
+    "value": 2013,
+    "displayUnit": "م",
+    "note": "استُخدمت ألياف الكربون في هيكل المقصورة.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · i3",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch26",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بي إم دبليو i8",
+    "subtitle": "ألمانيا",
+    "value": 2014,
+    "displayUnit": "م",
+    "note": "سيارة هجينة بأبواب تفتح للأعلى.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · i8",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch27",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بوغاتي شيرون",
+    "subtitle": "فرنسا",
+    "value": 2016,
+    "displayUnit": "م",
+    "note": "سُمّيت باسم المتسابق لويس شيرون.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Chiron",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch28",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بوغاتي فيرون",
+    "subtitle": "فرنسا",
+    "value": 2005,
+    "displayUnit": "م",
+    "note": "محركها يضم 16 أسطوانة.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Veyron",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch29",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "كيا EV6",
+    "subtitle": "كوريا الجنوبية",
+    "value": 2021,
+    "displayUnit": "م",
+    "note": "فازت بجائزة سيارة العام الأوروبية في 2022.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · EV6",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch30",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "كيا ستينغر",
+    "subtitle": "كوريا الجنوبية",
+    "value": 2017,
+    "displayUnit": "م",
+    "note": "ظهرت لأول مرة في معرض ديترويت.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Stinger",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch31",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "لامبورغيني هوراكان",
+    "subtitle": "إيطاليا",
+    "value": 2014,
+    "displayUnit": "م",
+    "note": "حلّت محل غالاردو.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Huracan",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch32",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "مازدا RX-8",
+    "subtitle": "اليابان",
+    "value": 2003,
+    "displayUnit": "م",
+    "note": "تشتهر بمحركها الدوّار.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · RX-8",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch33",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "نيسان 350Z",
+    "subtitle": "اليابان",
+    "value": 2002,
+    "displayUnit": "م",
+    "note": "عادت بها نيسان إلى سلسلة زد.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · 350Z",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch34",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "نيسان ليف",
+    "subtitle": "اليابان",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "تعمل بالكهرباء بالكامل.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Leaf",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "launch35",
+    "category": "cars",
+    "metricGroup": "launch",
+    "title": "بورشه تايكان",
+    "subtitle": "ألمانيا",
+    "value": 2019,
+    "displayUnit": "م",
+    "note": "أول سيارة كهربائية بالكامل من إنتاج بورشه التسلسلي.",
+    "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Taycan",
+    "image": "assets/images/cars.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons11",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "يوميات مصاص دماء",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 8,
+    "displayUnit": "مواسم",
+    "note": "تدور أحداثه في بلدة ميستيك فولز.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · The Vampire Diaries",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons12",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "كان يا ما كان",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 7,
+    "displayUnit": "مواسم",
+    "note": "يجمع شخصيات من حكايات شعبية مختلفة.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Once Upon a Time",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons13",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "بيرسون أوف إنترست",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 5,
+    "displayUnit": "مواسم",
+    "note": "تبدأ القصة بآلة تتوقع الجرائم.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Person of Interest",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons14",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "غوسيب غيرل",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 6,
+    "displayUnit": "مواسم",
+    "note": "تدور أحداث النسخة الأصلية في نيويورك.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gossip Girl",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons15",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "فتيات غيلمور",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 7,
+    "displayUnit": "مواسم",
+    "note": "تدور الحكاية حول لوريلاي وابنتها روري.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Gilmore Girls",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons16",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "ستار تريك فوياجر",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 7,
+    "displayUnit": "مواسم",
+    "note": "تقود السفينة الكابتن جانواي.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Star Trek: Voyager",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons17",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "ذات سفنتيز شو",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 8,
+    "displayUnit": "مواسم",
+    "note": "تدور أحداثه في ولاية ويسكونسن.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · That '70s Show",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons18",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "سكاندل",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 7,
+    "displayUnit": "مواسم",
+    "note": "تلعب كيري واشنطن دور أوليفيا بوب.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Scandal",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons19",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "غلي",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 6,
+    "displayUnit": "مواسم",
+    "note": "يتابع ناديًا للغناء في مدرسة ثانوية.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Glee",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "seasons20",
+    "category": "tv",
+    "metricGroup": "seasons",
+    "title": "تشيرز",
+    "subtitle": "المسلسل الأمريكي الأصلي",
+    "value": 11,
+    "displayUnit": "مواسم",
+    "note": "من شخصياته الطبيب فريزر كرين.",
+    "source": "https://github.com/MadoDoctor/EDA-Project-Netflix/blob/HEAD/netflix_titles.csv · Cheers",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "premiere11",
+    "category": "tv",
+    "metricGroup": "premiere",
+    "title": "خالتي قماشة",
+    "subtitle": "الكويت",
+    "value": 1983,
+    "displayUnit": "م",
+    "note": "أدّت حياة الفهد دور قماشة.",
+    "source": "مرجع للمراجعة · السينما.كوم، خالتي قماشة",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "premiere12",
+    "category": "tv",
+    "metricGroup": "premiere",
+    "title": "لن أعيش في جلباب أبي",
+    "subtitle": "مصر",
+    "value": 1996,
+    "displayUnit": "م",
+    "note": "يجسّد نور الشريف شخصية عبدالغفور البرعي.",
+    "source": "مرجع للمراجعة · السينما.كوم، لن أعيش في جلباب أبي",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "premiere13",
+    "category": "tv",
+    "metricGroup": "premiere",
+    "title": "عائلة الحاج متولي",
+    "subtitle": "مصر",
+    "value": 2001,
+    "displayUnit": "م",
+    "note": "كتب المسلسل مصطفى محرم.",
+    "source": "مرجع للمراجعة · السينما.كوم، عائلة الحاج متولي",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "premiere14",
+    "category": "tv",
+    "metricGroup": "premiere",
+    "title": "بيني وبينك",
+    "subtitle": "السعودية",
+    "value": 2007,
+    "displayUnit": "م",
+    "note": "من شخصياته مفرح ومناحي.",
+    "source": "مرجع للمراجعة · السينما.كوم، بيني وبينك",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "premiere15",
+    "category": "tv",
+    "metricGroup": "premiere",
+    "title": "ما وراء الطبيعة",
+    "subtitle": "مصر",
+    "value": 2020,
+    "displayUnit": "م",
+    "note": "مقتبس من روايات أحمد خالد توفيق.",
+    "source": "مرجع للمراجعة · السينما.كوم، ما وراء الطبيعة",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event21",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "تصدير أول شحنة نفط",
+    "subtitle": "رأس تنورة",
+    "value": 1939,
+    "displayUnit": "م",
+    "note": "حضَر الملك عبدالعزيز مراسم شحن الناقلة.",
+    "source": "مرجع للمراجعة · أرامكو، تصدير أول شحنة نفط",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event22",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "انطلاق الخطوط السعودية",
+    "subtitle": "جدة",
+    "value": 1945,
+    "displayUnit": "م",
+    "note": "بدأت بطائرة من طراز دي سي 3.",
+    "source": "مرجع للمراجعة · الخطوط السعودية، انطلاق الخطوط السعودية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event23",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "تأسيس مؤسسة النقد",
+    "subtitle": "النظام المالي",
+    "value": 1952,
+    "displayUnit": "م",
+    "note": "اسمها اليوم البنك المركزي السعودي.",
+    "source": "مرجع للمراجعة · البنك المركزي السعودي، تأسيس مؤسسة النقد",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event24",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "إنشاء وزارة المعارف",
+    "subtitle": "التعليم",
+    "value": 1953,
+    "displayUnit": "م",
+    "note": "كان الملك فهد أول وزير للمعارف.",
+    "source": "مرجع للمراجعة · وزارة التعليم، إنشاء وزارة المعارف",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event25",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "إنشاء كلية البترول والمعادن",
+    "subtitle": "الظهران",
+    "value": 1963,
+    "displayUnit": "م",
+    "note": "أصبحت جامعة الملك فهد للبترول والمعادن.",
+    "source": "مرجع للمراجعة · جامعة الملك فهد للبترول والمعادن، إنشاء كلية البترول والمعادن",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event26",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "إنشاء الهيئة الملكية للجبيل وينبع",
+    "subtitle": "الصناعة",
+    "value": 1975,
+    "displayUnit": "م",
+    "note": "تولت تطوير المدينتين الصناعيتين.",
+    "source": "مرجع للمراجعة · الهيئة الملكية للجبيل وينبع، إنشاء الهيئة الملكية للجبيل وينبع",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event27",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "انعقاد أول قمة خليجية",
+    "subtitle": "التعاون الخليجي",
+    "value": 1981,
+    "displayUnit": "م",
+    "note": "تستضيف الرياض مقر الأمانة العامة للمجلس.",
+    "source": "مرجع للمراجعة · مجلس التعاون الخليجي، انعقاد أول قمة خليجية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event28",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "افتتاح مطار الملك خالد",
+    "subtitle": "الرياض",
+    "value": 1983,
+    "displayUnit": "م",
+    "note": "يقع شمال مدينة الرياض.",
+    "source": "مرجع للمراجعة · مطارات الرياض، افتتاح مطار الملك خالد",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event29",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "صدور النظام الأساسي للحكم",
+    "subtitle": "الأنظمة السعودية",
+    "value": 1992,
+    "displayUnit": "م",
+    "note": "صدر بالأمر الملكي رقم أ/90.",
+    "source": "مرجع للمراجعة · هيئة الخبراء بمجلس الوزراء، صدور النظام الأساسي للحكم",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event30",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "أول مشاركة سعودية في كأس العالم",
+    "subtitle": "الولايات المتحدة",
+    "value": 1994,
+    "displayUnit": "م",
+    "note": "تأهل الأخضر إلى دور الـ16.",
+    "source": "مرجع للمراجعة · فيفا، أول مشاركة سعودية في كأس العالم",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event31",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "انضمام السعودية لمنظمة التجارة العالمية",
+    "subtitle": "التجارة",
+    "value": 2005,
+    "displayUnit": "م",
+    "note": "أصبحت المملكة العضو رقم 149.",
+    "source": "مرجع للمراجعة · منظمة التجارة العالمية، انضمام السعودية لمنظمة التجارة العالمية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event32",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "افتتاح جامعة كاوست",
+    "subtitle": "ثول",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "تقع على ساحل البحر الأحمر.",
+    "source": "مرجع للمراجعة · جامعة الملك عبدالله للعلوم والتقنية، افتتاح جامعة كاوست",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event33",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "تسجيل الفنون الصخرية بحائل",
+    "subtitle": "جبة والشويمس",
+    "value": 2015,
+    "displayUnit": "م",
+    "note": "يضم الموقع رسومًا ونقوشًا صخرية.",
+    "source": "مرجع للمراجعة · اليونسكو 1472، تسجيل الفنون الصخرية بحائل",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event34",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "تسجيل منطقة حِمى الثقافية",
+    "subtitle": "نجران",
+    "value": 2021,
+    "displayUnit": "م",
+    "note": "تقع على طريق قديم للقوافل.",
+    "source": "مرجع للمراجعة · اليونسكو 1619، تسجيل منطقة حِمى الثقافية",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "event35",
+    "category": "history",
+    "metricGroup": "event",
+    "title": "تسجيل محمية عروق بني معارض",
+    "subtitle": "الربع الخالي",
+    "value": 2023,
+    "displayUnit": "م",
+    "note": "أول موقع طبيعي سعودي في قائمة التراث العالمي.",
+    "source": "مرجع للمراجعة · اليونسكو 1699، تسجيل محمية عروق بني معارض",
+    "image": "assets/images/history.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20231",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "عائلة مشيع",
+    "subtitle": "mmoshaya",
+    "value": 22.6,
+    "displayUnit": "مليون مشترك",
+    "note": "يشارك محمد مشيع يوميات عائلته.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · mmoshaya",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20232",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "بندريتا",
+    "subtitle": "BanderitaX",
+    "value": 13.3,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر بتجربة الألعاب والتحديات.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · BanderitaX",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20233",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "شبكة ألعاب العرب",
+    "subtitle": "Arab Games Network",
+    "value": 18.6,
+    "displayUnit": "مليون مشترك",
+    "note": "تقدّم القناة تجارب ألعاب بتعليق عربي.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Arab Games Network",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20234",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "أبو فلة",
+    "subtitle": "AboFlah",
+    "value": 30.5,
+    "displayUnit": "مليون مشترك",
+    "note": "نظّم بثًا خيريًا من غرفة زجاجية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · AboFlah",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20235",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "نور ستارز",
+    "subtitle": "Noor Stars",
+    "value": 20.2,
+    "displayUnit": "مليون مشترك",
+    "note": "تجمع بين اليوميات والتحديات.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Noor Stars",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20236",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "شفا",
+    "subtitle": "shfa",
+    "value": 38.4,
+    "displayUnit": "مليون مشترك",
+    "note": "تقدّم قصصًا ومقاطع عائلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · shfa",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20237",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "طيور الجنة",
+    "subtitle": "Toyoraljanahtv",
+    "value": 30.2,
+    "displayUnit": "مليون مشترك",
+    "note": "بدأت كقناة تلفزيونية للأطفال.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Toyoraljanahtv",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20238",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "سوبركار بلوندي",
+    "subtitle": "Supercar Blondie",
+    "value": 14.1,
+    "displayUnit": "مليون مشترك",
+    "note": "تعرض سيارات نادرة ونماذج مستقبلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Supercar Blondie",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs20239",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "مستر بيست",
+    "subtitle": "MrBeast",
+    "value": 166.0,
+    "displayUnit": "مليون مشترك",
+    "note": "اسمه جيمي دونالدسون.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · MrBeast",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202310",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "بيوديباي",
+    "subtitle": "PewDiePie",
+    "value": 111.0,
+    "displayUnit": "مليون مشترك",
+    "note": "بدأ بمقاطع التعليق على الألعاب.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · PewDiePie",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202311",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "دود بيرفكت",
+    "subtitle": "Dude Perfect",
+    "value": 59.5,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر الفريق بالرميات الرياضية الصعبة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dude Perfect",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202312",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "مارك بلاير",
+    "subtitle": "Markiplier",
+    "value": 35.2,
+    "displayUnit": "مليون مشترك",
+    "note": "من أشهر مقاطعه تجارب ألعاب الرعب.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Markiplier",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202313",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "دريم",
+    "subtitle": "Dream",
+    "value": 31.7,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر بمطاردات ماينكرافت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dream",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202314",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "دان تي دي إم",
+    "subtitle": "DanTDM",
+    "value": 27.4,
+    "displayUnit": "مليون مشترك",
+    "note": "كان اسم قناته يشير إلى عربة ألماس.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · DanTDM",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202315",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "مارك روبر",
+    "subtitle": "Mark Rober",
+    "value": 24.6,
+    "displayUnit": "مليون مشترك",
+    "note": "عمل مهندسًا في مختبر الدفع النفاث.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mark Rober",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202316",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "دانيال لابيل",
+    "subtitle": "Daniel LaBelle",
+    "value": 24.1,
+    "displayUnit": "مليون مشترك",
+    "note": "يمثّل مواقف يومية بأسلوب كوميدي صامت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Daniel LaBelle",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202317",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "بريستون",
+    "subtitle": "Preston",
+    "value": 24.0,
+    "displayUnit": "مليون مشترك",
+    "note": "يقدّم تحديات داخل الألعاب وخارجها.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Preston",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202318",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "كولينز كي",
+    "subtitle": "Collins Key",
+    "value": 23.9,
+    "displayUnit": "مليون مشترك",
+    "note": "بدأ بتقديم عروض الخدع البصرية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Collins Key",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202319",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "نينجا",
+    "subtitle": "Ninja",
+    "value": 23.7,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر ببث مباريات فورتنايت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ninja",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202320",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "فيز رغ",
+    "subtitle": "FaZe Rug",
+    "value": 23.7,
+    "displayUnit": "مليون مشترك",
+    "note": "يقدّم مقاطع تحديات مع عائلته.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · FaZe Rug",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202321",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "جيلي",
+    "subtitle": "Jelly",
+    "value": 23.5,
+    "displayUnit": "مليون مشترك",
+    "note": "صانع محتوى ألعاب من هولندا.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jelly",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202322",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "آلان بيكر",
+    "subtitle": "Alan Becker",
+    "value": 22.9,
+    "displayUnit": "مليون مشترك",
+    "note": "يحرّك شخصيات خطية على شاشة الكمبيوتر.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Alan Becker",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202323",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "توأم ستوكس",
+    "subtitle": "Stokes Twins",
+    "value": 21.8,
+    "displayUnit": "مليون مشترك",
+    "note": "يقود القناة التوأم آلان وأليكس.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Stokes Twins",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202324",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "كورزغيزاغت",
+    "subtitle": "Kurzgesagt",
+    "value": 20.8,
+    "displayUnit": "مليون مشترك",
+    "note": "تشرح القناة العلوم بالرسوم المتحركة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Kurzgesagt",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202325",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "زاك كينغ",
+    "subtitle": "Zach King",
+    "value": 20.7,
+    "displayUnit": "مليون مشترك",
+    "note": "يصنع خدعًا بصرية بالمونتاج.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Zach King",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202326",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "في سوس",
+    "subtitle": "Vsauce",
+    "value": 19.3,
+    "displayUnit": "مليون مشترك",
+    "note": "يبدأ مايكل ستيفنز حلقاته بأسئلة غير مألوفة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Vsauce",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202327",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "دار مان",
+    "subtitle": "Dhar Mann",
+    "value": 18.4,
+    "displayUnit": "مليون مشترك",
+    "note": "ينتج قصصًا تمثيلية قصيرة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dhar Mann",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202328",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "هاو ريديكولس",
+    "subtitle": "How Ridiculous",
+    "value": 18.0,
+    "displayUnit": "مليون مشترك",
+    "note": "يجري الفريق الأسترالي تجارب من ارتفاعات كبيرة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · How Ridiculous",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202329",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "منظّرو الألعاب",
+    "subtitle": "The Game Theorists",
+    "value": 17.6,
+    "displayUnit": "مليون مشترك",
+    "note": "تبحث القناة في أسرار قصص الألعاب.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · The Game Theorists",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202330",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "ليزا كوشي",
+    "subtitle": "Liza Koshy",
+    "value": 17.1,
+    "displayUnit": "مليون مشترك",
+    "note": "بدأت بمقاطع قصيرة على فاين.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Liza Koshy",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202331",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "جوردان ماتر",
+    "subtitle": "Jordan Matter",
+    "value": 16.6,
+    "displayUnit": "مليون مشترك",
+    "note": "جمع بين التصوير والتحديات العائلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jordan Matter",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202332",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "مستر هوز ذا بوس",
+    "subtitle": "Mrwhosetheboss",
+    "value": 15.4,
+    "displayUnit": "مليون مشترك",
+    "note": "يقارن آرون مايني الهواتف والتقنيات.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mrwhosetheboss",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202333",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "فيريتاسيوم",
+    "subtitle": "Veritasium",
+    "value": 13.9,
+    "displayUnit": "مليون مشترك",
+    "note": "يقدّم ديريك مولر تجارب علمية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Veritasium",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202334",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "رايان تراهان",
+    "subtitle": "Ryan Trahan",
+    "value": 13.1,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر بتحدي البدء بسنت واحد.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ryan Trahan",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "subs202335",
+    "category": "creators",
+    "metricGroup": "subs2023",
+    "title": "كيسي نايستات",
+    "subtitle": "CaseyNeistat",
+    "value": 12.6,
+    "displayUnit": "مليون مشترك",
+    "note": "اشتهر بتصوير يومياته في نيويورك.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · CaseyNeistat",
+    "image": "assets/images/creators.svg",
+    "approximate": true,
+    "imageType": "logo"
+  },
+  {
+    "id": "debut1",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "نوكيا 3310",
+    "subtitle": "هاتف",
+    "value": 2000,
+    "displayUnit": "م",
+    "note": "من ألعابه الشهيرة الثعبان 2.",
+    "source": "مرجع للمراجعة · نوكيا 3310، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut2",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "آيفون الأول",
+    "subtitle": "هاتف",
+    "value": 2007,
+    "displayUnit": "م",
+    "note": "جمع الهاتف ومشغّل الموسيقى ومتصفح الإنترنت.",
+    "source": "مرجع للمراجعة · آيفون الأول، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut3",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بلايستيشن 1",
+    "subtitle": "جهاز ألعاب",
+    "value": 1994,
+    "displayUnit": "م",
+    "note": "انطلق أولًا في اليابان.",
+    "source": "مرجع للمراجعة · بلايستيشن 1، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut4",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بلايستيشن 2",
+    "subtitle": "جهاز ألعاب",
+    "value": 2000,
+    "displayUnit": "م",
+    "note": "كان يشغّل أفلام DVD أيضًا.",
+    "source": "مرجع للمراجعة · بلايستيشن 2، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut5",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بي إس بي",
+    "subtitle": "جهاز محمول",
+    "value": 2004,
+    "displayUnit": "م",
+    "note": "استخدم أقراصًا صغيرة تسمّى UMD.",
+    "source": "مرجع للمراجعة · بي إس بي، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut6",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "غيم بوي",
+    "subtitle": "جهاز محمول",
+    "value": 1989,
+    "displayUnit": "م",
+    "note": "ارتبط اسمه بلعبة تتريس.",
+    "source": "مرجع للمراجعة · غيم بوي، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut7",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "إكس بوكس الأول",
+    "subtitle": "جهاز ألعاب",
+    "value": 2001,
+    "displayUnit": "م",
+    "note": "رافق إطلاقه الجزء الأول من هيلو.",
+    "source": "مرجع للمراجعة · إكس بوكس الأول، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut8",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "نينتندو وي",
+    "subtitle": "جهاز ألعاب",
+    "value": 2006,
+    "displayUnit": "م",
+    "note": "استخدم وحدة تحكم تستشعر الحركة.",
+    "source": "مرجع للمراجعة · نينتندو وي، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut9",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "كراش بانديكوت",
+    "subtitle": "لعبة",
+    "value": 1996,
+    "displayUnit": "م",
+    "note": "صدر أول جزء على بلايستيشن.",
+    "source": "مرجع للمراجعة · كراش بانديكوت، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut10",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بيبسي مان",
+    "subtitle": "لعبة",
+    "value": 1999,
+    "displayUnit": "م",
+    "note": "صدرت في اليابان على بلايستيشن.",
+    "source": "مرجع للمراجعة · بيبسي مان، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut11",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "باك مان",
+    "subtitle": "لعبة أركيد",
+    "value": 1980,
+    "displayUnit": "م",
+    "note": "الهدف جمع النقاط وتفادي الأشباح.",
+    "source": "مرجع للمراجعة · باك مان، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut12",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سوبر ماريو برذرز",
+    "subtitle": "لعبة",
+    "value": 1985,
+    "displayUnit": "م",
+    "note": "بدأت مغامرات هذا الإصدار على فاميكوم.",
+    "source": "مرجع للمراجعة · سوبر ماريو برذرز، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut13",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سونيك القنفذ",
+    "subtitle": "لعبة",
+    "value": 1991,
+    "displayUnit": "م",
+    "note": "ظهر أول جزء على جهاز سيغا ميغا درايف.",
+    "source": "مرجع للمراجعة · سونيك القنفذ، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/pad.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut14",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "أنغري بيردز",
+    "subtitle": "لعبة جوال",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "بدأت على أجهزة آيفون.",
+    "source": "مرجع للمراجعة · أنغري بيردز، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut15",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "فروت نينجا",
+    "subtitle": "لعبة جوال",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "طوّرها استوديو أسترالي.",
+    "source": "مرجع للمراجعة · فروت نينجا، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut16",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "صبواي سيرفرز",
+    "subtitle": "لعبة جوال",
+    "value": 2012,
+    "displayUnit": "م",
+    "note": "تدور المطاردة بين مسارات القطارات.",
+    "source": "مرجع للمراجعة · صبواي سيرفرز، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut17",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سبيستون",
+    "subtitle": "بث عربي",
+    "value": 2000,
+    "displayUnit": "م",
+    "note": "بدأت ضمن تلفزيون البحرين.",
+    "source": "مرجع للمراجعة · سبيستون، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut18",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "عدنان ولينا",
+    "subtitle": "العرض الياباني",
+    "value": 1978,
+    "displayUnit": "م",
+    "note": "أخرج المسلسل هاياو ميازاكي.",
+    "source": "مرجع للمراجعة · عدنان ولينا، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut19",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "المحقق كونان",
+    "subtitle": "العرض الياباني",
+    "value": 1996,
+    "displayUnit": "م",
+    "note": "اقتبس المسلسل من مانغا غوشو أوياما.",
+    "source": "مرجع للمراجعة · المحقق كونان، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut20",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سبونج بوب",
+    "subtitle": "العرض الأمريكي",
+    "value": 1999,
+    "displayUnit": "م",
+    "note": "ابتكره عالم أحياء بحرية.",
+    "source": "مرجع للمراجعة · سبونج بوب، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut21",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "فتيات القوة",
+    "subtitle": "العرض الأمريكي للمسلسل",
+    "value": 1998,
+    "displayUnit": "م",
+    "note": "تدور الأحداث في مدينة تاونسفيل.",
+    "source": "مرجع للمراجعة · فتيات القوة، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut22",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بوكيمون",
+    "subtitle": "العرض الياباني",
+    "value": 1997,
+    "displayUnit": "م",
+    "note": "بدأ المسلسل بعد ألعاب غيم بوي.",
+    "source": "مرجع للمراجعة · بوكيمون، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/tv.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut23",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "إم إس إن ماسنجر",
+    "subtitle": "دردشة",
+    "value": 1999,
+    "displayUnit": "م",
+    "note": "من ميزاته اللاحقة إرسال التنبيه المهتز.",
+    "source": "مرجع للمراجعة · إم إس إن ماسنجر، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut24",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "بلاك بيري ماسنجر",
+    "subtitle": "دردشة",
+    "value": 2005,
+    "displayUnit": "م",
+    "note": "استخدم رمز PIN لإضافة الأصدقاء.",
+    "source": "مرجع للمراجعة · بلاك بيري ماسنجر، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut25",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "واتساب",
+    "subtitle": "تطبيق",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "بدأ بفكرة عرض حالة المستخدم.",
+    "source": "مرجع للمراجعة · واتساب، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut26",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سناب شات",
+    "subtitle": "الإطلاق باسم بيكابو",
+    "value": 2011,
+    "displayUnit": "م",
+    "note": "كان التركيز على الصور المؤقتة.",
+    "source": "مرجع للمراجعة · سناب شات، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut27",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "إنستغرام",
+    "subtitle": "تطبيق",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "ظهر أولًا على آيفون.",
+    "source": "مرجع للمراجعة · إنستغرام، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut28",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "يوتيوب",
+    "subtitle": "موقع",
+    "value": 2005,
+    "displayUnit": "م",
+    "note": "صُوّر أول فيديو في حديقة حيوان.",
+    "source": "مرجع للمراجعة · يوتيوب، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/creators.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut29",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "جيميل",
+    "subtitle": "بريد إلكتروني",
+    "value": 2004,
+    "displayUnit": "م",
+    "note": "بدأ التسجيل بدعوات خاصة.",
+    "source": "مرجع للمراجعة · جيميل، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut30",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سكايب",
+    "subtitle": "مكالمات",
+    "value": 2003,
+    "displayUnit": "م",
+    "note": "اشتهر بمكالمات الصوت عبر الإنترنت.",
+    "source": "مرجع للمراجعة · سكايب، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/chat.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut31",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "ويندوز 95",
+    "subtitle": "نظام تشغيل",
+    "value": 1995,
+    "displayUnit": "م",
+    "note": "قدّم قائمة ابدأ وشريط المهام.",
+    "source": "مرجع للمراجعة · ويندوز 95، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/screen.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut32",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "ويندوز إكس بي",
+    "subtitle": "نظام تشغيل",
+    "value": 2001,
+    "displayUnit": "م",
+    "note": "اشتهر بخلفية التلال الخضراء.",
+    "source": "مرجع للمراجعة · ويندوز إكس بي، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/screen.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut33",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "سوني ووكمان",
+    "subtitle": "مشغّل موسيقى",
+    "value": 1979,
+    "displayUnit": "م",
+    "note": "شغّل الطراز الأول أشرطة الكاسيت.",
+    "source": "مرجع للمراجعة · سوني ووكمان، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/nostalgia.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut34",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "آيبود الأول",
+    "subtitle": "مشغّل موسيقى",
+    "value": 2001,
+    "displayUnit": "م",
+    "note": "اتّسع لنحو ألف أغنية.",
+    "source": "مرجع للمراجعة · آيبود الأول، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "debut35",
+    "category": "nostalgia",
+    "metricGroup": "debut",
+    "title": "آيباد الأول",
+    "subtitle": "جهاز لوحي",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "طُرح أولًا بنسخة واي فاي.",
+    "source": "مرجع للمراجعة · آيباد الأول، سنة الإصدار أو العرض الأول",
+    "image": "assets/images/phone.svg",
+    "imageType": "logo"
   }
 ]

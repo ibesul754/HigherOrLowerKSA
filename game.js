@@ -2,6 +2,8 @@
 const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const icons = {
+  creators:'M3 5Q12 3 21 5Q23 12 21 19Q12 21 3 19Q1 12 3 5ZM10 9L15 12L10 15Z',
+  nostalgia:'M2 5H22V19H2ZM5 19L7 15H17L19 19M8 12a2 2 0 1 1 0-4 2 2 0 1 1 0 4H16a2 2 0 1 0 0-4 2 2 0 1 0 0 4',
   left:'M20 12H4m7-7-7 7 7 7', up:'M12 21V3m-7 7 7-7 7 7',down:'M12 3v18m-7-7 7 7 7-7',
   gear:'M9 3l1-1h4l1 3 2 1 3-.5 2 4-2 2v2l2 2-2 4-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5-2-4 2-2v-2l-2-2 2-4 3 .5 2-1z M16 12a4 4 0 1 0-8 0 4 4 0 0 0 8 0',
   home:'M2 11l10-9 10 9M5 9v12h5v-7h4v7h5V9',
@@ -20,8 +22,8 @@ function icon(name){
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[name]+'"/></svg>';
 }
 all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات'};
-const metrics={event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
+const categories={mix:'عشوائي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز',nostalgia:'ذكريات'};
+const metrics={subs2023:'عدد المشتركين في 2023',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
 const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
 const prefs={mode:'mix',category:'tv',difficulty:'normal',dark:false,mute:false,bests:{}};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
@@ -105,11 +107,15 @@ function schedule(deck){
     const pool=[...stock],queue=[];
     let last=previous;
     while(pool.length){
-      const valid=pool.filter(p=>!last.includes(p.a)&&!last.includes(p.b));
-      if(!valid.length)break;
-      const pair=pick(valid);
+      // Sample without replacement, scanning only when blocked.
+      let i=Math.floor(Math.random()*pool.length);
+      const free=p=>!last.includes(p.a)&&!last.includes(p.b);
+      if(!free(pool[i]))i=pool.findIndex(free);
+      if(i<0)break;
+      const pair=pool[i];
       queue.push(pair);
-      pool.splice(pool.indexOf(pair),1);
+      pool[i]=pool[pool.length-1];
+      pool.pop();
       last=[pair.a,pair.b];
     }
     if(!pool.length)return queue;
@@ -145,11 +151,36 @@ function screen(name){
   $('#toast').textContent='';
   phase=name;
 }
+function watermark(card,item){
+  const layer=document.createElement('div');
+  layer.className='watermark';
+  layer.setAttribute('aria-hidden','true');
+  layer.innerHTML=icon(item.category);
+  card.prepend(layer);
+  if(!item.image)return;
+  const image=new Image();
+  image.alt='';
+  image.loading='lazy';
+  image.decoding='async';
+  image.className=item.imageType==='photo'?'photo':'logo';
+  image.onerror=()=>image.remove();
+  image.onload=()=>layer.replaceChildren(image);
+  image.src=item.image;
+  layer.append(image);
+}
 function number(el,value,item){
-  el.textContent=value+' ';
+  const digits=document.createElement('bdi');
+  digits.dir='ltr';
+  digits.textContent=value;
   const unit=document.createElement('span');
   unit.textContent=item.displayUnit==='مواسم'&&value>10?'موسمًا':item.displayUnit;
-  el.append(unit);
+  unit.classList.toggle('year-unit',item.displayUnit==='م');
+  el.replaceChildren(digits,unit);
+  if(item.approximate){
+    const badge=document.createElement('em');
+    badge.textContent='≈ تقريباً';
+    el.append(badge);
+  }
 }
 function round(){
   screen('play');
@@ -163,6 +194,7 @@ function round(){
     const item=index?target:reference;
     card.className=item.category;
     card.innerHTML='<small>'+icon(item.category)+categories[item.category]+'</small><h3></h3><p></p><div class="number">؟</div>';
+    watermark(card,item);
     card.querySelector('h3').textContent=item.title;
     card.querySelector('p').textContent=item.subtitle;
     if(!index)return number(card.lastChild,item.value,item);
@@ -181,7 +213,7 @@ function answer(direction){
   const el=$('article+article .number'),start=performance.now();
   function tick(now){
     const t=matchMedia('(prefers-reduced-motion:reduce)').matches?1:Math.min(1,Math.max(0,(now-start)/600));
-    number(el,Math.round(target.value*(1-(1-t)**3)),target);
+    number(el,t===1?target.value:Math.floor(target.value*(1-(1-t)**3)),target);
     if(t<1)frame=requestAnimationFrame(tick);
     else reveal();
   }
