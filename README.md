@@ -1,6 +1,6 @@
 # أعلى أو أقل
 
-لعبة عربية ثابتة من 210 عناصر و3270 مقارنة مختلفة في المستوى العادي. لا تحتاج مفتاحًا أو خادم تطبيقات. جميع موارد التشغيل محلية.
+لعبة عربية ثابتة من 257 عنصرًا و3819 مقارنة مختلفة في المستوى العادي. لا تحتاج مفتاحًا أو خادم تطبيقات. جميع موارد التشغيل محلية.
 
 ## التشغيل والنشر
 
@@ -23,14 +23,18 @@
 | history | event | م |
 | tv | premiere | م |
 | tv | seasons | مواسم |
-| creators | subs2023 | مليون مشترك |
+| creators | subsOct26 | مليون مشترك |
+| creators | subsDec26 | مليون مشترك |
+| creators | channelYear | م |
 | nostalgia | debut | م |
 
-كل فئة تضم 35 عنصرًا. تعني سنة الذكريات أول إصدار أو بث أصلي للعنصر المذكور. استخدم قيمة عددية بالملايين مثل 24.1 مع `"approximate": true` لأعداد المشتركين. عند إضافة بيانات من سنة أخرى، أنشئ مقياسًا مستقلًا لها كي تبقى المقارنة ضمن السنة نفسها.
+تضم فئة يوتيوبرز 82 قناة، وتضم كل فئة أخرى 35 عنصرًا. تعني سنة الذكريات أول إصدار أو بث أصلي للعنصر المذكور. استخدم قيمة عددية بالملايين مثل 24.1 مع `"approximate": true` لأعداد المشتركين. عند إضافة بيانات من سنة أخرى، أنشئ مقياسًا مستقلًا لها كي تبقى المقارنة ضمن السنة نفسها.
 
 ## صور البطاقات
 
-مجلد `assets/images/` يحتوي على رسومات SVG محلية مشتركة. استبدل أي ملف بالاسم نفسه لتحديث جميع البطاقات التي تستخدمه، ثم أعد تحميل الصفحة.
+يضم مجلد `assets/images/brands/` شعارات محلية لبطاقات الأندية والسيارات والذكريات. حقل imageSource يسجّل مصدر الملف من [Football Crests](https://github.com/football-logos/football-crests) و[Car Logos Dataset](https://github.com/filippofilip95/car-logos-dataset) و[Simple Icons](https://github.com/simple-icons/simple-icons). استُخدمت الشعارات للتعريف بأصحابها وتظل حقوق العلامات لأصحابها. شارات القنوات في `assets/images/channels/` مصممة من حروف الأسماء ولا تمثّل شعارات رسمية.
+
+توجد رسومات SVG مشتركة في `assets/images/` للبطاقات الأخرى. استبدل أي ملف بالاسم نفسه لتحديث جميع البطاقات التي تستخدمه، ثم أعد تحميل الصفحة.
 
 | الملفات | الاستخدام |
 |---|---|
@@ -55,7 +59,9 @@
 
 ## المراجع
 
-- الأعداد التقريبية للمشتركين من [Global YouTube Statistics 2023](https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv)، مقسومة على مليون. هذه لقطة تاريخية.
+- [جدول 18 أكتوبر 2026](https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv) يزوّد 35 بطاقة بقيم total_subscribers. التاريخ يخص نشر الملف، ويوم جمع كل رقم غير مذكور.
+- [جدول 18 ديسمبر 2026](https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv) يزوّد 19 قناة موسيقية بقيم subs. تُقسم الأعداد على مليون وتُعرض كتقديرات ثابتة داخل جدولها فقط.
+- [سنة إنشاء القناة](https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv) مأخوذة من created_year لعدد 28 قناة، منها القنوات السعودية والعربية. لا تُستخدم أعداد المشتركين القديمة.
 - سنوات فئة الذكريات من معلومات الإصدار المعروفة، ولم تُراجع جميعها من مصادر أولية.
 
 - قورنت تواريخ الأندية بحقل founded في [football-origins](https://github.com/Tristan-Hotham/football-origins/blob/HEAD/data/clubs.csv) المبني على ويكي بيانات. يحمل كل سجل رابط العنصر.

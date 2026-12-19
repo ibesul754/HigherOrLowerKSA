@@ -9,8 +9,9 @@
     "displayUnit": "م",
     "note": "تأسس في جدة ويُلقّب بالعميد.",
     "source": "https://www.wikidata.org/wiki/Q309480",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-ittihad.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-ittihad.png"
   },
   {
     "id": "club2",
@@ -22,8 +23,9 @@
     "displayUnit": "م",
     "note": "يلعب ديربي جدة أمام الاتحاد.",
     "source": "https://www.wikidata.org/wiki/Q44441",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-ahli.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-ahli.png"
   },
   {
     "id": "club3",
@@ -35,8 +37,9 @@
     "displayUnit": "م",
     "note": "مقرّه الدمام في المنطقة الشرقية.",
     "source": "https://www.wikidata.org/wiki/Q72844",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-ettifaq.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-ettifaq.png"
   },
   {
     "id": "club4",
@@ -48,8 +51,9 @@
     "displayUnit": "م",
     "note": "من ألقابه الليث الأبيض.",
     "source": "https://www.wikidata.org/wiki/Q2636005",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-shabab.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-shabab.png"
   },
   {
     "id": "club5",
@@ -74,8 +78,9 @@
     "displayUnit": "م",
     "note": "شارك في أول مونديال للأندية عام 2000.",
     "source": "https://www.wikidata.org/wiki/Q482764",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-nassr.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-nassr.png"
   },
   {
     "id": "club7",
@@ -87,8 +92,9 @@
     "displayUnit": "م",
     "note": "حقق كأس الملك عام 2019.",
     "source": "https://www.wikidata.org/wiki/Q2613971",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-taawoun.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-taawoun.png"
   },
   {
     "id": "club8",
@@ -100,8 +106,9 @@
     "displayUnit": "م",
     "note": "كان اسمه الأول الأولمبي.",
     "source": "https://www.wikidata.org/wiki/Q73965",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-hilal.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-hilal.png"
   },
   {
     "id": "club9",
@@ -113,8 +120,9 @@
     "displayUnit": "م",
     "note": "حقق الدوري السعودي عام 2013.",
     "source": "https://www.wikidata.org/wiki/Q2701659",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-fateh.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-fateh.png"
   },
   {
     "id": "club10",
@@ -126,8 +134,9 @@
     "displayUnit": "م",
     "note": "بدأ باسم نيوتن هيث.",
     "source": "https://www.wikidata.org/wiki/Q18656",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/manchester-united-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/manchester-united-fc.png"
   },
   {
     "id": "club11",
@@ -139,8 +148,9 @@
     "displayUnit": "م",
     "note": "أسسه عمال مصنع في وولويتش.",
     "source": "https://www.wikidata.org/wiki/Q9617",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/arsenal-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/arsenal-fc.png"
   },
   {
     "id": "club12",
@@ -152,8 +162,9 @@
     "displayUnit": "م",
     "note": "يلعب مبارياته على ملعب أنفيلد.",
     "source": "https://www.wikidata.org/wiki/Q1130849",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/liverpool-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/liverpool-fc.png"
   },
   {
     "id": "club13",
@@ -165,8 +176,9 @@
     "displayUnit": "م",
     "note": "أسسه طلاب في تورينو.",
     "source": "https://www.wikidata.org/wiki/Q1422",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/juventus-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ita/juventus-fc.png"
   },
   {
     "id": "club14",
@@ -178,8 +190,9 @@
     "displayUnit": "م",
     "note": "يجمعه بإنتر ديربي ميلانو.",
     "source": "https://www.wikidata.org/wiki/Q1543",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/ac-milan.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ita/ac-milan.png"
   },
   {
     "id": "club15",
@@ -191,8 +204,9 @@
     "displayUnit": "م",
     "note": "كان جوان غامبر من مؤسسيه.",
     "source": "https://www.wikidata.org/wiki/Q7156",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/fc-barcelona.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/esp/fc-barcelona.png"
   },
   {
     "id": "club16",
@@ -204,8 +218,9 @@
     "displayUnit": "م",
     "note": "فاز بكأس أوروبا ثلاث مرات متتالية في السبعينيات.",
     "source": "https://www.wikidata.org/wiki/Q15789",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/fc-bayern-munchen.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ger/fc-bayern-munchen.png"
   },
   {
     "id": "club17",
@@ -217,8 +232,9 @@
     "displayUnit": "م",
     "note": "أُضيف لقب «ريال» عام 1920.",
     "source": "https://www.wikidata.org/wiki/Q8682",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/real-madrid-cf.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/esp/real-madrid-cf.png"
   },
   {
     "id": "club18",
@@ -230,8 +246,9 @@
     "displayUnit": "م",
     "note": "ملعبه ستامفورد بريدج في لندن.",
     "source": "https://www.wikidata.org/wiki/Q9616",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/chelsea-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/chelsea-fc.png"
   },
   {
     "id": "club19",
@@ -243,8 +260,9 @@
     "displayUnit": "م",
     "note": "يشتهر بقميصه الأزرق والأسود.",
     "source": "https://www.wikidata.org/wiki/Q631",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/fc-internazionale-milano.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ita/fc-internazionale-milano.png"
   },
   {
     "id": "club20",
@@ -256,8 +274,9 @@
     "displayUnit": "م",
     "note": "يلعب على ملعب حديقة الأمراء.",
     "source": "https://www.wikidata.org/wiki/Q483020",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/paris-saint-germain-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/fra/paris-saint-germain-fc.png"
   },
   {
     "id": "launch1",
@@ -269,8 +288,9 @@
     "displayUnit": "م",
     "note": "ظهرت في معرض نيويورك العالمي.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Mustang",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/ford.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/ford.png"
   },
   {
     "id": "launch2",
@@ -282,8 +302,9 @@
     "displayUnit": "م",
     "note": "بدأت كسيارة صغيرة ببابين.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Civic",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/honda.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/honda.png"
   },
   {
     "id": "launch3",
@@ -295,8 +316,9 @@
     "displayUnit": "م",
     "note": "صمّم جيلها الأول جورجيتو جوجيارو.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Golf",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/volkswagen.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/volkswagen.png"
   },
   {
     "id": "launch4",
@@ -308,8 +330,9 @@
     "displayUnit": "م",
     "note": "بدأت بهيكل هاتشباك بثلاثة أبواب.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Accord",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/honda.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/honda.png"
   },
   {
     "id": "launch5",
@@ -321,8 +344,9 @@
     "displayUnit": "م",
     "note": "تميّز جيلها الأول بمصابيح مستطيلة.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Wrangler",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/jeep.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/jeep.png"
   },
   {
     "id": "launch6",
@@ -334,8 +358,9 @@
     "displayUnit": "م",
     "note": "انطلقت في اليابان بمحرك هجين.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Prius",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/toyota.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/toyota.png"
   },
   {
     "id": "launch7",
@@ -347,8 +372,9 @@
     "displayUnit": "م",
     "note": "عرفها السوق الياباني باسم فيتز.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Yaris",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/toyota.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/toyota.png"
   },
   {
     "id": "launch8",
@@ -360,8 +386,9 @@
     "displayUnit": "م",
     "note": "سُمّيت باسم مدينة في نيو مكسيكو.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Santa Fe",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/hyundai.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/hyundai.png"
   },
   {
     "id": "launch9",
@@ -373,8 +400,9 @@
     "displayUnit": "م",
     "note": "أول سيارة دفع رباعي إنتاجية من بورشه.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cayenne",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/porsche.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/porsche.png"
   },
   {
     "id": "launch10",
@@ -386,8 +414,9 @@
     "displayUnit": "م",
     "note": "جمعت بين السقف المائل والهيكل المرتفع.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · X6",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bmw.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bmw.png"
   },
   {
     "id": "launch11",
@@ -399,8 +428,9 @@
     "displayUnit": "م",
     "note": "كُشف عنها في شنغهاي.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Panamera",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/porsche.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/porsche.png"
   },
   {
     "id": "launch12",
@@ -412,8 +442,9 @@
     "displayUnit": "م",
     "note": "تخفي مقابض الأبواب الخلفية قرب النوافذ.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Juke",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nissan.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/nissan.png"
   },
   {
     "id": "launch13",
@@ -425,8 +456,9 @@
     "displayUnit": "م",
     "note": "خلفت مورسييلاغو بمحرك من 12 أسطوانة.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Aventador",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/lamborghini.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/lamborghini.png"
   },
   {
     "id": "launch14",
@@ -438,8 +470,9 @@
     "displayUnit": "م",
     "note": "سيارة كهربائية بباب خلفي يفتح مع الزجاج.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model S",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/tesla.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/tesla.png"
   },
   {
     "id": "launch15",
@@ -451,8 +484,9 @@
     "displayUnit": "م",
     "note": "تفتح أبوابها الخلفية لأعلى.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model X",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/tesla.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/tesla.png"
   },
   {
     "id": "launch16",
@@ -464,8 +498,9 @@
     "displayUnit": "م",
     "note": "بدأ طرحها التجاري في البرازيل.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kicks",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nissan.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/nissan.png"
   },
   {
     "id": "launch17",
@@ -477,8 +512,9 @@
     "displayUnit": "م",
     "note": "اسمها مستوحى من منطقة في هاواي.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Kona",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/hyundai.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/hyundai.png"
   },
   {
     "id": "launch18",
@@ -490,8 +526,9 @@
     "displayUnit": "م",
     "note": "سُلّمت الدفعة الأولى في كاليفورنيا.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Model 3",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/tesla.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/tesla.png"
   },
   {
     "id": "launch19",
@@ -503,8 +540,9 @@
     "displayUnit": "م",
     "note": "تحمل اسم ألماسة شهيرة.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Cullinan",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/rolls-royce.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/rolls-royce.png"
   },
   {
     "id": "launch20",
@@ -516,8 +554,9 @@
     "displayUnit": "م",
     "note": "شهدت الهند الكشف العالمي الأول عنها.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Seltos",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/kia.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/kia.png"
   },
   {
     "id": "seasons1",
@@ -1088,8 +1127,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في سيهات.",
     "source": "https://www.wikidata.org/wiki/Q2027718",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-khaleej.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-khaleej.png"
   },
   {
     "id": "club25",
@@ -1114,8 +1154,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في المجمعة.",
     "source": "https://www.wikidata.org/wiki/Q20081435",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-fayha.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-fayha.png"
   },
   {
     "id": "club27",
@@ -1127,8 +1168,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في الرياض.",
     "source": "https://www.wikidata.org/wiki/Q2655899",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-riyadh.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-riyadh.png"
   },
   {
     "id": "club28",
@@ -1140,8 +1182,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في حرمة.",
     "source": "https://www.wikidata.org/wiki/Q2829334",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/al-faisaly.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ksa/al-faisaly.png"
   },
   {
     "id": "club29",
@@ -1153,8 +1196,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في لندن.",
     "source": "https://www.wikidata.org/wiki/Q18741",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/tottenham-hotspur-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/tottenham-hotspur-fc.png"
   },
   {
     "id": "club30",
@@ -1166,8 +1210,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في إشبيلية.",
     "source": "https://www.wikidata.org/wiki/Q10329",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/sevilla-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/esp/sevilla-fc.png"
   },
   {
     "id": "club31",
@@ -1179,8 +1224,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في نيوكاسل.",
     "source": "https://www.wikidata.org/wiki/Q18716",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/newcastle-united-fc.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/eng/newcastle-united-fc.png"
   },
   {
     "id": "club32",
@@ -1192,8 +1238,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في بورتو.",
     "source": "https://www.wikidata.org/wiki/Q128446",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/fc-porto.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/por/fc-porto.png"
   },
   {
     "id": "club33",
@@ -1205,8 +1252,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في دورتموند.",
     "source": "https://www.wikidata.org/wiki/Q41420",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/borussia-dortmund.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/ger/borussia-dortmund.png"
   },
   {
     "id": "club34",
@@ -1218,8 +1266,9 @@
     "displayUnit": "م",
     "note": "مقر النادي في فالنسيا.",
     "source": "https://www.wikidata.org/wiki/Q10333",
-    "image": "assets/images/football.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/valencia-cf.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/football-logos/football-crests/HEAD/clubs/esp/valencia-cf.png"
   },
   {
     "id": "club35",
@@ -1244,8 +1293,9 @@
     "displayUnit": "م",
     "note": "خلفت طراز DB9.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · DB11",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/aston-martin.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/aston-martin.png"
   },
   {
     "id": "launch22",
@@ -1257,8 +1307,9 @@
     "displayUnit": "م",
     "note": "منحتها أقواس العجلات شكلها الدائري المميز.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · TT",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/audi.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/audi.png"
   },
   {
     "id": "launch23",
@@ -1270,8 +1321,9 @@
     "displayUnit": "م",
     "note": "ظهر الجيل الأول في معرض بكين.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Q5",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/audi.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/audi.png"
   },
   {
     "id": "launch24",
@@ -1283,8 +1335,9 @@
     "displayUnit": "م",
     "note": "أصغر من شقيقتها X3.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · X1",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bmw.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bmw.png"
   },
   {
     "id": "launch25",
@@ -1296,8 +1349,9 @@
     "displayUnit": "م",
     "note": "استُخدمت ألياف الكربون في هيكل المقصورة.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · i3",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bmw.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bmw.png"
   },
   {
     "id": "launch26",
@@ -1309,8 +1363,9 @@
     "displayUnit": "م",
     "note": "سيارة هجينة بأبواب تفتح للأعلى.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · i8",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bmw.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bmw.png"
   },
   {
     "id": "launch27",
@@ -1322,8 +1377,9 @@
     "displayUnit": "م",
     "note": "سُمّيت باسم المتسابق لويس شيرون.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Chiron",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bugatti.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bugatti.png"
   },
   {
     "id": "launch28",
@@ -1335,8 +1391,9 @@
     "displayUnit": "م",
     "note": "محركها يضم 16 أسطوانة.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Veyron",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/bugatti.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/bugatti.png"
   },
   {
     "id": "launch29",
@@ -1348,8 +1405,9 @@
     "displayUnit": "م",
     "note": "فازت بجائزة سيارة العام الأوروبية في 2022.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · EV6",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/kia.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/kia.png"
   },
   {
     "id": "launch30",
@@ -1361,8 +1419,9 @@
     "displayUnit": "م",
     "note": "ظهرت لأول مرة في معرض ديترويت.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Stinger",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/kia.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/kia.png"
   },
   {
     "id": "launch31",
@@ -1374,8 +1433,9 @@
     "displayUnit": "م",
     "note": "حلّت محل غالاردو.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Huracan",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/lamborghini.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/lamborghini.png"
   },
   {
     "id": "launch32",
@@ -1387,8 +1447,9 @@
     "displayUnit": "م",
     "note": "تشتهر بمحركها الدوّار.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · RX-8",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/mazda.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/mazda.png"
   },
   {
     "id": "launch33",
@@ -1400,8 +1461,9 @@
     "displayUnit": "م",
     "note": "عادت بها نيسان إلى سلسلة زد.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · 350Z",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nissan.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/nissan.png"
   },
   {
     "id": "launch34",
@@ -1413,8 +1475,9 @@
     "displayUnit": "م",
     "note": "تعمل بالكهرباء بالكامل.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Leaf",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nissan.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/nissan.png"
   },
   {
     "id": "launch35",
@@ -1426,8 +1489,9 @@
     "displayUnit": "م",
     "note": "أول سيارة كهربائية بالكامل من إنتاج بورشه التسلسلي.",
     "source": "https://github.com/gor3a/vehicle-makes-models/blob/HEAD/data/csv/makes-models.csv · Taycan",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/porsche.png",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/filippofilip95/car-logos-dataset/HEAD/logos/optimized/porsche.png"
   },
   {
     "id": "seasons11",
@@ -1820,496 +1884,6 @@
     "imageType": "logo"
   },
   {
-    "id": "subs20231",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "عائلة مشيع",
-    "subtitle": "mmoshaya",
-    "value": 22.6,
-    "displayUnit": "مليون مشترك",
-    "note": "يشارك محمد مشيع يوميات عائلته.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · mmoshaya",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20232",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "بندريتا",
-    "subtitle": "BanderitaX",
-    "value": 13.3,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر بتجربة الألعاب والتحديات.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · BanderitaX",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20233",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "شبكة ألعاب العرب",
-    "subtitle": "Arab Games Network",
-    "value": 18.6,
-    "displayUnit": "مليون مشترك",
-    "note": "تقدّم القناة تجارب ألعاب بتعليق عربي.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Arab Games Network",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20234",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "أبو فلة",
-    "subtitle": "AboFlah",
-    "value": 30.5,
-    "displayUnit": "مليون مشترك",
-    "note": "نظّم بثًا خيريًا من غرفة زجاجية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · AboFlah",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20235",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "نور ستارز",
-    "subtitle": "Noor Stars",
-    "value": 20.2,
-    "displayUnit": "مليون مشترك",
-    "note": "تجمع بين اليوميات والتحديات.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Noor Stars",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20236",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "شفا",
-    "subtitle": "shfa",
-    "value": 38.4,
-    "displayUnit": "مليون مشترك",
-    "note": "تقدّم قصصًا ومقاطع عائلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · shfa",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20237",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "طيور الجنة",
-    "subtitle": "Toyoraljanahtv",
-    "value": 30.2,
-    "displayUnit": "مليون مشترك",
-    "note": "بدأت كقناة تلفزيونية للأطفال.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Toyoraljanahtv",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20238",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "سوبركار بلوندي",
-    "subtitle": "Supercar Blondie",
-    "value": 14.1,
-    "displayUnit": "مليون مشترك",
-    "note": "تعرض سيارات نادرة ونماذج مستقبلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Supercar Blondie",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs20239",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "مستر بيست",
-    "subtitle": "MrBeast",
-    "value": 166.0,
-    "displayUnit": "مليون مشترك",
-    "note": "اسمه جيمي دونالدسون.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · MrBeast",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202310",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "بيوديباي",
-    "subtitle": "PewDiePie",
-    "value": 111.0,
-    "displayUnit": "مليون مشترك",
-    "note": "بدأ بمقاطع التعليق على الألعاب.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · PewDiePie",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202311",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "دود بيرفكت",
-    "subtitle": "Dude Perfect",
-    "value": 59.5,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر الفريق بالرميات الرياضية الصعبة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dude Perfect",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202312",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "مارك بلاير",
-    "subtitle": "Markiplier",
-    "value": 35.2,
-    "displayUnit": "مليون مشترك",
-    "note": "من أشهر مقاطعه تجارب ألعاب الرعب.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Markiplier",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202313",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "دريم",
-    "subtitle": "Dream",
-    "value": 31.7,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر بمطاردات ماينكرافت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dream",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202314",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "دان تي دي إم",
-    "subtitle": "DanTDM",
-    "value": 27.4,
-    "displayUnit": "مليون مشترك",
-    "note": "كان اسم قناته يشير إلى عربة ألماس.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · DanTDM",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202315",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "مارك روبر",
-    "subtitle": "Mark Rober",
-    "value": 24.6,
-    "displayUnit": "مليون مشترك",
-    "note": "عمل مهندسًا في مختبر الدفع النفاث.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mark Rober",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202316",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "دانيال لابيل",
-    "subtitle": "Daniel LaBelle",
-    "value": 24.1,
-    "displayUnit": "مليون مشترك",
-    "note": "يمثّل مواقف يومية بأسلوب كوميدي صامت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Daniel LaBelle",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202317",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "بريستون",
-    "subtitle": "Preston",
-    "value": 24.0,
-    "displayUnit": "مليون مشترك",
-    "note": "يقدّم تحديات داخل الألعاب وخارجها.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Preston",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202318",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "كولينز كي",
-    "subtitle": "Collins Key",
-    "value": 23.9,
-    "displayUnit": "مليون مشترك",
-    "note": "بدأ بتقديم عروض الخدع البصرية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Collins Key",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202319",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "نينجا",
-    "subtitle": "Ninja",
-    "value": 23.7,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر ببث مباريات فورتنايت.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ninja",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202320",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "فيز رغ",
-    "subtitle": "FaZe Rug",
-    "value": 23.7,
-    "displayUnit": "مليون مشترك",
-    "note": "يقدّم مقاطع تحديات مع عائلته.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · FaZe Rug",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202321",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "جيلي",
-    "subtitle": "Jelly",
-    "value": 23.5,
-    "displayUnit": "مليون مشترك",
-    "note": "صانع محتوى ألعاب من هولندا.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jelly",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202322",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "آلان بيكر",
-    "subtitle": "Alan Becker",
-    "value": 22.9,
-    "displayUnit": "مليون مشترك",
-    "note": "يحرّك شخصيات خطية على شاشة الكمبيوتر.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Alan Becker",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202323",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "توأم ستوكس",
-    "subtitle": "Stokes Twins",
-    "value": 21.8,
-    "displayUnit": "مليون مشترك",
-    "note": "يقود القناة التوأم آلان وأليكس.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Stokes Twins",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202324",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "كورزغيزاغت",
-    "subtitle": "Kurzgesagt",
-    "value": 20.8,
-    "displayUnit": "مليون مشترك",
-    "note": "تشرح القناة العلوم بالرسوم المتحركة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Kurzgesagt",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202325",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "زاك كينغ",
-    "subtitle": "Zach King",
-    "value": 20.7,
-    "displayUnit": "مليون مشترك",
-    "note": "يصنع خدعًا بصرية بالمونتاج.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Zach King",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202326",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "في سوس",
-    "subtitle": "Vsauce",
-    "value": 19.3,
-    "displayUnit": "مليون مشترك",
-    "note": "يبدأ مايكل ستيفنز حلقاته بأسئلة غير مألوفة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Vsauce",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202327",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "دار مان",
-    "subtitle": "Dhar Mann",
-    "value": 18.4,
-    "displayUnit": "مليون مشترك",
-    "note": "ينتج قصصًا تمثيلية قصيرة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dhar Mann",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202328",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "هاو ريديكولس",
-    "subtitle": "How Ridiculous",
-    "value": 18.0,
-    "displayUnit": "مليون مشترك",
-    "note": "يجري الفريق الأسترالي تجارب من ارتفاعات كبيرة.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · How Ridiculous",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202329",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "منظّرو الألعاب",
-    "subtitle": "The Game Theorists",
-    "value": 17.6,
-    "displayUnit": "مليون مشترك",
-    "note": "تبحث القناة في أسرار قصص الألعاب.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · The Game Theorists",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202330",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "ليزا كوشي",
-    "subtitle": "Liza Koshy",
-    "value": 17.1,
-    "displayUnit": "مليون مشترك",
-    "note": "بدأت بمقاطع قصيرة على فاين.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Liza Koshy",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202331",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "جوردان ماتر",
-    "subtitle": "Jordan Matter",
-    "value": 16.6,
-    "displayUnit": "مليون مشترك",
-    "note": "جمع بين التصوير والتحديات العائلية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jordan Matter",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202332",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "مستر هوز ذا بوس",
-    "subtitle": "Mrwhosetheboss",
-    "value": 15.4,
-    "displayUnit": "مليون مشترك",
-    "note": "يقارن آرون مايني الهواتف والتقنيات.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mrwhosetheboss",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202333",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "فيريتاسيوم",
-    "subtitle": "Veritasium",
-    "value": 13.9,
-    "displayUnit": "مليون مشترك",
-    "note": "يقدّم ديريك مولر تجارب علمية.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Veritasium",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202334",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "رايان تراهان",
-    "subtitle": "Ryan Trahan",
-    "value": 13.1,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر بتحدي البدء بسنت واحد.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ryan Trahan",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
-    "id": "subs202335",
-    "category": "creators",
-    "metricGroup": "subs2023",
-    "title": "كيسي نايستات",
-    "subtitle": "CaseyNeistat",
-    "value": 12.6,
-    "displayUnit": "مليون مشترك",
-    "note": "اشتهر بتصوير يومياته في نيويورك.",
-    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · CaseyNeistat",
-    "image": "assets/images/creators.svg",
-    "approximate": true,
-    "imageType": "logo"
-  },
-  {
     "id": "debut1",
     "category": "nostalgia",
     "metricGroup": "debut",
@@ -2319,8 +1893,9 @@
     "displayUnit": "م",
     "note": "من ألعابه الشهيرة الثعبان 2.",
     "source": "مرجع للمراجعة · نوكيا 3310، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nokia.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/nokia.svg"
   },
   {
     "id": "debut2",
@@ -2332,8 +1907,9 @@
     "displayUnit": "م",
     "note": "جمع الهاتف ومشغّل الموسيقى ومتصفح الإنترنت.",
     "source": "مرجع للمراجعة · آيفون الأول، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/apple.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/apple.svg"
   },
   {
     "id": "debut3",
@@ -2345,8 +1921,9 @@
     "displayUnit": "م",
     "note": "انطلق أولًا في اليابان.",
     "source": "مرجع للمراجعة · بلايستيشن 1، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/playstation.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/playstation.svg"
   },
   {
     "id": "debut4",
@@ -2358,8 +1935,9 @@
     "displayUnit": "م",
     "note": "كان يشغّل أفلام DVD أيضًا.",
     "source": "مرجع للمراجعة · بلايستيشن 2، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/playstation2.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/playstation2.svg"
   },
   {
     "id": "debut5",
@@ -2371,8 +1949,9 @@
     "displayUnit": "م",
     "note": "استخدم أقراصًا صغيرة تسمّى UMD.",
     "source": "مرجع للمراجعة · بي إس بي، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/playstationportable.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/playstationportable.svg"
   },
   {
     "id": "debut6",
@@ -2384,8 +1963,9 @@
     "displayUnit": "م",
     "note": "ارتبط اسمه بلعبة تتريس.",
     "source": "مرجع للمراجعة · غيم بوي، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nintendo.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/nintendo.svg"
   },
   {
     "id": "debut7",
@@ -2397,8 +1977,9 @@
     "displayUnit": "م",
     "note": "رافق إطلاقه الجزء الأول من هيلو.",
     "source": "مرجع للمراجعة · إكس بوكس الأول، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/xbox.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/xbox.svg"
   },
   {
     "id": "debut8",
@@ -2410,8 +1991,9 @@
     "displayUnit": "م",
     "note": "استخدم وحدة تحكم تستشعر الحركة.",
     "source": "مرجع للمراجعة · نينتندو وي، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/wii.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/wii.svg"
   },
   {
     "id": "debut9",
@@ -2436,8 +2018,9 @@
     "displayUnit": "م",
     "note": "صدرت في اليابان على بلايستيشن.",
     "source": "مرجع للمراجعة · بيبسي مان، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/pepsi.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/pepsi.svg"
   },
   {
     "id": "debut11",
@@ -2449,8 +2032,9 @@
     "displayUnit": "م",
     "note": "الهدف جمع النقاط وتفادي الأشباح.",
     "source": "مرجع للمراجعة · باك مان، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nintendo.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/nintendo.svg"
   },
   {
     "id": "debut12",
@@ -2462,8 +2046,9 @@
     "displayUnit": "م",
     "note": "بدأت مغامرات هذا الإصدار على فاميكوم.",
     "source": "مرجع للمراجعة · سوبر ماريو برذرز، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/nintendo.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/nintendo.svg"
   },
   {
     "id": "debut13",
@@ -2475,8 +2060,9 @@
     "displayUnit": "م",
     "note": "ظهر أول جزء على جهاز سيغا ميغا درايف.",
     "source": "مرجع للمراجعة · سونيك القنفذ، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/pad.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/sega.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/sega.svg"
   },
   {
     "id": "debut14",
@@ -2605,8 +2191,9 @@
     "displayUnit": "م",
     "note": "من ميزاته اللاحقة إرسال التنبيه المهتز.",
     "source": "مرجع للمراجعة · إم إس إن ماسنجر، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/messenger.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/messenger.svg"
   },
   {
     "id": "debut24",
@@ -2618,8 +2205,9 @@
     "displayUnit": "م",
     "note": "استخدم رمز PIN لإضافة الأصدقاء.",
     "source": "مرجع للمراجعة · بلاك بيري ماسنجر، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/blackberry.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/blackberry.svg"
   },
   {
     "id": "debut25",
@@ -2631,8 +2219,9 @@
     "displayUnit": "م",
     "note": "بدأ بفكرة عرض حالة المستخدم.",
     "source": "مرجع للمراجعة · واتساب، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/whatsapp.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/whatsapp.svg"
   },
   {
     "id": "debut26",
@@ -2644,8 +2233,9 @@
     "displayUnit": "م",
     "note": "كان التركيز على الصور المؤقتة.",
     "source": "مرجع للمراجعة · سناب شات، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/snapchat.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/snapchat.svg"
   },
   {
     "id": "debut27",
@@ -2657,8 +2247,9 @@
     "displayUnit": "م",
     "note": "ظهر أولًا على آيفون.",
     "source": "مرجع للمراجعة · إنستغرام، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/instagram.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/instagram.svg"
   },
   {
     "id": "debut28",
@@ -2670,8 +2261,9 @@
     "displayUnit": "م",
     "note": "صُوّر أول فيديو في حديقة حيوان.",
     "source": "مرجع للمراجعة · يوتيوب، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/youtube.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/youtube.svg"
   },
   {
     "id": "debut29",
@@ -2683,8 +2275,9 @@
     "displayUnit": "م",
     "note": "بدأ التسجيل بدعوات خاصة.",
     "source": "مرجع للمراجعة · جيميل، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/gmail.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/gmail.svg"
   },
   {
     "id": "debut30",
@@ -2696,8 +2289,9 @@
     "displayUnit": "م",
     "note": "اشتهر بمكالمات الصوت عبر الإنترنت.",
     "source": "مرجع للمراجعة · سكايب، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/chat.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/skype.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/skype.svg"
   },
   {
     "id": "debut31",
@@ -2709,8 +2303,9 @@
     "displayUnit": "م",
     "note": "قدّم قائمة ابدأ وشريط المهام.",
     "source": "مرجع للمراجعة · ويندوز 95، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/screen.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/windows.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/windows.svg"
   },
   {
     "id": "debut32",
@@ -2722,8 +2317,9 @@
     "displayUnit": "م",
     "note": "اشتهر بخلفية التلال الخضراء.",
     "source": "مرجع للمراجعة · ويندوز إكس بي، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/screen.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/windowsxp.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/10.4.0/icons/windowsxp.svg"
   },
   {
     "id": "debut33",
@@ -2735,8 +2331,9 @@
     "displayUnit": "م",
     "note": "شغّل الطراز الأول أشرطة الكاسيت.",
     "source": "مرجع للمراجعة · سوني ووكمان، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/nostalgia.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/sony.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/sony.svg"
   },
   {
     "id": "debut34",
@@ -2748,8 +2345,9 @@
     "displayUnit": "م",
     "note": "اتّسع لنحو ألف أغنية.",
     "source": "مرجع للمراجعة · آيبود الأول، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
-    "imageType": "logo"
+    "image": "assets/images/brands/apple.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/apple.svg"
   },
   {
     "id": "debut35",
@@ -2761,7 +2359,1128 @@
     "displayUnit": "م",
     "note": "طُرح أولًا بنسخة واي فاي.",
     "source": "مرجع للمراجعة · آيباد الأول، سنة الإصدار أو العرض الأول",
-    "image": "assets/images/phone.svg",
+    "image": "assets/images/brands/apple.svg",
+    "imageType": "logo",
+    "imageSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/HEAD/icons/apple.svg"
+  },
+  {
+    "id": "uk26-1",
+    "category": "creators",
+    "title": "دان تي دي إم",
+    "subtitle": "DanTDM",
+    "value": 29.1,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اشتهر بسلسلة مغامرات ماينكرافت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · DanTDM",
+    "image": "assets/images/channels/uk26-1.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-3",
+    "category": "creators",
+    "title": "مستر ماكس",
+    "subtitle": "Mister Max",
+    "value": 25.2,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "مقاطع عائلية وتحديات مع أخته كاتي.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mister Max",
+    "image": "assets/images/channels/uk26-3.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-4",
+    "category": "creators",
+    "title": "جيلي",
+    "subtitle": "Jelly",
+    "value": 23.3,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "صانع محتوى ألعاب من هولندا.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jelly",
+    "image": "assets/images/channels/uk26-4.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-5",
+    "category": "creators",
+    "title": "ميس كاتي",
+    "subtitle": "Miss Katy",
+    "value": 25.6,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تشارك أخاها ماكس مغامرات عائلية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Miss Katy",
+    "image": "assets/images/channels/uk26-5.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-7",
+    "category": "creators",
+    "title": "دان رودز",
+    "subtitle": "Dan Rhodes",
+    "value": 26.2,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يقدّم خدعًا بصرية في مقاطع قصيرة.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Dan Rhodes",
+    "image": "assets/images/channels/uk26-7.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-8",
+    "category": "creators",
+    "title": "علي إيه",
+    "subtitle": "Ali-A",
+    "value": 19.7,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "من أشهر ألعابه فورتنايت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Ali-A",
+    "image": "assets/images/channels/uk26-8.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-9",
+    "category": "creators",
+    "title": "غابي وأليكس",
+    "subtitle": "Gaby and Alex",
+    "value": 17.3,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تجمع القناة بين التجارب واللعب.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Gaby and Alex",
+    "image": "assets/images/channels/uk26-9.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-12",
+    "category": "creators",
+    "title": "كي إس آي",
+    "subtitle": "KSI",
+    "value": 18.5,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "هذه قناته المعروفة سابقًا باسم JJ Olatunji.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · KSI",
+    "image": "assets/images/channels/uk26-12.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-14",
+    "category": "creators",
+    "title": "بي بي سي نيوز",
+    "subtitle": "BBC News",
+    "value": 19.8,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "القناة الإخبارية باللغة الإنجليزية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC News",
+    "image": "assets/images/channels/uk26-14.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-15",
+    "category": "creators",
+    "title": "بي بي سي",
+    "subtitle": "BBC",
+    "value": 15.5,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تنشر مقتطفات من برامج الهيئة البريطانية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC",
+    "image": "assets/images/channels/uk26-15.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-18",
+    "category": "creators",
+    "title": "كولن فرز",
+    "subtitle": "colinfurze",
+    "value": 13.3,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "بنى نفقًا أسفل حديقة منزله.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · colinfurze",
+    "image": "assets/images/channels/uk26-18.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-19",
+    "category": "creators",
+    "title": "مستر هوز ذا بوس",
+    "subtitle": "Mrwhosetheboss",
+    "value": 22.6,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يقارن آرون مايني الهواتف والتقنيات.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mrwhosetheboss",
+    "image": "assets/images/channels/uk26-19.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-20",
+    "category": "creators",
+    "title": "تومي إنيت",
+    "subtitle": "TommyInnit",
+    "value": 15.0,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اشتهر ببث مغامرات ماينكرافت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · TommyInnit",
+    "image": "assets/images/channels/uk26-20.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-21",
+    "category": "creators",
+    "title": "مورغز",
+    "subtitle": "Morgz",
+    "value": 12.6,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اشتهر بمقاطع التحديات مع عائلته.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Morgz",
+    "image": "assets/images/channels/uk26-21.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-22",
+    "category": "creators",
+    "title": "تيانا",
+    "subtitle": "Tiana",
+    "value": 11.3,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "بدأت بمقاطع استعراض الألعاب.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Tiana",
+    "image": "assets/images/channels/uk26-22.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-25",
+    "category": "creators",
+    "title": "سلوغو",
+    "subtitle": "Slogo",
+    "value": 11.7,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "كان اسم القناة سابقًا Slogoman.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Slogo",
+    "image": "assets/images/channels/uk26-25.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-28",
+    "category": "creators",
+    "title": "بي بي سي نيوز عربي",
+    "subtitle": "BBC News عربي",
+    "value": 13.1,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تقدّم الأخبار والتقارير بالعربية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · BBC News عربي",
+    "image": "assets/images/channels/uk26-28.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-29",
+    "category": "creators",
+    "title": "مستر بين الكلاسيكي",
+    "subtitle": "Classic Mr Bean",
+    "value": 11.0,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تجمع مشاهد من المسلسل الكوميدي الأصلي.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Classic Mr Bean",
+    "image": "assets/images/channels/uk26-29.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-30",
+    "category": "creators",
+    "title": "سينديكيت",
+    "subtitle": "Syndicate",
+    "value": 9.53,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اسمه الحقيقي توم كاسل.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Syndicate",
+    "image": "assets/images/channels/uk26-30.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-32",
+    "category": "creators",
+    "title": "وودي وكلايني",
+    "subtitle": "Woody & Kleiny",
+    "value": 15.8,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ثنائي بريطاني يقدّم مقاطع كوميدية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Woody & Kleiny",
+    "image": "assets/images/channels/uk26-32.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-33",
+    "category": "creators",
+    "title": "جنغل بيت",
+    "subtitle": "Jungle Beat",
+    "value": 13.4,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تروي الرسوم مغامرات حيوانات الغابة.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jungle Beat",
+    "image": "assets/images/channels/uk26-33.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-35",
+    "category": "creators",
+    "title": "الإنجليزية مع لوسي",
+    "subtitle": "English with Lucy",
+    "value": 13.8,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تشرح لوسي النطق البريطاني.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · English with Lucy",
+    "image": "assets/images/channels/uk26-35.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-36",
+    "category": "creators",
+    "title": "شون ذا شيب",
+    "subtitle": "Shaun the Sheep Official",
+    "value": 13.8,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "تُصوّر حلقاته بتحريك المجسّمات.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Shaun the Sheep Official",
+    "image": "assets/images/channels/uk26-36.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-38",
+    "category": "creators",
+    "title": "مامبو جامبو",
+    "subtitle": "Mumbo Jumbo",
+    "value": 9.77,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يبتكر آلات داخل ماينكرافت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Mumbo Jumbo",
+    "image": "assets/images/channels/uk26-38.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-39",
+    "category": "creators",
+    "title": "توب غير",
+    "subtitle": "Top Gear",
+    "value": 9.51,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "قناة برنامج السيارات البريطاني.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Top Gear",
+    "image": "assets/images/channels/uk26-39.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-42",
+    "category": "creators",
+    "title": "غريان",
+    "subtitle": "Grian",
+    "value": 8.9,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يشرح طرق البناء في ماينكرافت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Grian",
+    "image": "assets/images/channels/uk26-42.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-43",
+    "category": "creators",
+    "title": "داز غيمز",
+    "subtitle": "Daz Games",
+    "value": 9.5,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يقدّم داز بلاك الألعاب وردود الفعل.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Daz Games",
+    "image": "assets/images/channels/uk26-43.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-44",
+    "category": "creators",
+    "title": "فيك ستار",
+    "subtitle": "Vikkstar123",
+    "value": 7.56,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "أحد أعضاء فريق سايدمن.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Vikkstar123",
+    "image": "assets/images/channels/uk26-44.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-46",
+    "category": "creators",
+    "title": "كار واو",
+    "subtitle": "carwow",
+    "value": 11.0,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اشتهرت القناة بسباقات التسارع.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · carwow",
+    "image": "assets/images/channels/uk26-46.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-47",
+    "category": "creators",
+    "title": "جيريمي لينش",
+    "subtitle": "Jeremy Lynch",
+    "value": 13.1,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يستعرض مهارات كرة القدم الحرة.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · Jeremy Lynch",
+    "image": "assets/images/channels/uk26-47.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-48",
+    "category": "creators",
+    "title": "توم سكا",
+    "subtitle": "TomSka",
+    "value": 7.57,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يجمع بين الكوميديا والرسوم القصيرة.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · TomSka",
+    "image": "assets/images/channels/uk26-48.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-49",
+    "category": "creators",
+    "title": "يوغسكاست",
+    "subtitle": "The Yogscast",
+    "value": 7.06,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "بدأ الفريق بمقاطع ألعاب جماعية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · The Yogscast",
+    "image": "assets/images/channels/uk26-49.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-50",
+    "category": "creators",
+    "title": "إل دي شادو ليدي",
+    "subtitle": "LDShadowLady",
+    "value": 7.48,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "اشتهرت ليزي بتحديات ماينكرافت.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · LDShadowLady",
+    "image": "assets/images/channels/uk26-50.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-53",
+    "category": "creators",
+    "title": "ميس يورسيلف",
+    "subtitle": "MessYourself",
+    "value": 6.89,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "يقدّم براندون مقاطع ألعاب كوميدية.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · MessYourself",
+    "image": "assets/images/channels/uk26-53.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "uk26-54",
+    "category": "creators",
+    "title": "مور سايدمن",
+    "subtitle": "MoreSidemen",
+    "value": 9.74,
+    "metricGroup": "subsOct26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "قناة إضافية لفريق سايدمن.",
+    "source": "https://github.com/cynthiaobiora687-max/top_uk_youtubers_2026/blob/386d2e23e461b2435ca35cc4c969550a5d7da400/assets/datasets/Youtube_data_uk.csv · MoreSidemen",
+    "image": "assets/images/channels/uk26-54.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCOmHUn--16B90oW2L6FRR3A",
+    "category": "creators",
+    "title": "بلاك بينك",
+    "subtitle": "BLACKPINK",
+    "value": 102.0,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 1 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · BLACKPINK",
+    "image": "assets/images/channels/music-UCOmHUn--16B90oW2L6FRR3A.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCLkAepWjdylmXSltofFvsYQ",
+    "category": "creators",
+    "title": "بي تي إس",
+    "subtitle": "BTS",
+    "value": 86.7,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 2 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · BTS",
+    "image": "assets/images/channels/music-UCLkAepWjdylmXSltofFvsYQ.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCIwFjwMjI0y7PDBVEO9-bkQ",
+    "category": "creators",
+    "title": "جاستن بيبر",
+    "subtitle": "Justin Bieber",
+    "value": 79.8,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 3 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Justin Bieber",
+    "image": "assets/images/channels/music-UCIwFjwMjI0y7PDBVEO9-bkQ.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCfM3zsQsOnfWNUppiycmBuw",
+    "category": "creators",
+    "title": "إمينيم",
+    "subtitle": "Eminem",
+    "value": 67.6,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 4 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Eminem",
+    "image": "assets/images/channels/music-UCfM3zsQsOnfWNUppiycmBuw.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCqECaJ8Gagnn7YCbPEzWH6g",
+    "category": "creators",
+    "title": "تايلور سويفت",
+    "subtitle": "Taylor Swift",
+    "value": 63.6,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 5 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Taylor Swift",
+    "image": "assets/images/channels/music-UCqECaJ8Gagnn7YCbPEzWH6g.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UC0C-w0YjGpqDXGB8IHb662A",
+    "category": "creators",
+    "title": "إد شيران",
+    "subtitle": "Ed Sheeran",
+    "value": 59.3,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 6 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ed Sheeran",
+    "image": "assets/images/channels/music-UC0C-w0YjGpqDXGB8IHb662A.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCiGm_E4ZwYSHV3bcW1pnSeQ",
+    "category": "creators",
+    "title": "بيلي إيليش",
+    "subtitle": "Billie Eilish",
+    "value": 58.8,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 7 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Billie Eilish",
+    "image": "assets/images/channels/music-UCiGm_E4ZwYSHV3bcW1pnSeQ.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCEdvpU2pFRCVqU6yIPyTpMQ",
+    "category": "creators",
+    "title": "مارشميلو",
+    "subtitle": "Marshmello",
+    "value": 58.7,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 8 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Marshmello",
+    "image": "assets/images/channels/music-UCEdvpU2pFRCVqU6yIPyTpMQ.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UC9CoOnJkIBMdeijd9qYoT_g",
+    "category": "creators",
+    "title": "أريانا غراندي",
+    "subtitle": "Ariana Grande",
+    "value": 58.5,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 9 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ariana Grande",
+    "image": "assets/images/channels/music-UC9CoOnJkIBMdeijd9qYoT_g.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCYLNGLIzMhRTi6ZOLjAPSmw",
+    "category": "creators",
+    "title": "شاكيرا",
+    "subtitle": "Shakira",
+    "value": 54.7,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 10 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Shakira",
+    "image": "assets/images/channels/music-UCYLNGLIzMhRTi6ZOLjAPSmw.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCmBA_wu8xGg1OfOkfW13Q0Q",
+    "category": "creators",
+    "title": "باد باني",
+    "subtitle": "Bad Bunny",
+    "value": 53.5,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 11 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Bad Bunny",
+    "image": "assets/images/channels/music-UCmBA_wu8xGg1OfOkfW13Q0Q.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCJrOtniJ0-NWz37R30urifQ",
+    "category": "creators",
+    "title": "آلان ووكر",
+    "subtitle": "Alan Walker",
+    "value": 48.0,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 12 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Alan Walker",
+    "image": "assets/images/channels/music-UCJrOtniJ0-NWz37R30urifQ.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCYvmuw-JtVrTZQ-7Y4kd63Q",
+    "category": "creators",
+    "title": "كيتي بيري",
+    "subtitle": "Katy Perry",
+    "value": 47.6,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 13 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Katy Perry",
+    "image": "assets/images/channels/music-UCYvmuw-JtVrTZQ-7Y4kd63Q.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCcgqSM4YEo5vVQpqwN-MaNw",
+    "category": "creators",
+    "title": "ريانا",
+    "subtitle": "Rihanna",
+    "value": 46.8,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 14 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Rihanna",
+    "image": "assets/images/channels/music-UCcgqSM4YEo5vVQpqwN-MaNw.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UC9TO_oo4c_LrOiKNaY6aysA",
+    "category": "creators",
+    "title": "دادي يانكي",
+    "subtitle": "Daddy Yankee",
+    "value": 41.9,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 15 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Daddy Yankee",
+    "image": "assets/images/channels/music-UC9TO_oo4c_LrOiKNaY6aysA.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCb2HGwORFBo94DmRx4oLzow",
+    "category": "creators",
+    "title": "ون دايركشن",
+    "subtitle": "One Direction",
+    "value": 39.9,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 16 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · One Direction",
+    "image": "assets/images/channels/music-UCb2HGwORFBo94DmRx4oLzow.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCjIA3wwhi0QjSOXAZwOXbPA",
+    "category": "creators",
+    "title": "أوزونا",
+    "subtitle": "Ozuna",
+    "value": 38.4,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 17 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Ozuna",
+    "image": "assets/images/channels/music-UCjIA3wwhi0QjSOXAZwOXbPA.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCBVjMGOIkavEAhyqpxJ73Dw",
+    "category": "creators",
+    "title": "مارون 5",
+    "subtitle": "Maroon 5",
+    "value": 38.2,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 18 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · Maroon 5",
+    "image": "assets/images/channels/music-UCBVjMGOIkavEAhyqpxJ73Dw.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "music-UCt-k6JwNWHMXDBGm9IYHdsg",
+    "category": "creators",
+    "title": "جي بالفين",
+    "subtitle": "J Balvin",
+    "value": 35.3,
+    "metricGroup": "subsDec26",
+    "displayUnit": "مليون مشترك",
+    "approximate": true,
+    "note": "ترتيب القناة في عيّنة الموسيقى لهذا الشهر 19 من 19.",
+    "source": "https://github.com/marco97pa/MostSubYTMusicChannels/blob/717be24041fb6bbf59411fa356270ee91066c810/channels.csv · J Balvin",
+    "image": "assets/images/channels/music-UCt-k6JwNWHMXDBGm9IYHdsg.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel1",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "عائلة مشيع",
+    "subtitle": "mmoshaya",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "يشارك محمد مشيع يوميات عائلته.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · mmoshaya",
+    "image": "assets/images/channels/channel1.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel2",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "بندريتا",
+    "subtitle": "BanderitaX",
+    "value": 2013,
+    "displayUnit": "م",
+    "note": "اشتهر بتجربة الألعاب والتحديات.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · BanderitaX",
+    "image": "assets/images/channels/channel2.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel4",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "أبو فلة",
+    "subtitle": "AboFlah",
+    "value": 2016,
+    "displayUnit": "م",
+    "note": "نظّم بثًا خيريًا من غرفة زجاجية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · AboFlah",
+    "image": "assets/images/channels/channel4.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel5",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "نور ستارز",
+    "subtitle": "Noor Stars",
+    "value": 2014,
+    "displayUnit": "م",
+    "note": "تجمع بين اليوميات والتحديات.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Noor Stars",
+    "image": "assets/images/channels/channel5.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel6",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "شفا",
+    "subtitle": "shfa",
+    "value": 2018,
+    "displayUnit": "م",
+    "note": "تقدّم قصصًا ومقاطع عائلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · shfa",
+    "image": "assets/images/channels/channel6.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel7",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "طيور الجنة",
+    "subtitle": "Toyoraljanahtv",
+    "value": 2008,
+    "displayUnit": "م",
+    "note": "بدأت كقناة تلفزيونية للأطفال.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Toyoraljanahtv",
+    "image": "assets/images/channels/channel7.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel8",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "سوبركار بلوندي",
+    "subtitle": "Supercar Blondie",
+    "value": 2007,
+    "displayUnit": "م",
+    "note": "تعرض سيارات نادرة ونماذج مستقبلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Supercar Blondie",
+    "image": "assets/images/channels/channel8.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel9",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "مستر بيست",
+    "subtitle": "MrBeast",
+    "value": 2012,
+    "displayUnit": "م",
+    "note": "اسمه جيمي دونالدسون.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · MrBeast",
+    "image": "assets/images/channels/channel9.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel10",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "بيوديباي",
+    "subtitle": "PewDiePie",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "بدأ بمقاطع التعليق على الألعاب.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · PewDiePie",
+    "image": "assets/images/channels/channel10.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel11",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "دود بيرفكت",
+    "subtitle": "Dude Perfect",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "اشتهر الفريق بالرميات الرياضية الصعبة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dude Perfect",
+    "image": "assets/images/channels/channel11.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel12",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "مارك بلاير",
+    "subtitle": "Markiplier",
+    "value": 2012,
+    "displayUnit": "م",
+    "note": "من أشهر مقاطعه تجارب ألعاب الرعب.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Markiplier",
+    "image": "assets/images/channels/channel12.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel13",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "دريم",
+    "subtitle": "Dream",
+    "value": 2014,
+    "displayUnit": "م",
+    "note": "اشتهر بمطاردات ماينكرافت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Dream",
+    "image": "assets/images/channels/channel13.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel15",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "مارك روبر",
+    "subtitle": "Mark Rober",
+    "value": 2011,
+    "displayUnit": "م",
+    "note": "عمل مهندسًا في مختبر الدفع النفاث.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Mark Rober",
+    "image": "assets/images/channels/channel15.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel16",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "دانيال لابيل",
+    "subtitle": "Daniel LaBelle",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "يمثّل مواقف يومية بأسلوب كوميدي صامت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Daniel LaBelle",
+    "image": "assets/images/channels/channel16.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel17",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "بريستون",
+    "subtitle": "Preston",
+    "value": 2012,
+    "displayUnit": "م",
+    "note": "يقدّم تحديات داخل الألعاب وخارجها.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Preston",
+    "image": "assets/images/channels/channel17.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel18",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "كولينز كي",
+    "subtitle": "Collins Key",
+    "value": 2011,
+    "displayUnit": "م",
+    "note": "بدأ بتقديم عروض الخدع البصرية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Collins Key",
+    "image": "assets/images/channels/channel18.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel19",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "نينجا",
+    "subtitle": "Ninja",
+    "value": 2011,
+    "displayUnit": "م",
+    "note": "اشتهر ببث مباريات فورتنايت.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Ninja",
+    "image": "assets/images/channels/channel19.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel20",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "فيز رغ",
+    "subtitle": "FaZe Rug",
+    "value": 2012,
+    "displayUnit": "م",
+    "note": "يقدّم مقاطع تحديات مع عائلته.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · FaZe Rug",
+    "image": "assets/images/channels/channel20.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel22",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "آلان بيكر",
+    "subtitle": "Alan Becker",
+    "value": 2006,
+    "displayUnit": "م",
+    "note": "يحرّك شخصيات خطية على شاشة الكمبيوتر.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Alan Becker",
+    "image": "assets/images/channels/channel22.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel23",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "توأم ستوكس",
+    "subtitle": "Stokes Twins",
+    "value": 2008,
+    "displayUnit": "م",
+    "note": "يقود القناة التوأم آلان وأليكس.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Stokes Twins",
+    "image": "assets/images/channels/channel23.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel24",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "كورزغيزاغت",
+    "subtitle": "Kurzgesagt",
+    "value": 2013,
+    "displayUnit": "م",
+    "note": "تشرح القناة العلوم بالرسوم المتحركة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Kurzgesagt",
+    "image": "assets/images/channels/channel24.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel25",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "زاك كينغ",
+    "subtitle": "Zach King",
+    "value": 2013,
+    "displayUnit": "م",
+    "note": "يصنع خدعًا بصرية بالمونتاج.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Zach King",
+    "image": "assets/images/channels/channel25.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel26",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "في سوس",
+    "subtitle": "Vsauce",
+    "value": 2007,
+    "displayUnit": "م",
+    "note": "يبدأ مايكل ستيفنز حلقاته بأسئلة غير مألوفة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Vsauce",
+    "image": "assets/images/channels/channel26.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel28",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "هاو ريديكولس",
+    "subtitle": "How Ridiculous",
+    "value": 2009,
+    "displayUnit": "م",
+    "note": "يجري الفريق الأسترالي تجارب من ارتفاعات كبيرة.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · How Ridiculous",
+    "image": "assets/images/channels/channel28.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel30",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "ليزا كوشي",
+    "subtitle": "Liza Koshy",
+    "value": 2013,
+    "displayUnit": "م",
+    "note": "بدأت بمقاطع قصيرة على فاين.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Liza Koshy",
+    "image": "assets/images/channels/channel30.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel31",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "جوردان ماتر",
+    "subtitle": "Jordan Matter",
+    "value": 2006,
+    "displayUnit": "م",
+    "note": "جمع بين التصوير والتحديات العائلية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Jordan Matter",
+    "image": "assets/images/channels/channel31.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel33",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "فيريتاسيوم",
+    "subtitle": "Veritasium",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "يقدّم ديريك مولر تجارب علمية.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · Veritasium",
+    "image": "assets/images/channels/channel33.svg",
+    "imageType": "logo"
+  },
+  {
+    "id": "channel35",
+    "category": "creators",
+    "metricGroup": "channelYear",
+    "title": "كيسي نايستات",
+    "subtitle": "CaseyNeistat",
+    "value": 2010,
+    "displayUnit": "م",
+    "note": "اشتهر بتصوير يومياته في نيويورك.",
+    "source": "https://github.com/saidivya-07/Global_Youtube_Statistics/blob/HEAD/M_Global_YouTube_Statistics.csv · CaseyNeistat",
+    "image": "assets/images/channels/channel35.svg",
     "imageType": "logo"
   }
 ]

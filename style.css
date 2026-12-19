@@ -118,3 +118,5 @@ article.nostalgia{--accent:#956329}
  .creators .number span{font-size:13px}
 }
 .number .year-unit{transform:translateY(-.24em)}
+.dark .watermark .logo[src*="/brands/"][src$=".svg"]{filter:invert(1)}
+.dark .watermark .logo[src*="/brands/"][src$=".png"]{filter:brightness(1.35) drop-shadow(0 0 1px white)}
