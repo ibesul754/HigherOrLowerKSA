@@ -2,6 +2,10 @@
 const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const icons = {
+  food:'M3 3V8Q6 13 9 8V3M6 3V21M19 21V3Q13 6 14 14H19',
+  tech:'M3 4H21V17H3ZM8 21H16M12 17V21M9 8L6 11L9 14M15 8L18 11L15 14',
+  geo:'M22 12a10 10 0 1 0-20 0 10 10 0 1 0 20 0M2 12H22M12 2Q3 12 12 22Q21 12 12 2',
+  movies:'M2 9H22V21H2ZM2 9L1 5L21 1L22 5ZM7 4L10 7M14 3L17 6M10 12L15 15L10 18Z',
   anime:'M2 12Q12 0 22 12Q12 24 2 12ZM16 12A4 4 0 1 1 8 12A4 4 0 1 1 16 12M16 3L17 5L19 6L17 7L16 9L15 7L13 6L15 5Z',
   gaming:'M7 6H17Q20 6 21 11L23 18Q22 22 19 19L15 15H9L5 19Q2 22 1 18L3 11Q4 6 7 6ZM6 11H10M8 9V13M16 12h.2M18 10h.2M12 6V3H15',
   creators:'M3 5Q12 3 21 5Q23 12 21 19Q12 21 3 19Q1 12 3 5ZM10 9L15 12L10 15Z',
@@ -24,8 +28,8 @@ function icon(name){
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[name]+'"/></svg>';
 }
 all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const categories={gaming:'ألعاب',anime:'أنمي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
-const metrics={subscribers:'عدد المشتركين',release:'سنة إصدار اللعبة',air:'سنة بداية الأنمي',birth:'سنة ميلاد اللاعب',channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
+const categories={movies:'أفلام',geo:'جغرافيا ومعالم',tech:'تقنية وأجهزة',food:'مطاعم ومنتجات',gaming:'ألعاب',anime:'أنمي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
+const metrics={film:'سنة عرض الفيلم',area:'مساحة الدولة',height:'ارتفاع البرج',company:'سنة تأسيس الشركة',device:'سنة طرح الجهاز',restaurant:'افتتاح أول فرع',product:'سنة إطلاق المنتج',members:'أعضاء MyAnimeList في 2016',critic:'تقييم ميتاكريتيك • PS4',subscribers:'عدد المشتركين',release:'سنة إصدار اللعبة',air:'سنة بداية الأنمي',birth:'سنة ميلاد اللاعب',channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
 const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
 const prefs={seconds:0,difficulty:'normal',dark:false,mute:false,bests:{}};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
@@ -33,7 +37,9 @@ function save(){try{localStorage.setItem('ksa-game-v1',JSON.stringify(prefs))}ca
 const keys=Object.keys(categories);
 const previousSelection=prefs.mode==='single'?[prefs.category]:keys;
 const stored=Array.isArray(prefs.selected)?prefs.selected:previousSelection;
-prefs.selected=keys.filter(k=>stored.includes(k));
+const legacyAll=stored.length===8&&stored.every(k=>keys.slice(4).includes(k));
+prefs.selected=!prefs.version&&legacyAll?[...keys]:keys.filter(k=>stored.includes(k));
+prefs.version=2;
 if(!prefs.selected.length)prefs.selected=[...keys];
 delete prefs.mode;
 delete prefs.category;
@@ -287,7 +293,8 @@ function watermark(card,item){
 function number(el,value,item){
   const digits=document.createElement('bdi');
   digits.dir='ltr';
-  digits.textContent=value;
+  digits.textContent=value>=10000?value.toLocaleString('en-US'):value;
+  el.classList.toggle('large',item.value>=10000);
   const unit=document.createElement('span');
   unit.textContent=item.displayUnit==='مواسم'&&value>10?'موسمًا':item.displayUnit;
   unit.classList.toggle('year-unit',item.displayUnit==='م');

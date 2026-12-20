@@ -134,3 +134,9 @@ article h3{overflow-wrap:anywhere;text-wrap:balance}
 #clock.urgent{accent-color:var(--bad)}
 #result{font-size:clamp(48px,11vw,78px);direction:ltr}
 #record{direction:rtl}
+.number.large{font-size:clamp(28px,4vw,44px)}
+article.movies{--accent:#9f583c}
+article.geo{--accent:#216855}
+article.tech{--accent:#306483}
+article.food{--accent:#a17328}
+@media(min-width:490px){#settings{width:450px}[data-key=category]{grid-template-columns:repeat(3,1fr)}}
