@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'higher-lower-' + scope;
-const CACHE_NAME = prefix + 'v2.5';
+const CACHE_NAME = prefix + 'v2.6';
 const shell = [
   './',
   'index.html',
