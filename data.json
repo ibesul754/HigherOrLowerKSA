@@ -2649,8 +2649,8 @@
     "value": 2013,
     "displayUnit": "م",
     "note": "صدرت أولًا على بلايستيشن 3 وإكس بوكس 360.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/1.webp",
+    "imageType": "photo",
     "source": "للمراجعة · GTA V · الإصدار الكامل الأول",
     "originalTitle": "GTA V"
   },
@@ -2663,8 +2663,8 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "سبقت النسخة الكاملة إصدارات تجريبية منذ 2009.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/2.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Minecraft · الإصدار الكامل الأول",
     "originalTitle": "Minecraft"
   },
@@ -2677,8 +2677,8 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "أُطلق طور الباتل رويال في سبتمبر.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/3.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Fortnite Battle Royale · الإصدار الكامل الأول",
     "originalTitle": "Fortnite Battle Royale"
   },
@@ -2691,8 +2691,8 @@
     "value": 2023,
     "displayUnit": "م",
     "note": "أول إصدار من السلسلة بالاسم الجديد.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/4.webp",
+    "imageType": "photo",
     "source": "للمراجعة · EA Sports FC 24 · الإصدار الكامل الأول",
     "originalTitle": "EA Sports FC 24"
   },
@@ -2705,8 +2705,8 @@
     "value": 2022,
     "displayUnit": "م",
     "note": "فازت بجائزة لعبة العام في حفل جوائز الألعاب.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/5.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Elden Ring · الإصدار الكامل الأول",
     "originalTitle": "Elden Ring"
   },
@@ -2719,8 +2719,8 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "تجري قصتها قبل أحداث الجزء السابق.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/6.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Red Dead Redemption 2 · الإصدار الكامل الأول",
     "originalTitle": "Red Dead Redemption 2"
   },
@@ -2733,8 +2733,8 @@
     "value": 1996,
     "displayUnit": "م",
     "note": "بدأت السلسلة على بلايستيشن.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/7.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Resident Evil · الإصدار الكامل الأول",
     "originalTitle": "Resident Evil"
   },
@@ -2747,8 +2747,8 @@
     "value": 2003,
     "displayUnit": "م",
     "note": "صدرت النسخة الأولى للحاسب.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/8.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Call of Duty · الإصدار الكامل الأول",
     "originalTitle": "Call of Duty"
   },
@@ -2761,8 +2761,8 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "رافقت إطلاق نينتندو سويتش.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/9.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Zelda: Breath of the Wild · الإصدار الكامل الأول",
     "originalTitle": "Zelda: Breath of the Wild"
   },
@@ -2775,8 +2775,8 @@
     "value": 1996,
     "displayUnit": "م",
     "note": "من ألعاب إطلاق نينتندو 64.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/10.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Super Mario 64 · الإصدار الكامل الأول",
     "originalTitle": "Super Mario 64"
   },
@@ -2789,8 +2789,8 @@
     "value": 2005,
     "displayUnit": "م",
     "note": "صدر الجزء الأول على بلايستيشن 2.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/11.webp",
+    "imageType": "photo",
     "source": "للمراجعة · God of War · الإصدار الكامل الأول",
     "originalTitle": "God of War"
   },
@@ -2803,8 +2803,8 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "من أوائل المواقع التي يستكشفها اللاعب مملكة لوردْران.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/12.webp",
+    "imageType": "photo",
     "source": "للمراجعة · The Witcher 3 · الإصدار الكامل الأول",
     "originalTitle": "The Witcher 3"
   },
@@ -2817,8 +2817,8 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "تبدأ الرحلة في مصحّ المهجورين.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/13.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Dark Souls · الإصدار الكامل الأول",
     "originalTitle": "Dark Souls"
   },
@@ -2831,8 +2831,8 @@
     "value": 2007,
     "displayUnit": "م",
     "note": "تدور أجزاء من القصة في دمشق وعكا.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/14.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Assassin’s Creed · الإصدار الكامل الأول",
     "originalTitle": "Assassin’s Creed"
   },
@@ -2845,8 +2845,8 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "تدور الأحداث في نايت سيتي.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/15.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Cyberpunk 2077 · الإصدار الكامل الأول",
     "originalTitle": "Cyberpunk 2077"
   },
@@ -2859,8 +2859,8 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "أصبحت مجانية في 2020.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/16.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Rocket League · الإصدار الكامل الأول",
     "originalTitle": "Rocket League"
   },
@@ -2873,8 +2873,8 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "طوّرتها شركة رايوت.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/17.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Valorant · الإصدار الكامل الأول",
     "originalTitle": "Valorant"
   },
@@ -2887,8 +2887,8 @@
     "value": 2006,
     "displayUnit": "م",
     "note": "منصة تتيح للاعبين إنشاء تجاربهم.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/18.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Roblox · الإصدار الكامل الأول",
     "originalTitle": "Roblox"
   },
@@ -2901,8 +2901,8 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "صدرت النسخة الكاملة للحاسب في ديسمبر.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/19.webp",
+    "imageType": "photo",
     "source": "للمراجعة · PUBG: Battlegrounds · الإصدار الكامل الأول",
     "originalTitle": "PUBG: Battlegrounds"
   },
@@ -2915,8 +2915,8 @@
     "value": 2013,
     "displayUnit": "م",
     "note": "ظهرت أولًا على بلايستيشن 3.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/20.webp",
+    "imageType": "photo",
     "source": "للمراجعة · The Last of Us · الإصدار الكامل الأول",
     "originalTitle": "The Last of Us"
   },
@@ -2929,8 +2929,8 @@
     "value": 2009,
     "displayUnit": "م",
     "note": "بدأت على الحاسب.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/21.webp",
+    "imageType": "photo",
     "source": "للمراجعة · League of Legends · الإصدار الكامل الأول",
     "originalTitle": "League of Legends"
   },
@@ -2943,8 +2943,8 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "ضمّت عند إطلاقها 21 بطلًا.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/22.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Overwatch · الإصدار الكامل الأول",
     "originalTitle": "Overwatch"
   },
@@ -2957,8 +2957,8 @@
     "value": 2004,
     "displayUnit": "م",
     "note": "تضم خريطتها ثلاث مدن رئيسية.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/23.webp",
+    "imageType": "photo",
     "source": "للمراجعة · GTA: San Andreas · الإصدار الكامل الأول",
     "originalTitle": "GTA: San Andreas"
   },
@@ -2971,8 +2971,8 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "صدرت أولًا على بلايستيشن.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/24.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Metal Gear Solid · الإصدار الكامل الأول",
     "originalTitle": "Metal Gear Solid"
   },
@@ -2985,8 +2985,8 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "عنوانها الفرعي نهاية لص.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/25.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Uncharted 4 · الإصدار الكامل الأول",
     "originalTitle": "Uncharted 4"
   },
@@ -2999,8 +2999,8 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "طوّرها استوديو إنسومنياك.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/26.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Marvel’s Spider-Man · الإصدار الكامل الأول",
     "originalTitle": "Marvel’s Spider-Man"
   },
@@ -3013,8 +3013,8 @@
     "value": 2019,
     "displayUnit": "م",
     "note": "انطلقت بثلاثة لاعبين في الفريق.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/27.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Apex Legends · الإصدار الكامل الأول",
     "originalTitle": "Apex Legends"
   },
@@ -3027,8 +3027,8 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "ازدادت شهرتها عالميًا عام 2020.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/28.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Among Us · الإصدار الكامل الأول",
     "originalTitle": "Among Us"
   },
@@ -3041,8 +3041,8 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "تدور القصة في جزيرة يابانية.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/29.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Ghost of Tsushima · الإصدار الكامل الأول",
     "originalTitle": "Ghost of Tsushima"
   },
@@ -3055,8 +3055,8 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "تدور الرحلة في مدينة يارنام.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/30.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Bloodborne · الإصدار الكامل الأول",
     "originalTitle": "Bloodborne"
   },
@@ -3069,8 +3069,8 @@
     "value": 2007,
     "displayUnit": "م",
     "note": "نقلت السلسلة إلى حقبة معاصرة.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/31.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Call of Duty 4: Modern Warfare · الإصدار الكامل الأول",
     "originalTitle": "Call of Duty 4: Modern Warfare"
   },
@@ -3083,8 +3083,8 @@
     "value": 1993,
     "displayUnit": "م",
     "note": "أول لعبة في سلسلة فيفا من إي إيه.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/32.webp",
+    "imageType": "photo",
     "source": "للمراجعة · FIFA International Soccer · الإصدار الكامل الأول",
     "originalTitle": "FIFA International Soccer"
   },
@@ -3097,8 +3097,8 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "أولى ألعاب استوديو فالف.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/33.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Half-Life · الإصدار الكامل الأول",
     "originalTitle": "Half-Life"
   },
@@ -3111,8 +3111,8 @@
     "value": 2001,
     "displayUnit": "م",
     "note": "رافقت إطلاق إكس بوكس الأول.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/34.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Halo: Combat Evolved · الإصدار الكامل الأول",
     "originalTitle": "Halo: Combat Evolved"
   },
@@ -3125,8 +3125,8 @@
     "value": 2023,
     "displayUnit": "م",
     "note": "غادرت مرحلة الوصول المبكر في أغسطس.",
-    "image": "assets/images/gaming.svg",
-    "imageType": "logo",
+    "image": "assets/images/games/35.webp",
+    "imageType": "photo",
     "source": "للمراجعة · Baldur’s Gate 3 · الإصدار الكامل الأول",
     "originalTitle": "Baldur’s Gate 3"
   },
@@ -3139,8 +3139,8 @@
     "value": 1999,
     "displayUnit": "م",
     "note": "انطلق على قناة فوجي اليابانية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/1.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ون بيس · بداية العرض الياباني"
   },
   {
@@ -3152,8 +3152,8 @@
     "value": 2002,
     "displayUnit": "م",
     "note": "سبق مسلسل شيبودن بخمس سنوات.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/2.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ناروتو · بداية العرض الياباني"
   },
   {
@@ -3165,8 +3165,8 @@
     "value": 2013,
     "displayUnit": "م",
     "note": "أنتج ويت ستوديو الموسم الأول.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/3.webp",
+    "imageType": "photo",
     "source": "للمراجعة · هجوم العمالقة · بداية العرض الياباني"
   },
   {
@@ -3178,8 +3178,8 @@
     "value": 2006,
     "displayUnit": "م",
     "note": "تضم السلسلة 37 حلقة.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/4.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ديث نوت · بداية العرض الياباني"
   },
   {
@@ -3191,8 +3191,8 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "أنتجها استوديو مادهاوس.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/5.webp",
+    "imageType": "photo",
     "source": "للمراجعة · هنتر × هنتر · مادهاوس"
   },
   {
@@ -3204,8 +3204,8 @@
     "value": 1989,
     "displayUnit": "م",
     "note": "تابع أحداث دراغون بول الأصلي.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/6.webp",
+    "imageType": "photo",
     "source": "للمراجعة · دراغون بول زد · بداية العرض الياباني"
   },
   {
@@ -3217,8 +3217,8 @@
     "value": 2019,
     "displayUnit": "م",
     "note": "تلا الموسم الأول فيلم قطار اللانهاية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/7.webp",
+    "imageType": "photo",
     "source": "للمراجعة · قاتل الشياطين · بداية العرض الياباني"
   },
   {
@@ -3230,8 +3230,8 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "تولى استوديو مابا إنتاجه.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/8.webp",
+    "imageType": "photo",
     "source": "للمراجعة · جوجوتسو كايسن · بداية العرض الياباني"
   },
   {
@@ -3243,8 +3243,8 @@
     "value": 2004,
     "displayUnit": "م",
     "note": "عاد بقوس حرب الألف عام في 2022.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/9.webp",
+    "imageType": "photo",
     "source": "للمراجعة · بليتش · بداية العرض الياباني"
   },
   {
@@ -3256,8 +3256,8 @@
     "value": 2009,
     "displayUnit": "م",
     "note": "تضم هذه النسخة 64 حلقة.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/10.webp",
+    "imageType": "photo",
     "source": "للمراجعة · الخيميائي الفولاذي: الأخوّة · بداية العرض الياباني"
   },
   {
@@ -3269,8 +3269,8 @@
     "value": 2014,
     "displayUnit": "م",
     "note": "بدأ عرضه في شهر يوليو.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/11.webp",
+    "imageType": "photo",
     "source": "للمراجعة · طوكيو غول · بداية العرض الياباني"
   },
   {
@@ -3282,8 +3282,8 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "أنتجه استوديو بونز.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/12.webp",
+    "imageType": "photo",
     "source": "للمراجعة · أكاديميتي للأبطال · بداية العرض الياباني"
   },
   {
@@ -3295,8 +3295,8 @@
     "value": 2024,
     "displayUnit": "م",
     "note": "مقتبس من رواية كورية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/13.webp",
+    "imageType": "photo",
     "source": "للمراجعة · سولو ليفلينغ · بداية العرض الياباني"
   },
   {
@@ -3308,8 +3308,8 @@
     "value": 1996,
     "displayUnit": "م",
     "note": "بدأ عرضه في يناير.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/14.webp",
+    "imageType": "photo",
     "source": "للمراجعة · المحقق كونان · بداية العرض الياباني"
   },
   {
@@ -3321,8 +3321,8 @@
     "value": 1993,
     "displayUnit": "م",
     "note": "يتناول كرة السلة المدرسية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/15.webp",
+    "imageType": "photo",
     "source": "للمراجعة · سلام دانك · بداية العرض الياباني"
   },
   {
@@ -3334,8 +3334,8 @@
     "value": 2014,
     "displayUnit": "م",
     "note": "يركز على الكرة الطائرة.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/16.webp",
+    "imageType": "photo",
     "source": "للمراجعة · هايكيو · بداية العرض الياباني"
   },
   {
@@ -3347,8 +3347,8 @@
     "value": 2019,
     "displayUnit": "م",
     "note": "أنتج ويت ستوديو الموسم الأول.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/17.webp",
+    "imageType": "photo",
     "source": "للمراجعة · فينلاند ساغا · بداية العرض الياباني"
   },
   {
@@ -3360,8 +3360,8 @@
     "value": 1983,
     "displayUnit": "م",
     "note": "عنوان النسخة الأصلية كابتن تسوباسا.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/18.webp",
+    "imageType": "photo",
     "source": "للمراجعة · كابتن ماجد · بداية العرض الياباني"
   },
   {
@@ -3373,8 +3373,8 @@
     "value": 1975,
     "displayUnit": "م",
     "note": "من أعمال غو ناغاي.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/19.webp",
+    "imageType": "photo",
     "source": "للمراجعة · غريندايزر · بداية العرض الياباني"
   },
   {
@@ -3386,8 +3386,8 @@
     "value": 1978,
     "displayUnit": "م",
     "note": "أخرجه هاياو ميازاكي.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/20.webp",
+    "imageType": "photo",
     "source": "للمراجعة · عدنان ولينا · بداية العرض الياباني"
   },
   {
@@ -3399,8 +3399,8 @@
     "value": 1997,
     "displayUnit": "م",
     "note": "بدأ الأنمي بعد ألعاب الفيديو.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/21.webp",
+    "imageType": "photo",
     "source": "للمراجعة · بوكيمون · بداية العرض الياباني"
   },
   {
@@ -3412,8 +3412,8 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "يجمع بين الخيال العلمي والجاز.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/22.webp",
+    "imageType": "photo",
     "source": "للمراجعة · كاوبوي بيبوب · بداية العرض الياباني"
   },
   {
@@ -3425,8 +3425,8 @@
     "value": 1995,
     "displayUnit": "م",
     "note": "تضم السلسلة التلفزيونية الأصلية 26 حلقة.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/23.webp",
+    "imageType": "photo",
     "source": "للمراجعة · إيفانغيليون · بداية العرض الياباني"
   },
   {
@@ -3438,8 +3438,8 @@
     "value": 2015,
     "displayUnit": "م",
     "note": "أنتج مادهاوس الموسم الأول.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/24.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ون بنش مان · بداية العرض الياباني"
   },
   {
@@ -3451,8 +3451,8 @@
     "value": 2007,
     "displayUnit": "م",
     "note": "استمر عرضه حتى 2017.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/25.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ناروتو شيبودن · بداية العرض الياباني"
   },
   {
@@ -3464,8 +3464,8 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "مقتبس من رواية بصرية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/26.webp",
+    "imageType": "photo",
     "source": "للمراجعة · شتاينز غيت · بداية العرض الياباني"
   },
   {
@@ -3477,8 +3477,8 @@
     "value": 2022,
     "displayUnit": "م",
     "note": "تعاون في إنتاجه ويت وكلوفر وركس.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/27.webp",
+    "imageType": "photo",
     "source": "للمراجعة · سباي × فاميلي · بداية العرض الياباني"
   },
   {
@@ -3490,8 +3490,8 @@
     "value": 2022,
     "displayUnit": "م",
     "note": "تتمحور قصته حول مهاجمي كرة القدم.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/28.webp",
+    "imageType": "photo",
     "source": "للمراجعة · بلو لوك · بداية العرض الياباني"
   },
   {
@@ -3503,8 +3503,8 @@
     "value": 2022,
     "displayUnit": "م",
     "note": "أخرج الموسم الأول ريو ناكاياما.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/29.webp",
+    "imageType": "photo",
     "source": "للمراجعة · تشينسو مان · بداية العرض الياباني"
   },
   {
@@ -3516,8 +3516,8 @@
     "value": 2023,
     "displayUnit": "م",
     "note": "افتُتح عرضه بأربع حلقات متتالية.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/30.webp",
+    "imageType": "photo",
     "source": "للمراجعة · فريـرن · بداية العرض الياباني"
   },
   {
@@ -3529,8 +3529,8 @@
     "value": 1986,
     "displayUnit": "م",
     "note": "هذا تاريخ المسلسل الأصلي.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/31.webp",
+    "imageType": "photo",
     "source": "للمراجعة · دراغون بول · بداية العرض الياباني"
   },
   {
@@ -3542,8 +3542,8 @@
     "value": 2008,
     "displayUnit": "م",
     "note": "عُرف عربيًا بأبطال الكرة.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/32.webp",
+    "imageType": "photo",
     "source": "للمراجعة · إينازوما إليفن · بداية العرض الياباني"
   },
   {
@@ -3555,8 +3555,8 @@
     "value": 1999,
     "displayUnit": "م",
     "note": "عُرف عربيًا بأبطال الديجيتال.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/33.webp",
+    "imageType": "photo",
     "source": "للمراجعة · ديجيمون أدفنتشر · بداية العرض الياباني"
   },
   {
@@ -3568,8 +3568,8 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "أنتجه استوديو بييرو.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/34.webp",
+    "imageType": "photo",
     "source": "للمراجعة · بلاك كلوفر · بداية العرض الياباني"
   },
   {
@@ -3581,8 +3581,8 @@
     "value": 2009,
     "displayUnit": "م",
     "note": "مقتبس من مانغا هيرو ماشيما.",
-    "image": "assets/images/anime.svg",
-    "imageType": "logo",
+    "image": "assets/images/anime/35.webp",
+    "imageType": "photo",
     "source": "للمراجعة · فيري تيل · بداية العرض الياباني"
   },
   {
