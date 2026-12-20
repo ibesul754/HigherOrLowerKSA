@@ -129,3 +129,8 @@ article.nostalgia{--accent:#956329}
 article.gaming{--accent:#266e6d}
 article.anime{--accent:#ae5438}
 article h3{overflow-wrap:anywhere;text-wrap:balance}
+#daily{display:flex;margin:15px auto 0;color:var(--muted)}
+#clock{display:block;width:100%;height:5px;margin:0 auto 14px;accent-color:var(--good)}
+#clock.urgent{accent-color:var(--bad)}
+#result{font-size:clamp(48px,11vw,78px);direction:ltr}
+#record{direction:rtl}

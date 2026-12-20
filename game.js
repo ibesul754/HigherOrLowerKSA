@@ -27,7 +27,7 @@ all('i').forEach(el=>el.innerHTML=icon(el.dataset.icon));
 const categories={gaming:'ألعاب',anime:'أنمي',tv:'مسلسلات',football:'كورة',history:'تاريخ سعودي',cars:'سيارات',creators:'يوتيوبرز عرب',nostalgia:'ذكريات'};
 const metrics={subscribers:'عدد المشتركين',release:'سنة إصدار اللعبة',air:'سنة بداية الأنمي',birth:'سنة ميلاد اللاعب',channelYear:'سنة إنشاء القناة',debut:'سنة الإطلاق أو العرض الأول',event:'سنة الحدث',premiere:'سنة العرض الأول',launch:'سنة الطرح الأول',club:'سنة تأسيس النادي',seasons:'عدد المواسم'};
 const levels={normal:'عادي',hard:'صعب',easy:'سهل'};
-const prefs={difficulty:'normal',dark:false,mute:false,bests:{}};
+const prefs={seconds:0,difficulty:'normal',dark:false,mute:false,bests:{}};
 try{Object.assign(prefs,JSON.parse(localStorage.getItem('ksa-game-v1')))}catch{}
 function save(){try{localStorage.setItem('ksa-game-v1',JSON.stringify(prefs))}catch{}}
 const keys=Object.keys(categories);
@@ -61,6 +61,7 @@ function settings(){
   document.documentElement.classList.toggle('dark',prefs.dark);
   toggle('#theme',prefs.dark?'الوضع الفاتح':'الوضع الداكن',prefs.dark?'sun':'moon');
   toggle('#sound',prefs.mute?'تشغيل الصوت':'كتم الصوت',prefs.mute?'mute':'sound');
+  all('[data-key=seconds] button').forEach(b=>b.setAttribute('aria-pressed',+b.value===prefs.seconds));
   $('#hint').textContent='';
   $('#selectAll').setAttribute('aria-pressed',mode()==='mix');
   all('[data-key=category] button').forEach(b=>b.setAttribute('aria-pressed',prefs.selected.includes(b.value)));
@@ -78,7 +79,8 @@ all('[data-key] button').forEach(b=>b.onclick=()=>{
       return;
     }
     prefs.selected=[...next];
-  }else prefs.difficulty=b.value;
+  }else if(b.parentElement.dataset.key==='seconds')prefs.seconds=+b.value;
+  else prefs.difficulty=b.value;
   settings();save();
 });
 for(const [id,key] of [['theme','dark'],['sound','mute']]){
@@ -182,10 +184,84 @@ function draw(){
   previous=Math.random()<.5?[pair.a,pair.b]:[pair.b,pair.a];
   return previous;
 }
+let challenge=null, pulse, deadline, expired;
+function startClock(){
+  const bar=$('#clock');
+  const seconds=challenge?0:prefs.seconds;
+  deadline=seconds?Date.now()+seconds*1000:0;
+  bar.hidden=!seconds;
+  if(!seconds)return;
+  bar.max=seconds;
+  let last=seconds;
+  function tick(){
+    const remaining=Math.max(0,(deadline-Date.now())/1000);
+    bar.value=remaining;
+    bar.classList.toggle('urgent',remaining<=3);
+    const whole=Math.ceil(remaining);
+    if(whole&&whole<=3&&whole!==last)tone(470,.035);
+    last=whole;
+    if(!whole)answer(0);
+  }
+  pulse=setInterval(tick,60);
+  tick();
+}
+function localDay(){
+  const d=new Date();
+  return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
+}
+function fixedQuestions(seed){
+  let state=17;
+  for(const c of seed)state=(Math.imul(state,31)+c.charCodeAt(0))>>>0;
+  function choose(list){
+    state=(Math.imul(1664525,state)+1013904223)>>>0;
+    return list[Math.floor(state/4294967296*list.length)];
+  }
+  const used=new Set(),questions=[];
+  while(questions.length<10){
+    const pair=choose(choose(decks).pairs);
+    if(used.has(pair.a)||used.has(pair.b))continue;
+    used.add(pair.a);used.add(pair.b);
+    questions.push(choose([[pair.a,pair.b],[pair.b,pair.a]]));
+  }
+  return questions;
+}
+function readDaily(){
+  try{return JSON.parse(localStorage.getItem('ksa-daily'))}catch{return null}
+}
+function storeChallenge(){
+  if(!challenge.daily)return;
+  try{localStorage.setItem('ksa-daily',JSON.stringify({seed:challenge.seed,answers:challenge.answers}))}catch{}
+}
+function launch(seed,daily){
+  const saved=daily&&readDaily();
+  const answers=saved?.seed===seed?saved.answers:[];
+  challenge={seed,daily,answers,questions:fixedQuestions(seed),title:daily?'تحدي اليوم':'تحدي الصاحب'};
+  score=answers.filter(Boolean).length;
+  if(answers.length===10)summary();
+  else round();
+}
+$('#daily').onclick=()=>launch(localDay(),true);
+function squares(){return challenge.answers.map(ok=>ok?'🟩':'🟥').join('')}
+function summary(){
+  screen('end');
+  $('#again').hidden=true;
+  $('#copy').hidden=true;
+  $('#end h2').textContent=challenge.title;
+  $('#result').textContent=score+'/10';
+  $('#record').textContent=squares();
+  function countdown(){
+    const nextDay=new Date();
+    nextDay.setHours(24,0,0,0);
+    $('#quip').textContent=localDay()===challenge.seed?'التحدي القادم بعد '+new Date(nextDay-Date.now()).toISOString().slice(11,19):'تحدٍ جديد بانتظارك';
+  }
+  countdown();
+  pulse=setInterval(countdown,1000);
+}
+
 let phase='home',score=0,reference,target,win,timer,frame,toastTimer;
 const best=()=>prefs.bests[mode()]||0;
 function screen(name){
-  clearTimeout(timer);cancelAnimationFrame(frame);
+  clearInterval(pulse);clearTimeout(timer);cancelAnimationFrame(frame);
   all('section').forEach(s=>s.hidden=s.id!==name);
   $('#options').hidden=name!=='home';
   $('#toast').textContent='';
@@ -224,9 +300,12 @@ function number(el,value,item){
 }
 function round(){
   screen('play');
-  [reference,target]=draw();
+  [reference,target]=challenge?challenge.questions[challenge.answers.length]:draw();
+  $('#label').textContent=challenge?'الصحيح':'السلسلة';
+  $('#second').textContent=challenge?'السؤال':'الأفضل';
+  startClock();
   $('#score').textContent=score;
-  $('#best').textContent=best();
+  $('#best').textContent=challenge?(challenge.answers.length+1)+'/10':best();
   $('#question').textContent=metrics[target.metricGroup]+(target.metricGroup==='subscribers'?' • '+target.asOf:'')+(target.displayUnit==='م'?' (ميلادي)':'')+' — أعلى أو أقل؟';
   $('#vs').className='';
   $('#vs').textContent='ضد';
@@ -247,8 +326,15 @@ function round(){
 }
 function answer(direction){
   if(phase!=='play')return;
+  clearInterval(pulse);
+  expired=!!deadline&&Date.now()>=deadline;
   phase='count';
-  win=(target.value-reference.value)*direction>=0;
+  win=!expired&&(target.value-reference.value)*direction>=0;
+  if(challenge){
+    challenge.answers.push(win);
+    score=challenge.answers.filter(Boolean).length;
+    storeChallenge();
+  }
   $('.actions').style.visibility='hidden';
   const el=$('article+article .number'),start=performance.now();
   function tick(now){
@@ -263,9 +349,11 @@ function reveal(){
   phase='revealed';
   if(win){
     tone(544,.15);tone(816,.2,.09);
+    if(!challenge){
     score++;
     prefs.bests[mode()]=Math.max(score,best());save();
     $('#score').textContent=score;$('#best').textContent=best();
+    }else $('#score').textContent=score;
   }else{tone(260,.16);tone(175,.25,.1)}
   $('#vs').className=win?'win':'loss';
   $('#vs').textContent=win?'✓':'×';
@@ -276,17 +364,20 @@ function reveal(){
 }
 function next(){
   if(phase!=='revealed')return;
+  if(challenge)return challenge.answers.length===10?summary():round();
   if(win)return round();
+  $('#end h2').textContent=expired?'انتهى الوقت!':'انتهت السلسلة';
+  $('#again').hidden=false;
   screen('end');
   $('#result').textContent=score;
   $('#record').textContent='أفضل سلسلة لك في '+selectionName()+' • '+best();
   $('#quip').textContent=score===0?'نعتبرها تسخين؟':score<=3?'بداية طيبة، باقي نضبط الحدس!':score<=7?'قربت تصير مرجع العائلة!':'وش هالذاكرة؟ مخبّي موسوعة؟';
   $('#copy').hidden=true;
 }
-$('#start').onclick=$('#again').onclick=()=>{score=0;round()};
+$('#start').onclick=$('#again').onclick=()=>{challenge=null;score=0;round()};
 all('[data-home]').forEach(b=>b.onclick=()=>screen('home'));
 $('#share').onclick=async()=>{
-  const message='جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+location.origin+location.pathname;
+  const message=challenge?challenge.title+' · '+score+'/10\n'+squares()+'\n'+location.origin+location.pathname:'جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+location.origin+location.pathname;
   try{await navigator.clipboard.writeText(message)}
   catch{
     const box=$('#copy');box.value=message;box.hidden=false;box.select();
@@ -305,11 +396,12 @@ document.addEventListener('keydown',e=>{
   }
   if(['Enter','Space'].includes(e.code)){
     if(e.target.matches('button:focus-visible') && !e.target.matches('#sound,#theme'))return;
-    action=phase==='revealed'?$('#next'):phase==='end'?$('#again'):null;
+    action=phase==='revealed'?$('#next'):phase==='end'&&!challenge?$('#again'):null;
   }
   if(action){e.preventDefault();action.click()}
 });
 fetch('./data.json').then(r=>r.json()).then(rows=>{
   prepare(rows);
+  $("#daily").disabled=false;
   $('#start').disabled=false;
 }).catch(()=>{$('#active').textContent='تعذّر تحميل الأسئلة. افتح اللعبة عبر خادم ويب.'});

@@ -16,11 +16,12 @@
 <p class="made">صُمّمت في السعودية</p>
 <p id="active"></p>
 <button id="start" class="primary" disabled>ابدأ اللعبة <i data-icon="left"></i></button>
+<button id="daily" disabled>تحدي اليوم · 10 أسئلة</button>
 </section>
 <section id="play" hidden>
-<header><button data-home aria-label="الرئيسية"><i data-icon="home"></i></button><span>السلسلة <b id="score">0</b></span><span>الأفضل <b id="best">0</b></span></header>
+<header><button data-home aria-label="الرئيسية"><i data-icon="home"></i></button><span><span id="label">السلسلة</span> <b id="score">0</b></span><span><span id="second">الأفضل</span> <b id="best">0</b></span></header>
 <h2 id="question"></h2>
-<div class="cards">
+<progress hidden id="clock" aria-label="الوقت المتبقي"></progress><div class="cards">
 <article></article><article></article>
 <strong id="vs" role="status">ضد</strong>
 </div>
@@ -42,6 +43,8 @@
 </footer>
 <dialog id="settings">
 <div class="row"><h2>خيارات</h2><button data-close aria-label="إغلاق">×</button></div>
+<h3>وقت السؤال بالثواني</h3>
+<div data-key="seconds"><button value="0">بدون</button><button value="10">10</button><button value="15">15</button><button value="20">20</button></div>
 <h3>الفئات</h3>
 <button id="selectAll">تحديد الكل (عشوائي)</button>
 <div data-key="category"></div>
