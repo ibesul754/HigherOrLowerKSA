@@ -1,0 +1,6 @@
+{
+  "name": "higher-or-lower-ksa",
+  "private": true,
+  "scripts": {"test": "node audit.cjs"},
+  "devDependencies": {"css-tree": "3.2.1", "html-validate": "8.29.1"}
+}
