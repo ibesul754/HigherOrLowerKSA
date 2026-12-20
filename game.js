@@ -440,13 +440,11 @@ let phase = 'home',
   reference,
   target,
   win,
-  timer,
   frame,
   toastTimer;
 const best = () => prefs.bests[mode()] || 0;
 function screen(name) {
   clearInterval(pulse);
-  clearTimeout(timer);
   cancelAnimationFrame(frame);
   all('section').forEach((s) => (s.hidden = s.id !== name));
   $('#trophy').hidden = name === 'play';
@@ -611,7 +609,6 @@ function reveal() {
         (prefs.seconds ? ' • ' + prefs.seconds + 'ث' : ''),
     );
   $('#next').onclick = next;
-  timer = setTimeout(next, 2000);
 }
 function next() {
   if (phase !== 'revealed') return;
