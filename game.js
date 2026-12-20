@@ -100,7 +100,7 @@ all('dialog').forEach(d=>d.onclick=e=>{
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();
 });
 let context;
-function tone(frequency,duration=.07,delay=0){
+function tone(frequency,duration=.07,delay=0,volumePeak=.065){
   if(prefs.mute||!window.AudioContext)return;
   try{
     context??=new AudioContext();
@@ -109,7 +109,7 @@ function tone(frequency,duration=.07,delay=0){
     const t=context.currentTime+delay;
     oscillator.frequency.value=frequency;
     volume.gain.setValueAtTime(.001,t);
-    volume.gain.exponentialRampToValueAtTime(.065,t+.009);
+    volume.gain.exponentialRampToValueAtTime(volumePeak,t+.009);
     volume.gain.exponentialRampToValueAtTime(.001,t+duration);
     oscillator.connect(volume).connect(context.destination);
     oscillator.start(t);oscillator.stop(t+duration);
@@ -204,7 +204,7 @@ function startClock(){
     bar.value=remaining;
     bar.classList.toggle('urgent',remaining<=3);
     const whole=Math.ceil(remaining);
-    if(whole&&whole<=3&&whole!==last)tone(470,.035);
+    if(whole&&whole<=3&&whole!==last)tone(470,.035,0,.018);
     last=whole;
     if(!whole)answer(0);
   }
@@ -255,14 +255,20 @@ function summary(){
   $('#copy').hidden=true;
   $('#end h2').textContent=challenge.title;
   $('#result').textContent=score+'/10';
+  $('#record').setAttribute('aria-label',score+' إجابات صحيحة من عشر');
   $('#record').textContent=squares();
   function countdown(){
     const nextDay=new Date();
     nextDay.setHours(24,0,0,0);
-    $('#quip').textContent=localDay()===challenge.seed?'التحدي القادم بعد '+new Date(nextDay-Date.now()).toISOString().slice(11,19):'تحدٍ جديد بانتظارك';
+    $('#quip').textContent=localDay()===challenge.seed?'التحدي القادم بعد '+new Date(Math.max(0,nextDay-Date.now())).toISOString().slice(11,19):'تحدٍ جديد بانتظارك';
   }
-  countdown();
-  pulse=setInterval(countdown,1000);
+  $('#share').lastChild.textContent=challenge.daily?' شارك نتيجتك':' أرسل التحدي';
+  if(challenge.daily){
+    countdown();
+    pulse=setInterval(countdown,1000);
+  }else $('#quip').textContent='شارك الرابط ليلعب صاحبك نفس الأسئلة';
+  $('#end h2').focus();
+
 }
 
 let phase='home',score=0,reference,target,win,timer,frame,toastTimer;
@@ -331,11 +337,20 @@ function round(){
     $('#up').onclick=()=>answer(1);
     $('#down').onclick=()=>answer(-1);
   });
+  $('#question').focus({preventScroll:true});
+  window.scrollTo(0,0);
   const cards=$('.cards');
   cards.classList.remove('enter');void cards.offsetWidth;cards.classList.add('enter');
 }
 function answer(direction){
   if(phase!=='play')return;
+  if(challenge?.daily){
+    const saved=readDaily();
+    if(challenge.seed!==localDay()||(saved?.seed===challenge.seed&&saved.answers.length>challenge.answers.length)){
+      launch(localDay(),true);
+      return;
+    }
+  }
   clearInterval(pulse);
   expired=!!deadline&&Date.now()>=deadline;
   phase='count';
@@ -383,18 +398,31 @@ function next(){
   if(challenge)return challenge.answers.length===10?summary():round();
   if(win)return round();
   $('#end h2').textContent=expired?'انتهى الوقت!':'انتهت السلسلة';
+  $('#share').lastChild.textContent=' شارك نتيجتك';
   $('#report').hidden=false;
   $('#again').hidden=false;
   screen('end');
   $('#result').textContent=score;
+  $('#end h2').focus();
+  $('#record').removeAttribute('aria-label');
   $('#record').textContent='أفضل سلسلة لك في '+selectionName()+' • '+best();
   $('#quip').textContent=score===0?'نعتبرها تسخين؟':score<=3?'بداية طيبة، باقي نضبط الحدس!':score<=7?'قربت تصير مرجع العائلة!':'وش هالذاكرة؟ مخبّي موسوعة؟';
   $('#copy').hidden=true;
 }
 $('#start').onclick=$('#again').onclick=()=>{challenge=null;skipped=false;score=0;round()};
-all('[data-home]').forEach(b=>b.onclick=()=>screen('home'));
+all('[data-home]').forEach(b=>b.onclick=()=>{
+  if(location.search.includes('friend='))history.replaceState(null,'',location.pathname);
+  challenge=null;
+  screen('home');
+  $('#start').focus({preventScroll:true});
+});
+$('#friend').onclick=()=>{
+  $('#settings').close();
+  const seed=Array.from(crypto.getRandomValues(new Uint8Array(8)),v=>v.toString(16).padStart(2,'0')).join('');
+  launch(seed,false);
+};
 $('#share').onclick=async()=>{
-  const message=challenge?challenge.title+' · '+score+'/10\n'+squares()+'\n'+gameURL():'جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+gameURL();
+  const message=challenge?'أعلى أو أقل • '+challenge.title+(challenge.daily?' '+challenge.seed:'')+' · '+score+'/10\n'+squares()+'\n'+gameURL():'جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+gameURL();
   return copyText(message);
 };
 async function copyText(message){
@@ -424,6 +452,9 @@ fetch('./data.json').then(r=>r.json()).then(rows=>{
   prepare(rows);
   $("#daily").disabled=false;
   $('#start').disabled=false;
+  $('#friend').disabled=false;
+  const invite=new URLSearchParams(location.search).get('friend');
+  if(invite&&/^[a-f0-9]{16}$/.test(invite))launch(invite,false);
 }).catch(()=>{$('#active').textContent='تعذّر تحميل الأسئلة. افتح اللعبة عبر خادم ويب.'});
 
 const stats=prefs.stats??={byCategory:{},longest:0};
@@ -463,7 +494,9 @@ $('#skip').onclick=()=>{
   round();
 };
 function gameURL(){
-  return location.origin+location.pathname;
+  const url=new URL(location.pathname,location.origin);
+  if(challenge&&!challenge.daily)url.searchParams.set('friend',challenge.seed);
+  return url.href;
 }
 $('#report').onclick=()=>{
   const describe=r=>r.title+' ('+r.id+') '+(r.approximate?'≈ ':'')+r.value+' '+r.displayUnit;

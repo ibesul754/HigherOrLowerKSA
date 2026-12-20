@@ -150,3 +150,12 @@ article.food{--accent:#a17328}
 body{position:relative}
 body:has(#play:not([hidden])) footer{position:absolute;top:100%;bottom:auto;transform:translateY(-100%)}
 @media(max-height:760px){#question{margin:10px 0}main{padding-block:12px 82px}#extras{margin:0}}
+#friend{width:100%;margin:14px 0 6px;border:1px solid var(--line)}
+#question:focus,#end h2:focus{outline:none}
+#end{max-width:100%}
+#record{overflow-wrap:anywhere}
+#settings{scroll-padding-top:72px}
+@media(max-width:720px){
+ footer{padding-bottom:max(18px,env(safe-area-inset-bottom))}
+ main{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+}
