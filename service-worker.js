@@ -1,11 +1,13 @@
 const scope = self.registration.scope;
 const prefix = 'higher-lower-' + scope;
-const version = prefix + 'v2.3';
+const CACHE_NAME = prefix + 'v2.4';
 const shell = [
   './',
   'index.html',
   'style.css',
   'game.js',
+  'config.js',
+  'ranking.js',
   'data.json',
   'arabic.woff2',
   'latin.woff2',
@@ -18,17 +20,18 @@ const shell = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
-      .open(version)
+      .open(CACHE_NAME)
       .then((cache) =>
         cache.addAll(shell.map((path) => new Request(new URL(path, scope), { cache: 'reload' }))),
-      ),
+      )
+      .then(() => self.skipWaiting()),
   );
 });
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       for (const key of await caches.keys()) {
-        if (key.startsWith(prefix) && key !== version) await caches.delete(key);
+        if (key.startsWith(prefix) && key !== CACHE_NAME) await caches.delete(key);
       }
       await self.clients.claim();
     })(),
@@ -46,7 +49,7 @@ self.addEventListener('fetch', (event) => {
     return;
   event.respondWith(
     (async () => {
-      const cache = await caches.open(version);
+      const cache = await caches.open(CACHE_NAME);
       if (asset) {
         const hit = await cache.match(request);
         if (hit) return hit;

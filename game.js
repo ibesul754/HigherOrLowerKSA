@@ -2,6 +2,7 @@
 const $ = (s) => document.querySelector(s);
 const all = (s) => [...document.querySelectorAll(s)];
 const icons = {
+  cup: 'M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 7 5 7M18 5h4q0 7-5 7M12 15v5M7 21h10',
   food: 'M3 3V8Q6 13 9 8V3M6 3V21M19 21V3Q13 6 14 14H19',
   tech: 'M3 4H21V17H3ZM8 21H16M12 17V21M9 8L6 11L9 14M15 8L18 11L15 14',
   geo: 'M22 12a10 10 0 1 0-20 0 10 10 0 1 0 20 0M2 12H22M12 2Q3 12 12 22Q21 12 12 2',
@@ -53,6 +54,18 @@ const categories = {
   nostalgia: 'ذكريات',
 };
 const metrics = {
+  meanViews: 'متوسط المشاهدات للفيديو',
+  rank: 'رقم المركز • الأعلى رقماً',
+  story: 'مدة القصة الرئيسية',
+  sales: 'مبيعات نسخة المنصة',
+  runtime: 'مدة الفيلم',
+  gross: 'إيرادات السينما العالمية',
+  imdb: 'تقييم IMDb',
+  borders: 'عدد الدول المجاورة برًا',
+  screenSize: 'قطر الشاشة',
+  calories: 'السعرات للحصة الواحدة',
+  episodes: 'حلقات المسلسل المحدد',
+  malRating: 'تقييم MyAnimeList • أرشيف 2016',
   film: 'سنة عرض الفيلم',
   area: 'مساحة الدولة',
   height: 'ارتفاع البرج',
@@ -62,6 +75,8 @@ const metrics = {
   product: 'سنة إطلاق المنتج',
   members: 'أعضاء MyAnimeList في 2016',
   critic: 'تقييم ميتاكريتيك • PS4',
+  videoCount: 'عدد الفيديوهات في الأرشيف',
+  views: 'مشاهدات القناة في الأرشيف',
   subscribers: 'عدد المشتركين',
   release: 'سنة إصدار اللعبة',
   gameMonth26: 'ترتيب شهر الإصدار في 2026',
@@ -85,15 +100,45 @@ function save() {
     localStorage.setItem('ksa-game-v1', JSON.stringify(prefs));
   } catch {}
 }
-const keys = Object.keys(categories);
-const previousSelection = prefs.mode === 'single' ? [prefs.category] : keys;
-const stored = Array.isArray(prefs.selected) ? prefs.selected : previousSelection;
-const legacyAll = stored.length === 8 && stored.every((k) => keys.slice(4).includes(k));
-prefs.selected = !prefs.version && legacyAll ? [...keys] : keys.filter((k) => stored.includes(k));
-prefs.version = 2;
-if (!prefs.selected.length) prefs.selected = [...keys];
-delete prefs.mode;
-delete prefs.category;
+let keys = [],
+  bag = [],
+  bagMode;
+function initCategories(rows) {
+  const available = new Set(rows.map((r) => r.category));
+  for (const row of rows) {
+    if (!Object.hasOwn(categories, row.category)) {
+      if (!/^[a-z][a-zA-Z0-9_-]*$/.test(row.category)) throw Error('Bad category');
+      categories[row.category] = row.categoryLabel || row.category;
+      icons[row.category] = icons.tv;
+    }
+  }
+  keys = Object.keys(categories).filter((k) => available.has(k));
+  const stored = Array.isArray(prefs.selected)
+    ? prefs.selected
+    : prefs.mode === 'single'
+      ? [prefs.category]
+      : keys;
+  const original = ['gaming', 'anime', 'tv', 'football', 'history', 'cars', 'creators', 'nostalgia'];
+  const legacyAll =
+    (prefs.version || 0) < 2 && stored.length === 8 && original.every((k) => stored.includes(k));
+  const allKnown = prefs.knownCategories?.every((k) => stored.includes(k));
+  prefs.selected = legacyAll || allKnown ? [...keys] : keys.filter((k) => stored.includes(k));
+  if (!prefs.selected.length) prefs.selected = [...keys];
+  prefs.knownCategories = [...keys];
+  prefs.version = 3;
+  delete prefs.mode;
+  delete prefs.category;
+  for (const k of keys) {
+    const button = document.createElement('button');
+    button.value = k;
+    button.textContent = categories[k];
+    choices.append(button);
+  }
+  $('#categoryCount').textContent = keys.length;
+  $('#options').disabled = false;
+  settings();
+  save();
+}
 const mode = () =>
   prefs.selected.length === keys.length ? 'mix' : [...prefs.selected].sort().join('+');
 function selectionName() {
@@ -102,12 +147,6 @@ function selectionName() {
   return n === 1 ? categories[prefs.selected[0]] : 'مخصص (' + n + ' فئات)';
 }
 const choices = $('[data-key=category]');
-for (const k of keys) {
-  const button = document.createElement('button');
-  button.value = k;
-  button.textContent = categories[k];
-  choices.append(button);
-}
 $('#selectAll').onclick = () => {
   prefs.selected = [...keys];
   settings();
@@ -136,25 +175,23 @@ function settings() {
   );
   $('#active').textContent = selectionName() + ' • ' + levels[prefs.difficulty];
 }
-settings();
-all('[data-key] button').forEach(
-  (b) =>
-    (b.onclick = () => {
-      if (b.parentElement === choices) {
-        const next = new Set(prefs.selected);
-        if (next.has(b.value)) next.delete(b.value);
-        else next.add(b.value);
-        if (!next.size) {
-          $('#hint').textContent = 'خلّ فئة واحدة على الأقل';
-          return;
-        }
-        prefs.selected = [...next];
-      } else if (b.parentElement.dataset.key === 'seconds') prefs.seconds = +b.value;
-      else prefs.difficulty = b.value;
-      settings();
-      save();
-    }),
-);
+document.documentElement.classList.toggle('dark', prefs.dark);
+$('#settings').addEventListener('click', (event) => {
+  const b = event.target.closest('[data-key] button');
+  if (!b) return;
+  if (b.parentElement === choices) {
+    const next = new Set(prefs.selected);
+    if (!next.delete(b.value)) next.add(b.value);
+    if (!next.size) {
+      $('#hint').textContent = 'خلّ فئة واحدة على الأقل';
+      return;
+    }
+    prefs.selected = [...next];
+  } else if (b.parentElement.dataset.key === 'seconds') prefs.seconds = +b.value;
+  else prefs.difficulty = b.value;
+  settings();
+  save();
+});
 for (const [id, key] of [
   ['theme', 'dark'],
   ['sound', 'mute'],
@@ -209,25 +246,6 @@ let previous = [];
 function prepare(rows) {
   const groups = new Map(),
     ids = new Set();
-  // A channel can supply a dated second metric without a duplicate card.
-  const snapshots = rows
-    .filter(
-      (r) =>
-        r.category === 'creators' &&
-        Number.isFinite(r.subscribersMillions) &&
-        /^202[6-9]-[01]\d$/.test(r.asOf) &&
-        r.subscribersSource,
-    )
-    .map((r) => ({
-      ...r,
-      id: r.id + '-subs',
-      metricGroup: 'subscribers',
-      value: r.subscribersMillions,
-      displayUnit: 'مليون مشترك',
-      approximate: true,
-      source: r.subscribersSource,
-    }));
-  rows = rows.concat(snapshots);
   for (const row of rows) {
     if (
       ids.has(row.id) ||
@@ -237,12 +255,7 @@ function prepare(rows) {
     )
       throw Error('Invalid item');
     ids.add(row.id);
-    const key = JSON.stringify([
-      row.category,
-      row.metricGroup,
-      row.displayUnit,
-      row.metricGroup === 'subscribers' ? row.asOf : null,
-    ]);
+    const key = JSON.stringify([row.category, row.metricGroup, row.displayUnit, row.asOf ?? null]);
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(row);
   }
@@ -296,7 +309,12 @@ function unrestricted(deck) {
   return deck.pairs.filter((p) => !previous.includes(p.a) && !previous.includes(p.b)).slice(0, 1);
 }
 function draw() {
-  const category = pick(prefs.selected);
+  // Complete a shuffled cycle before drawing any selected category again.
+  if (!bag.length || bagMode !== mode()) {
+    bagMode = mode();
+    bag = [...prefs.selected];
+  }
+  const category = bag.splice(Math.floor(Math.random() * bag.length), 1)[0];
   const deck = pick(decks.filter((d) => d.category === category));
   const key = prefs.difficulty;
   let queue = deck.queues[key];
@@ -431,6 +449,7 @@ function screen(name) {
   clearTimeout(timer);
   cancelAnimationFrame(frame);
   all('section').forEach((s) => (s.hidden = s.id !== name));
+  $('#trophy').hidden = name === 'play';
   $('#options').hidden = name !== 'home';
   $('#toast').textContent = '';
   phase = name;
@@ -452,7 +471,9 @@ function watermark(card, item) {
   image.src = item.image;
   layer.append(image);
 }
-const monthNames = 'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' ');
+const monthNames = 'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(
+  ' ',
+);
 function number(el, value, item) {
   const digits = document.createElement('bdi');
   digits.dir = 'ltr';
@@ -492,10 +513,8 @@ function round() {
     const item = index ? target : reference;
     card.className = item.category;
     card.innerHTML =
-      '<small>' +
-      icon(item.category) +
-      categories[item.category] +
-      '</small><h3></h3><p></p><div class="number">؟</div>';
+      '<small>' + icon(item.category) + '</small><h3></h3><p></p><div class="number">؟</div>';
+    card.querySelector('small').append(categories[item.category]);
     watermark(card, item);
     card.querySelector('h3').textContent = item.title;
     card.querySelector('p').textContent = item.subtitle;
@@ -579,8 +598,20 @@ function reveal() {
   $('.actions').outerHTML =
     '<div class="note" aria-live="polite"></div><button id="next">التالي</button>';
   $('.note').textContent = (target.value === reference.value ? 'تعادل! ' : '') + target.note;
+  const feedback = document.createElement('div');
+  feedback.className = 'pairFeedback';
+  $('.note').append(feedback);
+  ranking.answer(reference.id, target.id, win, feedback, challenge ? null : score + (win ? 0 : 1));
+  if (!challenge && !win && score > 0)
+    ranking.finish(
+      score,
+      selectionName() +
+        ' • ' +
+        levels[prefs.difficulty] +
+        (prefs.seconds ? ' • ' + prefs.seconds + 'ث' : ''),
+    );
   $('#next').onclick = next;
-  timer = setTimeout(next, 1250);
+  timer = setTimeout(next, 2000);
 }
 function next() {
   if (phase !== 'revealed') return;
@@ -680,10 +711,13 @@ document.addEventListener('keydown', (e) => {
     action.click();
   }
 });
-fetch('./data.json')
+fetch('./data.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((rows) => {
+    initCategories(rows);
     prepare(rows);
+    ranking.init(prefs.bests, categories);
+    $('#trophy').disabled = false;
     $('#daily').disabled = false;
     $('#start').disabled = false;
     $('#friend').disabled = false;
@@ -796,5 +830,13 @@ $('#png').onclick = async () => {
   });
 };
 if ('serviceWorker' in navigator && window.isSecureContext) {
+  if (navigator.serviceWorker.controller)
+    navigator.serviceWorker.addEventListener(
+      'controllerchange',
+      () => {
+        if (phase === 'home') location.reload();
+      },
+      { once: true },
+    );
   navigator.serviceWorker.register('./service-worker.js', { updateViaCache: 'none' }).catch(() => {});
 }

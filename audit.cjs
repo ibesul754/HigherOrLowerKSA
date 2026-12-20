@@ -35,7 +35,7 @@ async function audit() {
   manifest.icons.forEach((icon) => asset(icon.src));
   assert.equal(manifest.start_url, './');
   assert.equal(manifest.scope, './');
-  for (const file of ['game.js', 'service-worker.js', 'audit.cjs'])
+  for (const file of ['game.js', 'config.js', 'ranking.js', 'service-worker.js', 'audit.cjs'])
     execFileSync(process.execPath, ['--check', file]);
   const data = JSON.parse(read('data.json'));
   const groups = new Map(),
@@ -63,10 +63,13 @@ async function audit() {
     }
     if (!groups.has(row.metricGroup)) groups.set(row.metricGroup, []);
     const group = groups.get(row.metricGroup);
-    const total = (totals[row.category] ??= { items: 0, pairs: 0 });
+    const total = (totals[row.category] ??= { items: 0, metricGroups: 0, pairs: 0 });
     total.items++;
+    if (!group.length) total.metricGroups++;
+    assert(/^[A-Za-z0-9_-]{1,80}$/.test(row.id), row.id);
     for (const peer of group) {
       assert.equal(peer.category, row.category);
+      assert.equal(peer.asOf, row.asOf);
       assert.equal(peer.displayUnit, row.displayUnit);
       const pair = JSON.stringify([peer.title.trim(), row.title.trim()].sort());
       assert.notEqual(row.title.trim(), peer.title.trim());
@@ -83,7 +86,10 @@ async function audit() {
   };
   const shell = require('node:vm').runInNewContext(read('service-worker.js') + '\nshell', context);
   for (const path of shell) if (path !== './') asset(path);
-  assert(data.length >= 350);
+  for (const [key, total] of Object.entries(totals)) assert(total.items >= 45, key);
+  assert(Object.keys(totals).length >= 12);
+  assert(read('service-worker.js').includes("CACHE_NAME = prefix + 'v2.4'"));
+  for (const path of ['config.js', 'ranking.js', 'game.js', 'data.json']) assert(shell.includes(path));
   console.table(totals);
   console.log(data.length, 'items', groups.size, 'groups', pairs.size, 'questions');
 }

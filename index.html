@@ -9,6 +9,8 @@
 <title>أعلى أو أقل</title>
 <link rel="icon" href="logo.svg">
 <link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script>
+<script defer src="ranking.js"></script>
 <script defer src="game.js"></script>
 </head>
 <body>
@@ -43,27 +45,37 @@
 </section>
 </main>
 <footer>
-<button id="options"><i data-icon="gear"></i>خيارات</button>
-<div><button id="sound"></button><button id="theme"></button></div>
+<button id="options" disabled><i data-icon="gear"></i>خيارات</button>
+<div><button id="trophy" aria-label="المتصدرون" title="المتصدرون" disabled><i data-icon="cup"></i></button><button id="sound"></button><button id="theme"></button></div>
 </footer>
 <dialog aria-label="خيارات" id="settings">
 <div class="row"><h2>خيارات</h2><button data-close aria-label="إغلاق">×</button></div>
 <h3>وقت السؤال بالثواني</h3>
 <div data-key="seconds"><button value="0">بدون</button><button value="10">10</button><button value="15">15</button><button value="20">20</button></div>
-<h3>الفئات</h3>
+<h3>الفئات · <span id="categoryCount"></span></h3>
 <button id="selectAll">تحديد الكل (عشوائي)</button>
 <div data-key="category"></div>
 <small id="hint" role="status"></small>
 <h3>الصعوبة</h3>
 <div data-key="difficulty"><button value="easy">سهل</button><button value="normal">عادي</button><button value="hard">صعب</button></div>
 <button id="friend" disabled>تحدّي صاحب • 10 أسئلة</button>
+<button id="leaders">المتصدرون</button>
 <div class="row"><button id="statsButton">إحصائياتي</button><button id="about">عن البيانات</button></div>
+</dialog>
+<dialog aria-labelledby="rankingTitle" id="ranking">
+<div class="row"><h2 id="rankingTitle">المتصدرون</h2><button data-close aria-label="إغلاق">×</button></div>
+<form id="nickname"><label for="player">اسم اللاعب</label>
+<div class="row"><input id="player" maxlength="20" placeholder="مجهول" autocomplete="off"><button type="submit">حفظ</button></div>
+<small id="nameHint" role="status"></small></form>
+<p id="boardStatus" role="status"></p>
+<table><thead><tr><th>#</th><th>الاسم</th><th>السلسلة</th><th>الوضع</th></tr></thead><tbody id="board"></tbody></table>
+<p id="emptyBoard">حقق أول سلسلة عشان يظهر اسمك هنا.</p>
 </dialog>
 <dialog aria-label="إحصائياتي" id="stats"><div class="row"><h2>إحصائياتي</h2><button data-close aria-label="إغلاق">×</button></div><dl id="numbers"></dl></dialog>
 <dialog aria-label="عن البيانات" id="info">
 <div class="row"><h2>عن البيانات</h2><button data-close aria-label="إغلاق">×</button></div>
 <p>نقارن داخل الفئة والمقياس والوحدة نفسها. سنوات الذكريات تخص أول إطلاق أو عرض أصلي. سنة السيارة هي سنة طرح الطراز عالميًا، وقد يختلف موعد وصوله للسعودية. التساوي يحسب لك في الاتجاهين.</p>
-<p>البيانات ثابتة وقابلة للتحديث. تقتصر فئة يوتيوبرز على قنوات عربية. نقارن سنوات إنشاء القنوات ونميّز الأرقام التقريبية بعلامة ≈. شعبية الأنمي حسب قوائم MyAnimeList لعام 2016. تقييمات الألعاب لنسخ بلايستيشن 4. المساحات والارتفاعات تقريبية. تجد مراجع العناصر في ملف <bdi>data.json</bdi>.</p>
+<p>البيانات ثابتة وقابلة للتحديث. تقتصر فئة يوتيوبرز على قنوات عربية. نميّز الأرقام التقريبية بعلامة ≈. شعبية الأنمي حسب قوائم MyAnimeList لعام 2016. تقييمات الألعاب لنسخ بلايستيشن 4. التقييمات والإيرادات والمبيعات لقطات أرشيفية وليست أرقامًا حيّة. المساحات والارتفاعات تقريبية. تجد مراجع العناصر في ملف <bdi>data.json</bdi>.</p>
 </dialog>
 <div id="toast" role="status"></div>
 </body></html>
