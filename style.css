@@ -140,3 +140,13 @@ article.geo{--accent:#216855}
 article.tech{--accent:#306483}
 article.food{--accent:#a17328}
 @media(min-width:490px){#settings{width:450px}[data-key=category]{grid-template-columns:repeat(3,1fr)}}
+#numbers{display:grid;grid-template-columns:1fr auto;row-gap:16px}
+#numbers dd{margin:0;font-weight:600}
+#extras{min-height:46px;display:grid;place-items:center;margin-top:8px}
+#skip,#badge{color:var(--muted);font-size:14px}
+#settings{padding-bottom:max(18px,env(safe-area-inset-bottom))}
+#settings .row:first-child{position:sticky;top:-20px;background:var(--card);z-index:2}
+#settings #about{margin:0}
+body{position:relative}
+body:has(#play:not([hidden])) footer{position:absolute;top:100%;bottom:auto;transform:translateY(-100%)}
+@media(max-height:760px){#question{margin:10px 0}main{padding-block:12px 82px}#extras{margin:0}}

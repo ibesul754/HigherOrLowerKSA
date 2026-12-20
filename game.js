@@ -250,6 +250,7 @@ $('#daily').onclick=()=>launch(localDay(),true);
 function squares(){return challenge.answers.map(ok=>ok?'🟩':'🟥').join('')}
 function summary(){
   screen('end');
+  $('#report').hidden=true;
   $('#again').hidden=true;
   $('#copy').hidden=true;
   $('#end h2').textContent=challenge.title;
@@ -286,7 +287,7 @@ function watermark(card,item){
   image.decoding='async';
   image.className=item.imageType==='photo'?'photo':'logo';
   image.onerror=()=>image.remove();
-  image.onload=()=>layer.replaceChildren(image);
+  image.onload=()=>image.naturalWidth>1?layer.replaceChildren(image):image.remove();
   image.src=item.image;
   layer.append(image);
 }
@@ -310,6 +311,8 @@ function round(){
   [reference,target]=challenge?challenge.questions[challenge.answers.length]:draw();
   $('#label').textContent=challenge?'الصحيح':'السلسلة';
   $('#second').textContent=challenge?'السؤال':'الأفضل';
+  $('#skip').hidden=!!challenge||skipped||!!prefs.seconds;
+  $('#badge').textContent='';
   startClock();
   $('#score').textContent=score;
   $('#best').textContent=challenge?(challenge.answers.length+1)+'/10':best();
@@ -342,6 +345,7 @@ function answer(direction){
     score=challenge.answers.filter(Boolean).length;
     storeChallenge();
   }
+  recordAnswer();
   $('.actions').style.visibility='hidden';
   const el=$('article+article .number'),start=performance.now();
   function tick(now){
@@ -354,10 +358,15 @@ function answer(direction){
 }
 function reveal(){
   phase='revealed';
+  $('#skip').hidden=true;
   if(win){
     tone(544,.15);tone(816,.2,.09);
     if(!challenge){
     score++;
+    if(score%5===0){
+      const cheers=['بداية قوية','عشرة كاملة','ذاكرتك حاضرة','رقم كبير'];
+      $('#badge').textContent=score+' • '+cheers[(score/5-1)%cheers.length];
+    }
     prefs.bests[mode()]=Math.max(score,best());save();
     $('#score').textContent=score;$('#best').textContent=best();
     }else $('#score').textContent=score;
@@ -374,6 +383,7 @@ function next(){
   if(challenge)return challenge.answers.length===10?summary():round();
   if(win)return round();
   $('#end h2').textContent=expired?'انتهى الوقت!':'انتهت السلسلة';
+  $('#report').hidden=false;
   $('#again').hidden=false;
   screen('end');
   $('#result').textContent=score;
@@ -381,10 +391,13 @@ function next(){
   $('#quip').textContent=score===0?'نعتبرها تسخين؟':score<=3?'بداية طيبة، باقي نضبط الحدس!':score<=7?'قربت تصير مرجع العائلة!':'وش هالذاكرة؟ مخبّي موسوعة؟';
   $('#copy').hidden=true;
 }
-$('#start').onclick=$('#again').onclick=()=>{challenge=null;score=0;round()};
+$('#start').onclick=$('#again').onclick=()=>{challenge=null;skipped=false;score=0;round()};
 all('[data-home]').forEach(b=>b.onclick=()=>screen('home'));
 $('#share').onclick=async()=>{
-  const message=challenge?challenge.title+' · '+score+'/10\n'+squares()+'\n'+location.origin+location.pathname:'جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+location.origin+location.pathname;
+  const message=challenge?challenge.title+' · '+score+'/10\n'+squares()+'\n'+gameURL():'جبت '+score+' ورا بعض في أعلى أو أقل — تتحداني؟\n'+gameURL();
+  return copyText(message);
+};
+async function copyText(message){
   try{await navigator.clipboard.writeText(message)}
   catch{
     const box=$('#copy');box.value=message;box.hidden=false;box.select();
@@ -412,3 +425,78 @@ fetch('./data.json').then(r=>r.json()).then(rows=>{
   $("#daily").disabled=false;
   $('#start').disabled=false;
 }).catch(()=>{$('#active').textContent='تعذّر تحميل الأسئلة. افتح اللعبة عبر خادم ويب.'});
+
+const stats=prefs.stats??={byCategory:{},longest:0};
+function recordAnswer(){
+  const result=stats.byCategory[target.category]??={total:0,correct:0};
+  result.total++;
+  if(win)result.correct++;
+  if(!challenge&&win)stats.longest=Math.max(stats.longest,score+1);
+  save();
+}
+$('#statsButton').onclick=()=>{
+  const rows=Object.entries(stats.byCategory).map(([key,row])=>({
+    title:categories[key],...row,accuracy:row.correct/row.total,errors:row.total-row.correct
+  }));
+  const total=rows.reduce((sum,r)=>sum+r.total,0);
+  const correct=rows.reduce((sum,r)=>sum+r.correct,0);
+  const top=rows.sort((a,b)=>b.accuracy-a.accuracy||b.total-a.total)[0];
+  const worst=rows.sort((a,b)=>b.errors-a.errors)[0];
+  const values=[
+    ['إجمالي الإجابات',total],['الدقة',total?Math.round(100*correct/total)+'٪':'—'],
+    ['أطول سلسلة',Math.max(stats.longest,...Object.values(prefs.bests))],
+    ['أفضل فئة',top?.correct?top.title+' · '+Math.round(100*top.accuracy)+'٪':'—'],
+    ['أكثر الأخطاء',worst?.errors?worst.title+' · '+worst.errors:'—']
+  ];
+  $('#numbers').replaceChildren();
+  for(const [label,value] of values){
+    const dt=document.createElement('dt'),dd=document.createElement('dd');
+    dt.textContent=label;dd.textContent=value;
+    $('#numbers').append(dt,dd);
+  }
+  $('#stats').showModal();
+};
+let skipped=false;
+$('#skip').onclick=()=>{
+  if(phase!=='play'||challenge||skipped||prefs.seconds)return;
+  skipped=true;
+  round();
+};
+function gameURL(){
+  return location.origin+location.pathname;
+}
+$('#report').onclick=()=>{
+  const describe=r=>r.title+' ('+r.id+') '+(r.approximate?'≈ ':'')+r.value+' '+r.displayUnit;
+  copyText('أعلى أو أقل — يرجى مراجعة '+metrics[target.metricGroup]+'\n'+[reference,target].map(describe).join('\n'));
+};
+$('#png').onclick=async()=>{
+  const canvas=document.createElement('canvas');
+  canvas.width=1080;canvas.height=1080;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#f8f6ef';ctx.fillRect(0,0,1080,1080);
+  ctx.drawImage($('h1 img'),240,104,600,160);
+  ctx.textAlign='center';ctx.direction='rtl';ctx.fillStyle='#104f38';
+  ctx.font='500 44px Readex';
+  ctx.fillText(challenge?challenge.title:selectionName()+' • '+levels[prefs.difficulty],540,376,940);
+  ctx.font='700 190px Readex';
+  ctx.fillText($('#result').textContent,540,620);
+  if(challenge){
+    challenge.answers.forEach((ok,i)=>{
+      ctx.fillStyle=ok?'#137243':'#b34230';
+      ctx.fillRect(858-i*78,700,66,66);
+    });
+  }else{
+    ctx.font='500 52px Readex';ctx.fillText('إجابات صحيحة متتالية',540,744);
+  }
+  ctx.fillStyle='#104f38';ctx.font='500 46px Readex';ctx.fillText('تتحدّاني؟',540,884);
+  ctx.direction='ltr';ctx.font='400 32px Readex';ctx.fillText(gameURL(),540,974,930);
+  canvas.toBlob(blob=>{
+    if(!blob)return;
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download='higher-lower.png';a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+  });
+};
+if('serviceWorker' in navigator&&window.isSecureContext){
+  navigator.serviceWorker.register('./service-worker.js',{updateViaCache:'none'}).catch(()=>{});
+}

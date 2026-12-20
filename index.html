@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#104f38">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>أعلى أو أقل</title>
 <link rel="icon" href="logo.svg">
 <link rel="stylesheet" href="style.css">
@@ -25,6 +28,7 @@
 <article></article><article></article>
 <strong id="vs" role="status">ضد</strong>
 </div>
+<div id="extras"><button id="skip">تخطّي مرة واحدة</button><span role="status" id="badge"></span></div>
 </section>
 <section id="end" hidden>
 <h2>انتهت السلسلة</h2>
@@ -33,6 +37,7 @@
 <p id="quip"></p>
 <button class="primary" id="again">العب مرة ثانية <i data-icon="again"></i></button>
 <button id="share"><i data-icon="share"></i> شارك نتيجتك</button>
+<div><button id="png">حفظ صورة</button><button id="report">نسخ بلاغ عن الرقم</button></div>
 <textarea id="copy" readonly hidden aria-label="انسخ نتيجتك"></textarea>
 <button data-home>الرئيسية والخيارات</button>
 </section>
@@ -51,8 +56,9 @@
 <small id="hint" role="status"></small>
 <h3>الصعوبة</h3>
 <div data-key="difficulty"><button value="easy">سهل</button><button value="normal">عادي</button><button value="hard">صعب</button></div>
-<button id="about">عن البيانات</button>
+<div class="row"><button id="statsButton">إحصائياتي</button><button id="about">عن البيانات</button></div>
 </dialog>
+<dialog id="stats"><div class="row"><h2>إحصائياتي</h2><button data-close aria-label="إغلاق">×</button></div><dl id="numbers"></dl></dialog>
 <dialog id="info">
 <div class="row"><h2>عن البيانات</h2><button data-close aria-label="إغلاق">×</button></div>
 <p>نقارن داخل الفئة والمقياس والوحدة نفسها. سنوات الذكريات تخص أول إطلاق أو عرض أصلي. سنة السيارة هي سنة طرح الطراز عالميًا، وقد يختلف موعد وصوله للسعودية. التساوي يحسب لك في الاتجاهين.</p>
