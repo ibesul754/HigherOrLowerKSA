@@ -3594,9 +3594,10 @@
     "value": 1985,
     "displayUnit": "م",
     "note": "وُلد في جزيرة ماديرا.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · كريستيانو رونالدو · سنة الميلاد"
+    "image": "assets/images/football/cristiano-ronaldo.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · كريستيانو رونالدو · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
   },
   {
     "id": "birth-v2-2",
@@ -3607,9 +3608,10 @@
     "value": 1987,
     "displayUnit": "م",
     "note": "وُلد في مدينة روساريو.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · ليونيل ميسي · سنة الميلاد"
+    "image": "assets/images/football/lionel-messi.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · ليونيل ميسي · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
   },
   {
     "id": "birth-v2-3",
@@ -3620,9 +3622,10 @@
     "value": 1992,
     "displayUnit": "م",
     "note": "بدأ مسيرته الاحترافية مع المقاولون العرب.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · محمد صلاح · سنة الميلاد"
+    "image": "assets/images/football/mohamed-salah.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · محمد صلاح · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg"
   },
   {
     "id": "birth-v2-4",
@@ -3633,9 +3636,10 @@
     "value": 1991,
     "displayUnit": "م",
     "note": "سجّل هدف الفوز على الأرجنتين في مونديال قطر.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · سالم الدوسري · سنة الميلاد"
+    "image": "assets/images/football/salem-al-dawsari.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · سالم الدوسري · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Salem_Al-Dawsari_(Saudi_Arabia_v_Uruguay,_June_2026)_(cropped).jpg"
   },
   {
     "id": "birth-v2-5",
@@ -3646,9 +3650,10 @@
     "value": 1989,
     "displayUnit": "م",
     "note": "سجّل أمام مصر في مونديال روسيا.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · سلمان الفرج · سنة الميلاد"
+    "image": "assets/images/football/salman-al-faraj.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · سلمان الفرج · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Salman_Al-Faraj_2018.jpg"
   },
   {
     "id": "birth-v2-6",
@@ -3659,9 +3664,10 @@
     "value": 1982,
     "displayUnit": "م",
     "note": "أفضل لاعب آسيوي عام 2007.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · ياسر القحطاني · سنة الميلاد"
+    "image": "assets/images/football/yasser-al-qahtani.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · ياسر القحطاني · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Yasser_Al-Qahtani_2010.jpg"
   },
   {
     "id": "birth-v2-7",
@@ -3672,9 +3678,10 @@
     "value": 1972,
     "displayUnit": "م",
     "note": "شارك في أربع نسخ من كأس العالم.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · سامي الجابر · سنة الميلاد"
+    "image": "assets/images/football/sami-al-jaber.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · سامي الجابر · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sami09.JPG"
   },
   {
     "id": "birth-v2-8",
@@ -3685,9 +3692,10 @@
     "value": 1959,
     "displayUnit": "م",
     "note": "مثّل النصر طوال مسيرته مع الأندية.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · ماجد عبدالله · سنة الميلاد"
+    "image": "assets/images/football/majed-abdullah.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · ماجد عبدالله · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Majed_Abdullah_during_his_playing_days.jpg"
   },
   {
     "id": "birth-v2-9",
@@ -3698,9 +3706,10 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "سجّل في نهائي كأس العالم 2018.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · كيليان مبابي · سنة الميلاد"
+    "image": "assets/images/football/kylian-mbappe.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · كيليان مبابي · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg"
   },
   {
     "id": "birth-v2-10",
@@ -3711,9 +3720,10 @@
     "value": 2000,
     "displayUnit": "م",
     "note": "وُلد في ليدز بإنجلترا.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · إيرلينغ هالاند · سنة الميلاد"
+    "image": "assets/images/football/erling-haaland.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · إيرلينغ هالاند · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg"
   },
   {
     "id": "birth-v2-11",
@@ -3724,9 +3734,10 @@
     "value": 1992,
     "displayUnit": "م",
     "note": "بدأ مشواره مع سانتوس.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · نيمار · سنة الميلاد"
+    "image": "assets/images/football/neymar.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · نيمار · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg"
   },
   {
     "id": "birth-v2-12",
@@ -3737,9 +3748,10 @@
     "value": 1987,
     "displayUnit": "م",
     "note": "فاز بالكرة الذهبية في 2022.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · كريم بنزيما · سنة الميلاد"
+    "image": "assets/images/football/karim-benzema.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · كريم بنزيما · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg"
   },
   {
     "id": "birth-v2-13",
@@ -3750,9 +3762,10 @@
     "value": 1972,
     "displayUnit": "م",
     "note": "سجّل هدفًا شهيرًا أمام بلجيكا في 1994.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · سعيد العويران · سنة الميلاد"
+    "image": "assets/images/football/saeed-al-owairan.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · سعيد العويران · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Saeed_Al-Owairan_at_the_2025_RSFF.jpg"
   },
   {
     "id": "birth-v2-14",
@@ -3763,9 +3776,10 @@
     "value": 1985,
     "displayUnit": "م",
     "note": "قاد كرواتيا لنهائي مونديال روسيا.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · لوكا مودريتش · سنة الميلاد"
+    "image": "assets/images/football/luka-modric.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · لوكا مودريتش · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg"
   },
   {
     "id": "birth-v2-15",
@@ -3776,9 +3790,10 @@
     "value": 1991,
     "displayUnit": "م",
     "note": "حقق الدوري الإنجليزي مع ليستر سيتي.",
-    "image": "assets/images/football.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · رياض محرز · سنة الميلاد"
+    "image": "assets/images/football/riyad-mahrez.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · رياض محرز · سنة الميلاد",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mahrez_2021.jpg"
   },
   {
     "id": "club-v2-1",
@@ -3789,9 +3804,10 @@
     "value": 1880,
     "displayUnit": "م",
     "note": "بدأ باسم سانت ماركس.",
-    "image": "assets/images/football.svg",
+    "image": "assets/images/football/manchester-city.webp",
     "imageType": "logo",
-    "source": "للمراجعة · مانشستر سيتي · تأسيس النادي"
+    "source": "للمراجعة · مانشستر سيتي · تأسيس النادي",
+    "imageSource": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
   },
   {
     "id": "club-v2-2",
@@ -3802,9 +3818,10 @@
     "value": 1907,
     "displayUnit": "م",
     "note": "يقع مقره التاريخي في الجزيرة بالقاهرة.",
-    "image": "assets/images/football.svg",
+    "image": "assets/images/football/al-ahly-egypt.webp",
     "imageType": "logo",
-    "source": "للمراجعة · الأهلي المصري · تأسيس النادي"
+    "source": "للمراجعة · الأهلي المصري · تأسيس النادي",
+    "imageSource": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
   },
   {
     "id": "club-v2-3",
@@ -3815,9 +3832,10 @@
     "value": 1911,
     "displayUnit": "م",
     "note": "بدأ باسم قصر النيل.",
-    "image": "assets/images/football.svg",
+    "image": "assets/images/football/zamalek.webp",
     "imageType": "logo",
-    "source": "للمراجعة · الزمالك · تأسيس النادي"
+    "source": "للمراجعة · الزمالك · تأسيس النادي",
+    "imageSource": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png"
   },
   {
     "id": "club-v2-4",
@@ -3828,9 +3846,10 @@
     "value": 1903,
     "displayUnit": "م",
     "note": "تأسس على يد طلاب من إقليم الباسك.",
-    "image": "assets/images/football.svg",
+    "image": "assets/images/football/atletico-madrid.webp",
     "imageType": "logo",
-    "source": "للمراجعة · أتلتيكو مدريد · تأسيس النادي"
+    "source": "للمراجعة · أتلتيكو مدريد · تأسيس النادي",
+    "imageSource": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
   },
   {
     "id": "club-v2-5",
@@ -3841,9 +3860,10 @@
     "value": 1905,
     "displayUnit": "م",
     "note": "ارتبطت نشأته بمدرسة في إسطنبول.",
-    "image": "assets/images/football.svg",
+    "image": "assets/images/football/galatasaray.webp",
     "imageType": "logo",
-    "source": "للمراجعة · غلطة سراي · تأسيس النادي"
+    "source": "للمراجعة · غلطة سراي · تأسيس النادي",
+    "imageSource": "https://r2.thesportsdb.com/images/media/team/badge/io7jk21767941298.png"
   },
   {
     "id": "launch-v2-1",
@@ -3854,9 +3874,10 @@
     "value": 1966,
     "displayUnit": "م",
     "note": "بدأ إنتاجها في اليابان.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · تويوتا كورولا · الطرح العالمي الأول"
+    "image": "assets/images/cars/toyota-corolla.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · تويوتا كورولا · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Toyota_Corolla (image: Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg)"
   },
   {
     "id": "launch-v2-2",
@@ -3867,9 +3888,10 @@
     "value": 1968,
     "displayUnit": "م",
     "note": "ظهر الجيل الأول في مارس.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · تويوتا هايلكس · الطرح العالمي الأول"
+    "image": "assets/images/cars/toyota-hilux.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · تويوتا هايلكس · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Toyota_Hilux (image: 2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg)"
   },
   {
     "id": "launch-v2-3",
@@ -3880,9 +3902,10 @@
     "value": 1994,
     "displayUnit": "م",
     "note": "بدأت بنسخة بثلاثة أبواب.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · تويوتا راف فور · الطرح العالمي الأول"
+    "image": "assets/images/cars/toyota-rav4.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · تويوتا راف فور · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Toyota_RAV4 (image: 2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg)"
   },
   {
     "id": "launch-v2-4",
@@ -3893,9 +3916,10 @@
     "value": 1951,
     "displayUnit": "م",
     "note": "حمل جيلها الأول رمز 4W60.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · نيسان باترول · الطرح العالمي الأول"
+    "image": "assets/images/cars/nissan-patrol.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · نيسان باترول · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Nissan_Patrol (image: 2016_Nissan_Patrol_(Y62)_Ti-L_wagon_(2018-09-17)_01.jpg)"
   },
   {
     "id": "launch-v2-5",
@@ -3906,9 +3930,10 @@
     "value": 1985,
     "displayUnit": "م",
     "note": "استند الجيل الأول إلى طراز ستيلر.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · هيونداي سوناتا · الطرح العالمي الأول"
+    "image": "assets/images/cars/hyundai-sonata.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · هيونداي سوناتا · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Hyundai_Sonata (image: 2024_Hyundai_Sonata_SEL,_front_right.jpg)"
   },
   {
     "id": "launch-v2-6",
@@ -3919,9 +3944,10 @@
     "value": 1990,
     "displayUnit": "م",
     "note": "تُعرف في كوريا اليوم باسم أفانتي.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · هيونداي إلنترا · الطرح العالمي الأول"
+    "image": "assets/images/cars/hyundai-elantra.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · هيونداي إلنترا · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Hyundai_Elantra (image: 2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg)"
   },
   {
     "id": "launch-v2-7",
@@ -3932,9 +3958,10 @@
     "value": 2004,
     "displayUnit": "م",
     "note": "سُمّيت باسم مدينة في أريزونا.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · هيونداي توسان · الطرح العالمي الأول"
+    "image": "assets/images/cars/hyundai-tucson.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · هيونداي توسان · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Hyundai_Tucson (image: Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_–_f_05072025.jpg)"
   },
   {
     "id": "launch-v2-8",
@@ -3945,9 +3972,10 @@
     "value": 1993,
     "displayUnit": "م",
     "note": "جاء الجيل الأول بدفع خلفي أو رباعي.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · كيا سبورتاج · الطرح العالمي الأول"
+    "image": "assets/images/cars/kia-sportage.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · كيا سبورتاج · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Kia_Sportage (image: 2025_Kia_Sportage_S_front_only.jpg)"
   },
   {
     "id": "launch-v2-9",
@@ -3958,9 +3986,10 @@
     "value": 1989,
     "displayUnit": "م",
     "note": "من أوائل سيارات لكزس.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · لكزس LS · الطرح العالمي الأول"
+    "image": "assets/images/cars/lexus-ls.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · لكزس LS · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Lexus_LS (image: 2019_Lexus_LS_500_AWD_beige,_front_Hagerty_6.1.19.jpg)"
   },
   {
     "id": "launch-v2-10",
@@ -3971,9 +4000,10 @@
     "value": 1995,
     "displayUnit": "م",
     "note": "طُرحت أولًا في اليابان.",
-    "image": "assets/images/cars.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · هوندا CR-V · الطرح العالمي الأول"
+    "image": "assets/images/cars/honda-cr-v.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · هوندا CR-V · الطرح العالمي الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Honda_CR-V (image: Honda_CR-V_e-HEV_Elegance_AWD_(VI)_–_f_14072024.jpg)"
   },
   {
     "id": "premiere-v2-1",
@@ -3984,9 +4014,10 @@
     "value": 2021,
     "displayUnit": "م",
     "note": "مسلسل كوري جنوبي.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · لعبة الحبار · العرض الأول"
+    "image": "assets/images/tv/squid-game-2021.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · لعبة الحبار · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/43687/squid-game (TVMaze season-1 poster image 900879, premiered 2021)"
   },
   {
     "id": "premiere-v2-2",
@@ -3997,9 +4028,10 @@
     "value": 2016,
     "displayUnit": "م",
     "note": "تقع أحداثه في بلدة هوكينز.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · سترينجر ثينغز · العرض الأول"
+    "image": "assets/images/tv/stranger-things-2016.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · سترينجر ثينغز · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/2993/stranger-things (TVMaze season-1 poster image 161595, premiered 2016)"
   },
   {
     "id": "premiere-v2-3",
@@ -4010,9 +4042,10 @@
     "value": 2017,
     "displayUnit": "م",
     "note": "بدأ على قناة إسبانية.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · لا كاسا دي بابيل · العرض الأول"
+    "image": "assets/images/tv/la-casa-de-papel-2017.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · لا كاسا دي بابيل · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/27436/la-casa-de-papel (TVMaze season-1 poster image 268181, premiered 2017)"
   },
   {
     "id": "premiere-v2-4",
@@ -4023,9 +4056,10 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "مقتبس من روايات جورج مارتن.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · صراع العروش · العرض الأول"
+    "image": "assets/images/tv/game-of-thrones-2011.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · صراع العروش · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/82/game-of-thrones (TVMaze poster, premiered 2011)"
   },
   {
     "id": "premiere-v2-5",
@@ -4036,9 +4070,10 @@
     "value": 2013,
     "displayUnit": "م",
     "note": "تدور أحداثه في برمنغهام.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · بيكي بلايندرز · العرض الأول"
+    "image": "assets/images/tv/peaky-blinders-2013.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · بيكي بلايندرز · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/269/peaky-blinders (TVMaze poster, premiered 2013)"
   },
   {
     "id": "premiere-v2-6",
@@ -4049,9 +4084,10 @@
     "value": 2024,
     "displayUnit": "م",
     "note": "تدور القصة في مدرسة بالرياض.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · ثانوية النسيم · العرض الأول"
+    "image": "assets/images/tv/al-naseem-high-school-2024.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · ثانوية النسيم · العرض الأول",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9_%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D9%85_%28%D9%85%D8%B3%D9%84%D8%B3%D9%84%29.jpg (poster, 2024)"
   },
   {
     "id": "premiere-v2-7",
@@ -4062,9 +4098,10 @@
     "value": 2021,
     "displayUnit": "م",
     "note": "مسلسل أردني.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · مدرسة الروابي للبنات · العرض الأول"
+    "image": "assets/images/tv/alrawabi-school-for-girls-2021.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · مدرسة الروابي للبنات · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/56710/alrawabi-school-for-girls (TVMaze poster, premiered 2021)"
   },
   {
     "id": "premiere-v2-8",
@@ -4075,9 +4112,10 @@
     "value": 2021,
     "displayUnit": "م",
     "note": "عمل سعودي.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · محافظة مسامير · العرض الأول"
+    "image": "assets/images/tv/masameer-county-2021.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · محافظة مسامير · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/59650/masameer-county (TVMaze poster, premiered 2021)"
   },
   {
     "id": "premiere-v2-9",
@@ -4088,9 +4126,10 @@
     "value": 2022,
     "displayUnit": "م",
     "note": "أخرج تيم برتون أول أربع حلقات.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · وينزداي · العرض الأول"
+    "image": "assets/images/tv/wednesday-2022.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · وينزداي · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/53647/wednesday (TVMaze season-1 poster image 1073101, premiered 2022)"
   },
   {
     "id": "premiere-v2-10",
@@ -4101,9 +4140,10 @@
     "value": 2004,
     "displayUnit": "م",
     "note": "صُوّر في هاواي.",
-    "image": "assets/images/tv.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · لوست · العرض الأول"
+    "image": "assets/images/tv/lost-2004.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · لوست · العرض الأول",
+    "imageSource": "https://www.tvmaze.com/shows/123/lost (TVMaze poster, premiered 2004)"
   },
   {
     "id": "event-v2-1",
@@ -4114,9 +4154,10 @@
     "value": 1976,
     "displayUnit": "م",
     "note": "يقع مقرها في الرياض.",
-    "image": "assets/images/history.svg",
+    "image": "assets/images/history/sabic-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · تأسيس سابك · حدث سعودي"
+    "source": "للمراجعة · تأسيس سابك · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/SABIC (image: SABIC_logo.svg)"
   },
   {
     "id": "event-v2-2",
@@ -4127,9 +4168,10 @@
     "value": 1981,
     "displayUnit": "م",
     "note": "يقع في جدة.",
-    "image": "assets/images/history.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · افتتاح مطار الملك عبدالعزيز · حدث سعودي"
+    "image": "assets/images/history/king-abdulaziz-airport.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · افتتاح مطار الملك عبدالعزيز · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport (image: JED-Outside-Terminal1.jpg)"
   },
   {
     "id": "event-v2-3",
@@ -4140,9 +4182,10 @@
     "value": 1984,
     "displayUnit": "م",
     "note": "استضافت سنغافورة البطولة.",
-    "image": "assets/images/history.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · أول كأس آسيا للأخضر · حدث سعودي"
+    "image": "assets/images/history/saudi-asian-cup-1984.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · أول كأس آسيا للأخضر · حدث سعودي",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Shaya_Al-Nfisah_1984.jpg (Shaya Al-Nfisah holding the trophy after the 1984 AFC Asian Cup final; note existing saudi-china-final-1984.webp actually shows Singapore stadium aerial, not reused)"
   },
   {
     "id": "event-v2-4",
@@ -4153,9 +4196,10 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "تُعرف اليوم باسم إس تي سي.",
-    "image": "assets/images/history.svg",
+    "image": "assets/images/history/stc-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · تأسيس شركة الاتصالات السعودية · حدث سعودي"
+    "source": "للمراجعة · تأسيس شركة الاتصالات السعودية · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/Stc_Group (image: STC-01.svg)"
   },
   {
     "id": "event-v2-5",
@@ -4166,9 +4210,10 @@
     "value": 2002,
     "displayUnit": "م",
     "note": "يصل جسر المشاهدة بين طرفي البرج.",
-    "image": "assets/images/history.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · افتتاح برج المملكة · حدث سعودي"
+    "image": "assets/images/history/kingdom-centre.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · افتتاح برج المملكة · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/Kingdom_Centre (image: Kingdom_Centre_Riyadh_2024.jpeg)"
   },
   {
     "id": "event-v2-6",
@@ -4179,9 +4224,10 @@
     "value": 2018,
     "displayUnit": "م",
     "note": "أقيم في ديسمبر.",
-    "image": "assets/images/history.svg",
+    "image": "assets/images/history/diriyah-eprix-2018.webp",
     "imageType": "logo",
-    "source": "للمراجعة · أول سباق فورمولا إي بالدرعية · حدث سعودي"
+    "source": "للمراجعة · أول سباق فورمولا إي بالدرعية · حدث سعودي",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ad_Diriyah_Layout_2018.png"
   },
   {
     "id": "event-v2-7",
@@ -4192,9 +4238,10 @@
     "value": 2019,
     "displayUnit": "م",
     "note": "انطلقت النسخة الأولى في أكتوبر.",
-    "image": "assets/images/history.svg",
+    "image": "assets/images/history/riyadh-season-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · انطلاق موسم الرياض · حدث سعودي"
+    "source": "للمراجعة · انطلاق موسم الرياض · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/Riyadh_Season (image: Riyadh_Season_Logo.svg)"
   },
   {
     "id": "event-v2-8",
@@ -4205,9 +4252,10 @@
     "value": 2020,
     "displayUnit": "م",
     "note": "بدأ من جدة.",
-    "image": "assets/images/history.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · أول رالي داكار في السعودية · حدث سعودي"
+    "image": "assets/images/history/dakar-rally-2020.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · أول رالي داكار في السعودية · حدث سعودي",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Rdakar20.jpg (Rally Dakar 2020 in Saudi Arabia, rally car with Prince Khalid bin Sultan Al-Faisal)"
   },
   {
     "id": "event-v2-9",
@@ -4218,9 +4266,10 @@
     "value": 2021,
     "displayUnit": "م",
     "note": "أقيمت على حلبة كورنيش جدة.",
-    "image": "assets/images/history.svg",
+    "image": "assets/images/history/saudi-arabian-grand-prix.webp",
     "imageType": "logo",
-    "source": "للمراجعة · أول جائزة سعودية للفورمولا 1 · حدث سعودي"
+    "source": "للمراجعة · أول جائزة سعودية للفورمولا 1 · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/Saudi_Arabian_Grand_Prix (image: Jeddah_Street_Circuit_2021.svg)"
   },
   {
     "id": "event-v2-10",
@@ -4231,9 +4280,10 @@
     "value": 2023,
     "displayUnit": "م",
     "note": "شاركت في مهمة أكسيوم 2.",
-    "image": "assets/images/history.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · رحلة ريانة برناوي للفضاء · حدث سعودي"
+    "image": "assets/images/history/rayyanah-barnawi.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · رحلة ريانة برناوي للفضاء · حدث سعودي",
+    "imageSource": "https://en.wikipedia.org/wiki/Rayyanah_Barnawi (image: Rayyanah_Barnawi_(cropped).jpg)"
   },
   {
     "id": "debut-v2-1",
@@ -4244,9 +4294,10 @@
     "value": 1998,
     "displayUnit": "م",
     "note": "تأسست الشركة في كاليفورنيا.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/google-1998-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · محرك بحث غوغل · الإطلاق الأول"
+    "source": "للمراجعة · محرك بحث غوغل · الإطلاق الأول",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Google_Logo_(1998).png"
   },
   {
     "id": "debut-v2-2",
@@ -4257,9 +4308,10 @@
     "value": 2008,
     "displayUnit": "م",
     "note": "صدرت النسخة الأولى لويندوز.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/google-chrome.webp",
     "imageType": "logo",
-    "source": "للمراجعة · غوغل كروم · الإطلاق الأول"
+    "source": "للمراجعة · غوغل كروم · الإطلاق الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Google_Chrome (image: Google_Chrome_icon_(February_2022).svg)"
   },
   {
     "id": "debut-v2-3",
@@ -4270,9 +4322,10 @@
     "value": 2004,
     "displayUnit": "م",
     "note": "بدأ في جامعة هارفارد.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/facebook-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · فيسبوك · الإطلاق الأول"
+    "source": "للمراجعة · فيسبوك · الإطلاق الأول",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:FB_Logo_PNG.png"
   },
   {
     "id": "debut-v2-4",
@@ -4283,9 +4336,10 @@
     "value": 2006,
     "displayUnit": "م",
     "note": "تغيّر اسمه لاحقًا إلى إكس.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/twitter-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · تويتر · الإطلاق الأول"
+    "source": "للمراجعة · تويتر · الإطلاق الأول",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2021_Twitter_logo_-_blue.png"
   },
   {
     "id": "debut-v2-5",
@@ -4296,9 +4350,10 @@
     "value": 2005,
     "displayUnit": "م",
     "note": "ثاني أجهزة إكس بوكس المنزلية.",
-    "image": "assets/images/nostalgia.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · إكس بوكس 360 · الإطلاق الأول"
+    "image": "assets/images/nostalgia/xbox-360.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · إكس بوكس 360 · الإطلاق الأول",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-Pro-Console-BR.jpg"
   },
   {
     "id": "debut-v2-6",
@@ -4309,9 +4364,10 @@
     "value": 2006,
     "displayUnit": "م",
     "note": "دعم أقراص بلو راي.",
-    "image": "assets/images/nostalgia.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · بلايستيشن 3 · الإطلاق الأول"
+    "image": "assets/images/nostalgia/playstation-3.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · بلايستيشن 3 · الإطلاق الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/PlayStation_3 (image: PS3_consoles_montage_HQ.png)"
   },
   {
     "id": "debut-v2-7",
@@ -4322,9 +4378,10 @@
     "value": 2013,
     "displayUnit": "م",
     "note": "انطلق أولًا في أمريكا الشمالية.",
-    "image": "assets/images/nostalgia.svg",
-    "imageType": "logo",
-    "source": "للمراجعة · بلايستيشن 4 · الإطلاق الأول"
+    "image": "assets/images/nostalgia/playstation-4.webp",
+    "imageType": "photo",
+    "source": "للمراجعة · بلايستيشن 4 · الإطلاق الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/PlayStation_4 (image: PS4_consoles_montage.jpg)"
   },
   {
     "id": "debut-v2-8",
@@ -4335,9 +4392,10 @@
     "value": 2000,
     "displayUnit": "م",
     "note": "طوّرها استوديو ماكسيس.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/the-sims-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · ذا سيمز · الإطلاق الأول"
+    "source": "للمراجعة · ذا سيمز · الإطلاق الأول",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Sims_series_logo.webp"
   },
   {
     "id": "debut-v2-9",
@@ -4348,9 +4406,10 @@
     "value": 2001,
     "displayUnit": "م",
     "note": "بدأت بنسختها الإنجليزية.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/wikipedia-logo.webp",
     "imageType": "logo",
-    "source": "للمراجعة · موسوعة ويكيبيديا · الإطلاق الأول"
+    "source": "للمراجعة · موسوعة ويكيبيديا · الإطلاق الأول",
+    "imageSource": "https://en.wikipedia.org/wiki/Wikipedia (image: Wikipedia-logo-v2.svg)"
   },
   {
     "id": "debut-v2-10",
@@ -4361,9 +4420,10 @@
     "value": 2011,
     "displayUnit": "م",
     "note": "تدور اللعبة حول الهروب من معبد.",
-    "image": "assets/images/nostalgia.svg",
+    "image": "assets/images/nostalgia/temple-run.webp",
     "imageType": "logo",
-    "source": "للمراجعة · تمبل رن · الإطلاق الأول"
+    "source": "للمراجعة · تمبل رن · الإطلاق الأول",
+    "imageSource": "Apple App Store icon via iTunes Search API: https://apps.apple.com/us/app/temple-run/id420009108?uo=4"
   },
   {
     "id": "ent0",
@@ -4376,8 +4436,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة شونق بونق",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/shongxbong.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@shongxxbong (channel: SHoNgxBоNg, avatar)"
   },
   {
     "id": "ent1",
@@ -4390,8 +4451,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة أوبلز",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/opiilz.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@oPiiLz (channel: صالح - oPiiLz, avatar)"
   },
   {
     "id": "ent2",
@@ -4404,8 +4466,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة بدر صالح",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/badr-saleh-eysh-elly.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@EyshElly (channel: EyshElly - ايش اللي, avatar)"
   },
   {
     "id": "ent3",
@@ -4418,8 +4481,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة سعودي جيمر",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/saudi-gamer.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@SaudiGamer (channel: Saudi Gamer - سعودي جيمر, avatar)"
   },
   {
     "id": "ent4",
@@ -4432,8 +4496,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة مودي الأسمر",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/mody-alasmr.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@mody_alasmr (channel: مودي الاسمر, avatar)"
   },
   {
     "id": "ent5",
@@ -4446,8 +4511,9 @@
     "displayUnit": "م",
     "source": "للمراجعة · تاريخ انضمام قناة أحمد شو",
     "approximate": true,
-    "image": "assets/images/creators.svg",
-    "imageType": "logo"
+    "image": "assets/images/creators/ahmed-show.webp",
+    "imageType": "photo",
+    "imageSource": "https://www.youtube.com/@ahmedowsari (channel: Ahmed Show, avatar)"
   },
   {
     "id": "film-new-1",
@@ -4459,8 +4525,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Paramount Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Titanic",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/titanic-1997.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Titanic_%281997_film%29_poster.png (poster, 1997)"
   },
   {
     "id": "film-new-2",
@@ -4472,8 +4539,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر 20th Century Fox.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Avatar",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/avatar-2009.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Avatar_%282009_film%29_poster.jpg (poster, 2009)"
   },
   {
     "id": "film-new-3",
@@ -4485,8 +4553,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Warner Bros..",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Inception",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/inception-2010.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Inception_(2010)_theatrical_poster.jpg (existing file in repo, reused; not overwritten)"
   },
   {
     "id": "film-new-4",
@@ -4498,8 +4567,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Warner Bros..",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Dark Knight",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-dark-knight-2008.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Dark_Knight_%282008_film%29.jpg (poster, 2008)"
   },
   {
     "id": "film-new-5",
@@ -4511,8 +4581,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Toy Story",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/toy-story-1995.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Toy_Story.jpg (poster, 1995)"
   },
   {
     "id": "film-new-6",
@@ -4524,8 +4595,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Up",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/up-2009.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Up_%282009_film%29.jpg (poster, 2009)"
   },
   {
     "id": "film-new-7",
@@ -4537,8 +4609,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Finding Nemo",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/finding-nemo-2003.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Finding_Nemo.jpg (poster, 2003)"
   },
   {
     "id": "film-new-8",
@@ -4550,8 +4623,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Dreamworks SKG.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Shrek",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/shrek-2001.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Shrek_%282001_animated_feature_film%29.jpg (poster, 2001)"
   },
   {
     "id": "film-new-9",
@@ -4563,8 +4637,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Warner Bros..",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Matrix",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-matrix-1999.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Matrix.png (poster, 1999)"
   },
   {
     "id": "film-new-10",
@@ -4576,8 +4651,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Sony Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Gladiator",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/gladiator-2000.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Gladiator_%282000_film_poster%29.png (poster, 2000)"
   },
   {
     "id": "film-new-11",
@@ -4589,8 +4665,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Ratatouille",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/ratatouille-2007.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:RatatouillePoster.jpg (poster, 2007)"
   },
   {
     "id": "film-new-12",
@@ -4602,8 +4679,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Incredibles",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-incredibles-2004.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Incredibles_%282004_animated_feature_film%29.jpg (poster, 2004)"
   },
   {
     "id": "film-new-13",
@@ -4615,8 +4693,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Lion King",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-lion-king-1994.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Lion_King_poster.jpg (poster, 1994)"
   },
   {
     "id": "film-new-14",
@@ -4628,8 +4707,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Paramount Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Iron Man",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/iron-man-2008.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Iron_Man_%282008_film%29_poster.jpg (poster, 2008)"
   },
   {
     "id": "film-new-15",
@@ -4641,8 +4721,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Sony Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Spider-Man",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/spider-man-2002.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Spider-Man_%282002_film%29_poster.jpg (poster, 2002)"
   },
   {
     "id": "film-new-16",
@@ -4654,8 +4735,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Cars",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/cars-2006.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Cars_2006.jpg (poster, 2006)"
   },
   {
     "id": "film-new-17",
@@ -4667,8 +4749,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Prestige",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-prestige-2006.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Prestige_poster.jpg (poster, 2006)"
   },
   {
     "id": "film-new-18",
@@ -4680,8 +4763,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Universal.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Jurassic Park",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/jurassic-park-1993.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Jurassic_Park_poster.jpg (poster, 1993)"
   },
   {
     "id": "film-new-19",
@@ -4693,8 +4777,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Paramount Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Truman Show",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-truman-show-1998.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Trumanshow.jpg (poster, 1998)"
   },
   {
     "id": "film-new-20",
@@ -4706,8 +4791,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Paramount Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Forrest Gump",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/forrest-gump-1994.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Forrest_Gump_poster.jpg (poster, 1994)"
   },
   {
     "id": "film-new-21",
@@ -4719,8 +4805,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر 20th Century Fox.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Home Alone",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/home-alone-1990.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Home_alone_poster.jpg (poster, 1990)"
   },
   {
     "id": "film-new-22",
@@ -4732,8 +4819,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر Walt Disney Pictures.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Aladdin",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/aladdin-1992.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Aladdin_%281992_Disney_film%29_poster.jpg (poster, 1992)"
   },
   {
     "id": "film-new-23",
@@ -4745,8 +4833,9 @@
     "displayUnit": "م",
     "note": "توزيع الفيلم في الولايات المتحدة كان عبر New Line.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Mask",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-mask-1994.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Mask_%28film%29_poster.jpg (poster, 1994)"
   },
   {
     "id": "film-new-24",
@@ -4758,8 +4847,9 @@
     "displayUnit": "م",
     "note": "أخرجته هيفاء المنصور.",
     "source": "للمراجعة · وجدة · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/wadjda-2012.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Wadjda_%28film%29.jpg (poster, 2012)"
   },
   {
     "id": "film-new-25",
@@ -4771,8 +4861,9 @@
     "displayUnit": "م",
     "note": "صُوّر في جدة.",
     "source": "للمراجعة · بركة يقابل بركة · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/barakah-meets-barakah-2016.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D9%85%D9%84%D8%B5%D9%82_%D9%81%D9%8A%D9%84%D9%85_%D8%A8%D8%B1%D9%83%D8%A9_%D9%8A%D9%82%D8%A7%D8%A8%D9%84_%D8%A8%D8%B1%D9%83%D8%A9.jpg (poster, 2016)"
   },
   {
     "id": "film-new-26",
@@ -4784,8 +4875,9 @@
     "displayUnit": "م",
     "note": "من إخراج فارس قدس.",
     "source": "للمراجعة · شمس المعارف · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/shams-al-maarif-2020.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D9%85%D9%84%D8%B5%D9%82_%D9%81%D9%8A%D9%84%D9%85_%D8%B4%D9%85%D8%B3_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%81_-2020.jpg (poster, 2020)"
   },
   {
     "id": "film-new-27",
@@ -4797,8 +4889,9 @@
     "displayUnit": "م",
     "note": "عُرض في مهرجان البحر الأحمر.",
     "source": "للمراجعة · سطار · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/sattar-2022.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D8%B4%D8%B9%D8%A7%D8%B1_%D8%B3%D8%B7%D8%A7%D8%B1.svg (official logo (no poster on Wikipedia), 2022)"
   },
   {
     "id": "film-new-28",
@@ -4810,8 +4903,9 @@
     "displayUnit": "م",
     "note": "أخرجه علي الكلثمي.",
     "source": "للمراجعة · مندوب الليل · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/mandoob-night-courier-2023.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Night_Courier_poster.jpg (poster, 2023)"
   },
   {
     "id": "film-new-29",
@@ -4823,8 +4917,9 @@
     "displayUnit": "م",
     "note": "جمع علاء ولي الدين وأحمد حلمي.",
     "source": "للمراجعة · الناظر · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/el-nazer-2000.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D8%BA%D9%84%D8%A7%D9%81_%D8%A7%D9%84%D9%86%D8%A7%D8%B8%D8%B1_%282000%29.jpg (poster, 2000)"
   },
   {
     "id": "film-new-30",
@@ -4836,8 +4931,9 @@
     "displayUnit": "م",
     "note": "من بطولة محمد هنيدي.",
     "source": "للمراجعة · صعيدي في الجامعة الأمريكية · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/saidi-in-the-american-university-1998.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D8%BA%D9%84%D8%A7%D9%81_%D8%B5%D8%B9%D9%8A%D8%AF%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9_%281998%29.jpg (poster, 1998)"
   },
   {
     "id": "film-new-31",
@@ -4849,8 +4945,9 @@
     "displayUnit": "م",
     "note": "يلعب أحمد حلمي دور مصري.",
     "source": "للمراجعة · عسل أسود · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/assal-eswed-2010.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Assal_Eswed_Poster.jpg (poster, 2010)"
   },
   {
     "id": "film-new-32",
@@ -4862,8 +4959,9 @@
     "displayUnit": "م",
     "note": "مقتبس من رواية علاء الأسواني.",
     "source": "للمراجعة · عمارة يعقوبيان · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-yacoubian-building-2006.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Yacoubian-building-film.jpg (poster, 2006)"
   },
   {
     "id": "film-new-33",
@@ -4875,8 +4973,9 @@
     "displayUnit": "م",
     "note": "مقتبس من رواية أحمد مراد.",
     "source": "للمراجعة · الفيل الأزرق · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-blue-elephant-2014.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Blue_Elephant.jpg (poster, 2014)"
   },
   {
     "id": "film-new-34",
@@ -4888,8 +4987,9 @@
     "displayUnit": "م",
     "note": "من بطولة أحمد السقا.",
     "source": "للمراجعة · مافيا · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/mafia-2002.webp",
+    "imageType": "photo",
+    "imageSource": "https://ar.wikipedia.org/wiki/File:%D9%81%D9%8A%D9%84%D9%85_%D9%85%D8%A7%D9%81%D9%8A%D8%A7.jpg (poster, 2002)"
   },
   {
     "id": "film-new-35",
@@ -4901,8 +5001,9 @@
     "displayUnit": "م",
     "note": "يؤدي أحمد حلمي أدوار ثلاثة أشقاء.",
     "source": "للمراجعة · كده رضا · سينما عربية",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/keda-reda-2007.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Keda.jpg (poster, 2007)"
   },
   {
     "id": "area-new-1",
@@ -4915,8 +5016,9 @@
     "note": "العاصمة هي Abu Dhabi.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ARE",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/united-arab-emirates-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ae.png"
   },
   {
     "id": "area-new-2",
@@ -4929,8 +5031,9 @@
     "note": "العاصمة هي Buenos Aires.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ARG",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/argentina-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ar.png"
   },
   {
     "id": "area-new-3",
@@ -4943,8 +5046,9 @@
     "note": "العاصمة هي Canberra.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · AUS",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/australia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/au.png"
   },
   {
     "id": "area-new-4",
@@ -4957,8 +5061,9 @@
     "note": "العاصمة هي Manama.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · BHR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/bahrain-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/bh.png"
   },
   {
     "id": "area-new-5",
@@ -4971,8 +5076,9 @@
     "note": "العاصمة هي Brasília.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · BRA",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/brazil-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/br.png"
   },
   {
     "id": "area-new-6",
@@ -4985,8 +5091,9 @@
     "note": "العاصمة هي Ottawa.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · CAN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/canada-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ca.png"
   },
   {
     "id": "area-new-7",
@@ -4999,8 +5106,9 @@
     "note": "العاصمة هي Bern.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · CHE",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/switzerland-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ch.png"
   },
   {
     "id": "area-new-8",
@@ -5013,8 +5121,9 @@
     "note": "العاصمة هي Berlin.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · DEU",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/germany-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/de.png"
   },
   {
     "id": "area-new-9",
@@ -5027,8 +5136,9 @@
     "note": "العاصمة هي Algiers.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · DZA",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/algeria-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/dz.png"
   },
   {
     "id": "area-new-10",
@@ -5041,8 +5151,9 @@
     "note": "العاصمة هي Cairo.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · EGY",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/egypt-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/eg.png"
   },
   {
     "id": "area-new-11",
@@ -5055,8 +5166,9 @@
     "note": "العاصمة هي Madrid.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ESP",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/spain-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/es.png"
   },
   {
     "id": "area-new-12",
@@ -5069,8 +5181,9 @@
     "note": "العاصمة هي Helsinki.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · FIN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/finland-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/fi.png"
   },
   {
     "id": "area-new-13",
@@ -5083,8 +5196,9 @@
     "note": "العاصمة هي Athens.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · GRC",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/greece-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/gr.png"
   },
   {
     "id": "area-new-14",
@@ -5097,8 +5211,9 @@
     "note": "العاصمة هي Jakarta.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · IDN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/indonesia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/id.png"
   },
   {
     "id": "area-new-15",
@@ -5111,8 +5226,9 @@
     "note": "العاصمة هي New Delhi.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · IND",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/india-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/in.png"
   },
   {
     "id": "area-new-16",
@@ -5125,8 +5241,9 @@
     "note": "العاصمة هي Baghdad.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · IRQ",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/iraq-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/iq.png"
   },
   {
     "id": "area-new-17",
@@ -5139,8 +5256,9 @@
     "note": "العاصمة هي Rome.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ITA",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/italy-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/it.png"
   },
   {
     "id": "area-new-18",
@@ -5153,8 +5271,9 @@
     "note": "العاصمة هي Amman.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · JOR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/jordan-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/jo.png"
   },
   {
     "id": "area-new-19",
@@ -5167,8 +5286,9 @@
     "note": "العاصمة هي Tokyo.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · JPN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/japan-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/jp.png"
   },
   {
     "id": "area-new-20",
@@ -5181,8 +5301,9 @@
     "note": "العاصمة هي Seoul.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · KOR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/south-korea-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/kr.png"
   },
   {
     "id": "area-new-21",
@@ -5195,8 +5316,9 @@
     "note": "العاصمة هي Kuwait City.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · KWT",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/kuwait-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/kw.png"
   },
   {
     "id": "area-new-22",
@@ -5209,8 +5331,9 @@
     "note": "العاصمة هي Beirut.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · LBN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/lebanon-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/lb.png"
   },
   {
     "id": "area-new-23",
@@ -5223,8 +5346,9 @@
     "note": "العاصمة هي Rabat.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · MAR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/morocco-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ma.png"
   },
   {
     "id": "area-new-24",
@@ -5237,8 +5361,9 @@
     "note": "العاصمة هي Mexico City.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · MEX",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/mexico-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/mx.png"
   },
   {
     "id": "area-new-25",
@@ -5251,8 +5376,9 @@
     "note": "العاصمة هي Oslo.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · NOR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/norway-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/no.png"
   },
   {
     "id": "area-new-26",
@@ -5265,8 +5391,9 @@
     "note": "العاصمة هي Wellington.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · NZL",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/new-zealand-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/nz.png"
   },
   {
     "id": "area-new-27",
@@ -5279,8 +5406,9 @@
     "note": "العاصمة هي Muscat.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · OMN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/oman-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg"
   },
   {
     "id": "area-new-28",
@@ -5293,8 +5421,9 @@
     "note": "العاصمة هي Islamabad.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · PAK",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/pakistan-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/pk.png"
   },
   {
     "id": "area-new-29",
@@ -5307,8 +5436,9 @@
     "note": "العاصمة هي Lisbon.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · PRT",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/portugal-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/pt.png"
   },
   {
     "id": "area-new-30",
@@ -5321,8 +5451,9 @@
     "note": "العاصمة هي Doha.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · QAT",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/qatar-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/qa.png"
   },
   {
     "id": "area-new-31",
@@ -5335,8 +5466,9 @@
     "note": "العاصمة هي Riyadh.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · SAU",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/saudi-arabia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/sa.png"
   },
   {
     "id": "area-new-32",
@@ -5349,8 +5481,9 @@
     "note": "العاصمة هي Stockholm.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · SWE",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/sweden-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/se.png"
   },
   {
     "id": "area-new-33",
@@ -5363,8 +5496,9 @@
     "note": "العاصمة هي Tunis.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · TUN",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/tunisia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/tn.png"
   },
   {
     "id": "area-new-34",
@@ -5377,8 +5511,9 @@
     "note": "العاصمة هي Ankara.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · TUR",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/turkey-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/tr.png"
   },
   {
     "id": "area-new-35",
@@ -5391,8 +5526,9 @@
     "note": "العاصمة هي Sana'a.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · YEM",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/yemen-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ye.png"
   },
   {
     "id": "height-new-1",
@@ -5405,8 +5541,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج خليفة",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/burj-khalifa.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_from_the_sea,_Dubai.jpg"
   },
   {
     "id": "height-new-2",
@@ -5419,8 +5556,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج ساعة مكة",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/makkah-clock-tower.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Makkah_Royal_Clock_Tower_in_2012.jpg"
   },
   {
     "id": "height-new-3",
@@ -5433,8 +5571,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج شنغهاي",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/shanghai-tower.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower_(2).jpg"
   },
   {
     "id": "height-new-4",
@@ -5447,8 +5586,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · تايبيه 101",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/taipei-101.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk-EditMylius.jpg"
   },
   {
     "id": "height-new-5",
@@ -5461,8 +5601,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · إمباير ستيت",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/empire-state-building.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg"
   },
   {
     "id": "height-new-6",
@@ -5475,8 +5616,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برجا بتروناس",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/petronas-towers.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_(230715-1406).jpg"
   },
   {
     "id": "height-new-7",
@@ -5489,8 +5631,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج الفيصلية",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/al-faisaliah-tower.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:All_Faisaliah_Tower_Riyadh,_2023.jpeg"
   },
   {
     "id": "height-new-8",
@@ -5503,8 +5646,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج المملكة",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/kingdom-centre.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg"
   },
   {
     "id": "height-new-9",
@@ -5517,8 +5661,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · مركز التجارة العالمي الواحد",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/one-world-trade-center.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center,_Financial_District,_Manhattan,_New_York.jpg"
   },
   {
     "id": "height-new-10",
@@ -5531,8 +5676,9 @@
     "note": "الارتفاع المعماري يشمل القمة المعمارية ويستثني هوائيات البث.",
     "source": "للمراجعة · CTBUH · برج لوتي العالمي",
     "approximate": true,
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/lotte-world-tower.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_day_view_10.jpg"
   },
   {
     "id": "company-new-1",
@@ -5544,8 +5690,9 @@
     "displayUnit": "م",
     "note": "بدأت بحاسب آبل 1.",
     "source": "للمراجعة · آبل · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/apple.webp",
+    "imageType": "logo",
+    "imageSource": "assets/images/brands/apple.svg"
   },
   {
     "id": "company-new-2",
@@ -5557,8 +5704,9 @@
     "displayUnit": "م",
     "note": "أسسها بيل غيتس وبول ألن.",
     "source": "للمراجعة · مايكروسوفت · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/microsoft.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg"
   },
   {
     "id": "company-new-3",
@@ -5570,8 +5718,9 @@
     "displayUnit": "م",
     "note": "بدأت مشروعًا في جامعة ستانفورد.",
     "source": "للمراجعة · غوغل · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/google.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg"
   },
   {
     "id": "company-new-4",
@@ -5583,8 +5732,9 @@
     "displayUnit": "م",
     "note": "بدأت ببيع الكتب.",
     "source": "للمراجعة · أمازون · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/amazon.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Amazon_2024.svg"
   },
   {
     "id": "company-new-5",
@@ -5596,8 +5746,9 @@
     "displayUnit": "م",
     "note": "من مؤسسيها جنسن هوانغ.",
     "source": "للمراجعة · إنفيديا · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/nvidia.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg"
   },
   {
     "id": "company-new-6",
@@ -5609,8 +5760,9 @@
     "displayUnit": "م",
     "note": "من مؤسسيها غوردون مور.",
     "source": "للمراجعة · إنتل · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/intel.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Intel_logo_2023.svg"
   },
   {
     "id": "company-new-7",
@@ -5622,8 +5774,9 @@
     "displayUnit": "م",
     "note": "تأسست في كاليفورنيا.",
     "source": "للمراجعة · إيه إم دي · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/amd.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:AMD_Logo.svg"
   },
   {
     "id": "company-new-8",
@@ -5635,8 +5788,9 @@
     "displayUnit": "م",
     "note": "بدأت باسم طوكيو لهندسة الاتصالات.",
     "source": "للمراجعة · سوني · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/sony.webp",
+    "imageType": "logo",
+    "imageSource": "assets/images/brands/sony.svg"
   },
   {
     "id": "company-new-9",
@@ -5648,8 +5802,9 @@
     "displayUnit": "م",
     "note": "مقرها في سوون.",
     "source": "للمراجعة · سامسونج للإلكترونيات · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/samsung-electronics.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Black_icon.svg"
   },
   {
     "id": "company-new-10",
@@ -5661,8 +5816,9 @@
     "displayUnit": "م",
     "note": "تأسست في شنجن.",
     "source": "للمراجعة · هواوي · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/huawei.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Huawei_Standard_logo.svg"
   },
   {
     "id": "company-new-11",
@@ -5674,8 +5830,9 @@
     "displayUnit": "م",
     "note": "أطلقت واجهة ميو آي قبل هاتفها الأول.",
     "source": "للمراجعة · شاومي · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/xiaomi.webp",
+    "imageType": "logo",
+    "imageSource": "https://cdn.simpleicons.org/xiaomi"
   },
   {
     "id": "company-new-12",
@@ -5687,8 +5844,9 @@
     "displayUnit": "م",
     "note": "أسسها مايكل ديل أثناء دراسته الجامعية.",
     "source": "للمراجعة · ديل · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/dell.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg"
   },
   {
     "id": "company-new-13",
@@ -5700,8 +5858,9 @@
     "displayUnit": "م",
     "note": "بدأت في بكين باسم ليجند.",
     "source": "للمراجعة · لينوفو · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/lenovo.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lenovo_(2015).svg"
   },
   {
     "id": "company-new-14",
@@ -5713,8 +5872,9 @@
     "displayUnit": "م",
     "note": "تأسست في تايوان.",
     "source": "للمراجعة · أسوس · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/asus.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:ASUS_Logo.svg"
   },
   {
     "id": "company-new-15",
@@ -5726,8 +5886,9 @@
     "displayUnit": "م",
     "note": "بدأت بتأجير الأقراص بالبريد.",
     "source": "للمراجعة · نتفليكس · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/netflix.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Netflix_2015_logo.svg"
   },
   {
     "id": "company-new-16",
@@ -5739,8 +5900,9 @@
     "displayUnit": "م",
     "note": "استحوذت عليها مايكروسوفت عام 2018.",
     "source": "للمراجعة · غيت هب · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/github.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:GitHub_Invertocat_Logo.svg"
   },
   {
     "id": "company-new-17",
@@ -5752,8 +5914,9 @@
     "displayUnit": "م",
     "note": "أول سياراتها كانت رودستر.",
     "source": "للمراجعة · تسلا · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/tesla.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tesla_Motors.svg"
   },
   {
     "id": "company-new-18",
@@ -5765,8 +5928,9 @@
     "displayUnit": "م",
     "note": "تطوّر صواريخ فالكون.",
     "source": "للمراجعة · سبيس إكس · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/spacex.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg"
   },
   {
     "id": "company-new-19",
@@ -5778,8 +5942,9 @@
     "displayUnit": "م",
     "note": "الشركة المالكة لتيك توك.",
     "source": "للمراجعة · بايت دانس · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/bytedance.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:ByteDance_logo_English.svg"
   },
   {
     "id": "company-new-20",
@@ -5791,8 +5956,9 @@
     "displayUnit": "م",
     "note": "انطلقت من سان فرانسيسكو.",
     "source": "للمراجعة · أوبر · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/uber.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Uber_logo_2018.svg"
   },
   {
     "id": "company-new-21",
@@ -5804,8 +5970,9 @@
     "displayUnit": "م",
     "note": "انطلقت من دبي.",
     "source": "للمراجعة · كريم · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/careem.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Careem_Logo.svg"
   },
   {
     "id": "company-new-22",
@@ -5817,8 +5984,9 @@
     "displayUnit": "م",
     "note": "انطلقت في الرياض.",
     "source": "للمراجعة · جاهز · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/jahez.webp",
+    "imageType": "logo",
+    "imageSource": "https://jahezgroup.com/wp-content/uploads/2025/07/Jahez-Logo-Red-1-scaled.webp"
   },
   {
     "id": "company-new-23",
@@ -5830,8 +5998,9 @@
     "displayUnit": "م",
     "note": "تأسست في شنجن.",
     "source": "للمراجعة · تينسنت · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/tencent.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tencent_logo_2017.svg"
   },
   {
     "id": "company-new-24",
@@ -5843,8 +6012,9 @@
     "displayUnit": "م",
     "note": "تأسست في ستوكهولم.",
     "source": "للمراجعة · سبوتيفاي · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/spotify.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg"
   },
   {
     "id": "company-new-25",
@@ -5856,8 +6026,9 @@
     "displayUnit": "م",
     "note": "كان اسمها الأول أوكشن ويب.",
     "source": "للمراجعة · إيباي · تأسيس الشركة",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/ebay.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:EBay_logo.svg"
   },
   {
     "id": "device-new-1",
@@ -5869,8 +6040,9 @@
     "displayUnit": "م",
     "note": "قدّمتها آبل مع آيفون 7.",
     "source": "للمراجعة · إيربودز · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/airpods.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:AirPods_4_ANC_and_case.jpg"
   },
   {
     "id": "device-new-2",
@@ -5882,8 +6054,9 @@
     "displayUnit": "م",
     "note": "كُشف عنها قبل البيع بعام.",
     "source": "للمراجعة · ساعة آبل · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/apple-watch.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpg"
   },
   {
     "id": "device-new-3",
@@ -5895,8 +6068,9 @@
     "displayUnit": "م",
     "note": "قُدّم داخل ظرف ورقي.",
     "source": "للمراجعة · ماك بوك إير · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/macbook-air.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg"
   },
   {
     "id": "device-new-4",
@@ -5908,8 +6082,9 @@
     "displayUnit": "م",
     "note": "أطلق سلسلة إس.",
     "source": "للمراجعة · سامسونج غالاكسي إس · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/samsung-galaxy-s.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S_2020.png"
   },
   {
     "id": "device-new-5",
@@ -5921,8 +6096,9 @@
     "displayUnit": "م",
     "note": "تميّز بقلم رقمي.",
     "source": "للمراجعة · غالاكسي نوت · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/samsung-galaxy-note.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Note_2020.png"
   },
   {
     "id": "device-new-6",
@@ -5934,8 +6110,9 @@
     "displayUnit": "م",
     "note": "سبقته هواتف نيكسس.",
     "source": "للمراجعة · غوغل بكسل · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/google-pixel.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pixel_wordmark.svg"
   },
   {
     "id": "device-new-7",
@@ -5947,8 +6124,9 @@
     "displayUnit": "م",
     "note": "قارئ كتب بشاشة حبر إلكتروني.",
     "source": "للمراجعة · أمازون كيندل · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/amazon-kindle.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Amazon_Kindle_2024.svg"
   },
   {
     "id": "device-new-8",
@@ -5960,8 +6138,9 @@
     "displayUnit": "م",
     "note": "اشتهر بتصميمه القابل للطي.",
     "source": "للمراجعة · موتورولا رازر V3 · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/motorola-razr-v3.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Motorola_Razr_V3_montage_closed_open.png"
   },
   {
     "id": "device-new-9",
@@ -5973,8 +6152,9 @@
     "displayUnit": "م",
     "note": "يعمل محمولًا أو مع التلفاز.",
     "source": "للمراجعة · نينتندو سويتش · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/nintendo-switch.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_logo.svg"
   },
   {
     "id": "device-new-10",
@@ -5986,8 +6166,9 @@
     "displayUnit": "م",
     "note": "قدّم وحدة تحكم دوال سينس.",
     "source": "للمراجعة · بلايستيشن 5 · أول طرح تجاري",
-    "image": "assets/images/tech.svg",
-    "imageType": "logo"
+    "image": "assets/images/tech/playstation-5.webp",
+    "imageType": "photo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
   },
   {
     "id": "restaurant-new-1",
@@ -5999,8 +6180,9 @@
     "displayUnit": "م",
     "note": "بدأ في جدة باسم بروست.",
     "source": "للمراجعة · البيك · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/al-baik.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Al_Baik_Logo.svg"
   },
   {
     "id": "restaurant-new-2",
@@ -6012,8 +6194,9 @@
     "displayUnit": "م",
     "note": "افتتح أول مطعم له في الرياض.",
     "source": "للمراجعة · هرفي · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/herfy.webp",
+    "imageType": "logo",
+    "imageSource": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D9%81:%D8%B4%D8%B9%D8%A7%D8%B1_%D8%B4%D8%B1%D9%83%D8%A9_%D9%87%D8%B1%D9%81%D9%8A.svg"
   },
   {
     "id": "restaurant-new-3",
@@ -6025,8 +6208,9 @@
     "displayUnit": "م",
     "note": "بدأ في سان برناردينو.",
     "source": "للمراجعة · ماكدونالدز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/mcdonalds.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Golden_Arches.svg"
   },
   {
     "id": "restaurant-new-4",
@@ -6038,8 +6222,9 @@
     "displayUnit": "م",
     "note": "بدأ في ميامي.",
     "source": "للمراجعة · برغر كينغ · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/burger-king.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Burger_King_2020.svg"
   },
   {
     "id": "restaurant-new-5",
@@ -6051,8 +6236,9 @@
     "displayUnit": "م",
     "note": "افتتح ديف توماس أول فرع في أوهايو.",
     "source": "للمراجعة · وينديز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/wendys.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Wendy%27s_full_logo_2012.svg"
   },
   {
     "id": "restaurant-new-6",
@@ -6064,8 +6250,9 @@
     "displayUnit": "م",
     "note": "بدأت في ويتشيتا.",
     "source": "للمراجعة · بيتزا هت · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/pizza-hut.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_(2019).svg"
   },
   {
     "id": "restaurant-new-7",
@@ -6077,8 +6264,9 @@
     "displayUnit": "م",
     "note": "بدأت بمحل اسمه دومينيكس.",
     "source": "للمراجعة · دومينوز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/dominos-pizza.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Domino%27s_2025.svg"
   },
   {
     "id": "restaurant-new-8",
@@ -6090,8 +6278,9 @@
     "displayUnit": "م",
     "note": "بدأ في كونيتيكت.",
     "source": "للمراجعة · صب واي · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/subway.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Subway_2016_logo.svg"
   },
   {
     "id": "restaurant-new-9",
@@ -6103,8 +6292,9 @@
     "displayUnit": "م",
     "note": "افتتح أول متجر في سياتل.",
     "source": "للمراجعة · ستاربكس · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/starbucks.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Starbucks_Corporation_Logo_2011.svg"
   },
   {
     "id": "restaurant-new-10",
@@ -6116,8 +6306,9 @@
     "displayUnit": "م",
     "note": "بدأ في بيفرلي هيلز.",
     "source": "للمراجعة · تشيزكيك فاكتوري · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/cheesecake-factory.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Cheesecake_Factory_(logo,_stacked).svg"
   },
   {
     "id": "restaurant-new-11",
@@ -6129,8 +6320,9 @@
     "displayUnit": "م",
     "note": "بدأ في كارولاينا الشمالية.",
     "source": "للمراجعة · كريسبي كريم · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/krispy-kreme.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Logo.KrispyKreme.svg"
   },
   {
     "id": "restaurant-new-12",
@@ -6142,8 +6334,9 @@
     "displayUnit": "م",
     "note": "افتتح أول متجر في ولاية واشنطن.",
     "source": "للمراجعة · سينابون · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/cinnabon.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cinnabon_logo.svg"
   },
   {
     "id": "restaurant-new-13",
@@ -6155,8 +6348,9 @@
     "displayUnit": "م",
     "note": "انطلق في إنديانا.",
     "source": "للمراجعة · بابا جونز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/papa-johns.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Papa_Johns_logo.svg"
   },
   {
     "id": "restaurant-new-14",
@@ -6168,8 +6362,9 @@
     "displayUnit": "م",
     "note": "بدأ في ميشيغان.",
     "source": "للمراجعة · ليتل سيزرز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/little-caesars.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Little_Caesars_logo.svg"
   },
   {
     "id": "restaurant-new-15",
@@ -6181,8 +6376,9 @@
     "displayUnit": "م",
     "note": "بدأ في لويزيانا.",
     "source": "للمراجعة · بوبايز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/popeyes.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Popeyes_en_letras.png"
   },
   {
     "id": "restaurant-new-16",
@@ -6194,8 +6390,9 @@
     "displayUnit": "م",
     "note": "تطوّر من عربة في حديقة بنيويورك.",
     "source": "للمراجعة · شيك شاك · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/shake-shack.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Shake_Shack_logo.svg"
   },
   {
     "id": "restaurant-new-17",
@@ -6207,8 +6404,9 @@
     "displayUnit": "م",
     "note": "بدأ في فرجينيا.",
     "source": "للمراجعة · فايف غايز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/five-guys.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Five_Guys_logo.svg"
   },
   {
     "id": "restaurant-new-18",
@@ -6220,8 +6418,9 @@
     "displayUnit": "م",
     "note": "افتتح غلين بيل أول مطعم في كاليفورنيا.",
     "source": "للمراجعة · تاكو بيل · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/taco-bell.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Taco_Bell_2023.svg"
   },
   {
     "id": "restaurant-new-19",
@@ -6233,8 +6432,9 @@
     "displayUnit": "م",
     "note": "بدأ في مدينة هاميلتون الكندية.",
     "source": "للمراجعة · تيم هورتنز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/tim-hortons.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tim_Hortons_Logo.svg"
   },
   {
     "id": "restaurant-new-20",
@@ -6246,8 +6446,9 @@
     "displayUnit": "م",
     "note": "بدأ في دنفر.",
     "source": "للمراجعة · تشيبوتلي · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/chipotle.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Chipotle_Mexican_Grill_logo.svg"
   },
   {
     "id": "restaurant-new-21",
@@ -6259,8 +6460,9 @@
     "displayUnit": "م",
     "note": "انطلق في جوهانسبرغ.",
     "source": "للمراجعة · ناندوز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/nandos.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Nandos_logo.svg"
   },
   {
     "id": "restaurant-new-22",
@@ -6272,8 +6474,9 @@
     "displayUnit": "م",
     "note": "افتتح أول مطعم في إنديانا.",
     "source": "للمراجعة · تكساس رودهاوس · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/texas-roadhouse.webp",
+    "imageType": "logo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Texas_Roadhouse.svg"
   },
   {
     "id": "restaurant-new-23",
@@ -6285,8 +6488,9 @@
     "displayUnit": "م",
     "note": "بدأ في دالاس.",
     "source": "للمراجعة · تشيليز · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/chilis.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Chili%27s_Logo.svg"
   },
   {
     "id": "restaurant-new-24",
@@ -6298,8 +6502,9 @@
     "displayUnit": "م",
     "note": "افتتح أول متجر في إلينوي.",
     "source": "للمراجعة · ديري كوين · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/dairy-queen.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dairy_Queen_logo.svg"
   },
   {
     "id": "restaurant-new-25",
@@ -6311,8 +6516,9 @@
     "displayUnit": "م",
     "note": "بدأ في كاليفورنيا.",
     "source": "للمراجعة · إن إن آوت · افتتاح أول فرع",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/in-n-out-burger.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg"
   },
   {
     "id": "product-new-1",
@@ -6324,8 +6530,9 @@
     "displayUnit": "م",
     "note": "قُدّمت لأول مرة في أتلانتا.",
     "source": "للمراجعة · كوكاكولا · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/coca-cola.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Coca-Cola_logo.svg"
   },
   {
     "id": "product-new-2",
@@ -6337,8 +6544,9 @@
     "displayUnit": "م",
     "note": "ظهر في نيويورك.",
     "source": "للمراجعة · أوريو · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/oreo.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Oreologo2001.png"
   },
   {
     "id": "product-new-3",
@@ -6350,8 +6558,9 @@
     "displayUnit": "م",
     "note": "بدأ باسم شوكوليت كريسب.",
     "source": "للمراجعة · كيت كات · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/kit-kat.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_of_the_KitKat.svg"
   },
   {
     "id": "product-new-4",
@@ -6363,8 +6572,9 @@
     "displayUnit": "م",
     "note": "أُنتج أول مرطبان في إيطاليا.",
     "source": "للمراجعة · نوتيلا · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/nutella.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Logo_Nutella.svg"
   },
   {
     "id": "product-new-5",
@@ -6376,8 +6586,9 @@
     "displayUnit": "م",
     "note": "اشتهرت بحبات الشوكولاتة الملوّنة.",
     "source": "للمراجعة · إم آند إمز · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/m-and-ms.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:M%26M%27s_2022.svg"
   },
   {
     "id": "product-new-6",
@@ -6389,8 +6600,9 @@
     "displayUnit": "م",
     "note": "سُمّيت باسم حصان لعائلة مارس.",
     "source": "للمراجعة · سنيكرز · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/snickers.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Snickers_2025.svg"
   },
   {
     "id": "product-new-7",
@@ -6402,8 +6614,9 @@
     "displayUnit": "م",
     "note": "بدأت في بريطانيا.",
     "source": "للمراجعة · تويكس · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/twix.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Twix_brand_logo.png"
   },
   {
     "id": "product-new-8",
@@ -6415,8 +6628,9 @@
     "displayUnit": "م",
     "note": "تحتوي على حبة بندق كاملة.",
     "source": "للمراجعة · فيريرو روشيه · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/ferrero-rocher.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ferrerorocher_brand_logo.png"
   },
   {
     "id": "product-new-9",
@@ -6428,8 +6642,9 @@
     "displayUnit": "م",
     "note": "مشروب بنكهة الليمون.",
     "source": "للمراجعة · سبرايت · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/sprite.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sprite_2026.svg"
   },
   {
     "id": "product-new-10",
@@ -6441,8 +6656,9 @@
     "displayUnit": "م",
     "note": "بدأ طرحه في سويسرا.",
     "source": "للمراجعة · نسكافيه · ظهور المنتج",
-    "image": "assets/images/food.svg",
-    "imageType": "logo"
+    "image": "assets/images/food/nescafe.webp",
+    "imageType": "logo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Nescafe_logo_2014.png"
   },
   {
     "id": "members-new-1",
@@ -10057,8 +10273,9 @@
     "displayUnit": "دقيقة",
     "note": "سنة العرض 1997. المدة حسب فهرس فيغا.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Titanic",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/titanic-1997.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Titanic_%281997_film%29_poster.png (poster, 1997)"
   },
   {
     "id": "gross-24-1",
@@ -10071,8 +10288,9 @@
     "note": "سنة العرض 1997. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Titanic",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/titanic-1997.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Titanic_%281997_film%29_poster.png (poster, 1997)"
   },
   {
     "id": "imdb-24-1",
@@ -10085,8 +10303,9 @@
     "note": "سنة العرض 1997. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Titanic",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/titanic-1997.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Titanic_%281997_film%29_poster.png (poster, 1997)"
   },
   {
     "id": "runtime-24-2",
@@ -10230,8 +10449,9 @@
     "displayUnit": "دقيقة",
     "note": "سنة العرض 2008. المدة حسب فهرس فيغا.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Dark Knight",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-dark-knight-2008.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Dark_Knight_%282008_film%29.jpg (poster, 2008)"
   },
   {
     "id": "gross-24-5",
@@ -10244,8 +10464,9 @@
     "note": "سنة العرض 2008. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Dark Knight",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-dark-knight-2008.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Dark_Knight_%282008_film%29.jpg (poster, 2008)"
   },
   {
     "id": "imdb-24-5",
@@ -10258,8 +10479,9 @@
     "note": "سنة العرض 2008. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · The Dark Knight",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/the-dark-knight-2008.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The_Dark_Knight_%282008_film%29.jpg (poster, 2008)"
   },
   {
     "id": "runtime-24-6",
@@ -10755,8 +10977,9 @@
     "displayUnit": "دقيقة",
     "note": "سنة العرض 2003. المدة حسب فهرس فيغا.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Finding Nemo",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/finding-nemo-2003.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Finding_Nemo.jpg (poster, 2003)"
   },
   {
     "id": "gross-24-17",
@@ -10769,8 +10992,9 @@
     "note": "سنة العرض 2003. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Finding Nemo",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/finding-nemo-2003.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Finding_Nemo.jpg (poster, 2003)"
   },
   {
     "id": "imdb-24-17",
@@ -10783,8 +11007,9 @@
     "note": "سنة العرض 2003. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Finding Nemo",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/finding-nemo-2003.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Finding_Nemo.jpg (poster, 2003)"
   },
   {
     "id": "runtime-24-18",
@@ -10840,8 +11065,9 @@
     "displayUnit": "دقيقة",
     "note": "سنة العرض 2002. المدة حسب فهرس فيغا.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Spider-Man",
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/spider-man-2002.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Spider-Man_%282002_film%29_poster.jpg (poster, 2002)"
   },
   {
     "id": "gross-24-19",
@@ -10854,8 +11080,9 @@
     "note": "سنة العرض 2002. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Spider-Man",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/spider-man-2002.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Spider-Man_%282002_film%29_poster.jpg (poster, 2002)"
   },
   {
     "id": "imdb-24-19",
@@ -10868,8 +11095,9 @@
     "note": "سنة العرض 2002. الرقم أرشيفي وقد تغيّر.",
     "source": "https://github.com/vega/vega-datasets/blob/main/data/movies.json · Spider-Man",
     "approximate": true,
-    "image": "assets/images/movies.svg",
-    "imageType": "logo"
+    "image": "assets/images/movies/spider-man-2002.webp",
+    "imageType": "photo",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Spider-Man_%282002_film%29_poster.jpg (poster, 2002)"
   },
   {
     "id": "runtime-24-20",
@@ -11701,8 +11929,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · SAU",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/saudi-arabia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/sa.png"
   },
   {
     "id": "borders-24-2",
@@ -11714,8 +11943,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ARE",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/united-arab-emirates-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/ae.png"
   },
   {
     "id": "borders-24-3",
@@ -11727,8 +11957,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · KWT",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/kuwait-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/kw.png"
   },
   {
     "id": "borders-24-4",
@@ -11740,8 +11971,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · QAT",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/qatar-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/qa.png"
   },
   {
     "id": "borders-24-5",
@@ -11767,8 +11999,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · BRA",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/brazil-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/br.png"
   },
   {
     "id": "borders-24-7",
@@ -11780,8 +12013,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · TUR",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/turkey-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/tr.png"
   },
   {
     "id": "borders-24-8",
@@ -11793,8 +12027,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · DEU",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/germany-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/de.png"
   },
   {
     "id": "borders-24-9",
@@ -11806,8 +12041,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · ITA",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/italy-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/it.png"
   },
   {
     "id": "borders-24-10",
@@ -11819,8 +12055,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · JPN",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/japan-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/jp.png"
   },
   {
     "id": "borders-24-11",
@@ -11832,8 +12069,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · AUS",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/australia-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/au.png"
   },
   {
     "id": "borders-24-12",
@@ -11859,8 +12097,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · IRQ",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/iraq-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/iq.png"
   },
   {
     "id": "borders-24-14",
@@ -11886,8 +12125,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · MEX",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/mexico-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/mx.png"
   },
   {
     "id": "borders-24-16",
@@ -11899,8 +12139,9 @@
     "displayUnit": "دولة",
     "note": "لا تُحتسب الحدود البحرية أو الجسور.",
     "source": "https://github.com/mledoze/countries/blob/master/countries.json · PAK",
-    "image": "assets/images/geo.svg",
-    "imageType": "logo"
+    "image": "assets/images/geo/pakistan-flag.webp",
+    "imageType": "logo",
+    "imageSource": "https://flagcdn.com/w640/pk.png"
   },
   {
     "id": "borders-24-17",
