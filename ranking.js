@@ -61,15 +61,12 @@ const ranking = (() => {
     scores = scores.sort((a, b) => b.streak - a.streak).slice(0, 20);
     write('ksa-top', scores);
   }
-  function init(bests, labels) {
-    if (!Array.isArray(scores) || !scores.length) {
-      scores = Object.entries(bests)
-        .filter(([, v]) => Number.isInteger(v) && v > 0)
-        .map(([k, streak]) => ({
-          streak,
-          mode: k === 'mix' ? 'عشوائي' : labels[k] || 'مخصص',
-        }));
+  function init() {
+    // Reset once per browser. Personal bests are independent of the board.
+    if (read('ksa-board-reset', 0) !== 1 || !Array.isArray(scores)) {
+      scores = [];
       saveScores();
+      write('ksa-board-reset', 1);
     }
   }
   function finish(streak, mode) {

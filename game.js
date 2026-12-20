@@ -91,7 +91,7 @@ const metrics = {
   seasons: 'عدد المواسم',
 };
 const levels = { normal: 'عادي', hard: 'صعب', easy: 'سهل' };
-const prefs = { seconds: 0, difficulty: 'normal', dark: false, mute: false, bests: {} };
+const prefs = { difficulty: 'normal', dark: false, mute: false, bests: {} };
 try {
   Object.assign(prefs, JSON.parse(localStorage.getItem('ksa-game-v1')));
 } catch {}
@@ -127,6 +127,7 @@ function initCategories(rows) {
   prefs.knownCategories = [...keys];
   prefs.version = 3;
   delete prefs.mode;
+  delete prefs.seconds;
   delete prefs.category;
   for (const k of keys) {
     const button = document.createElement('button');
@@ -162,9 +163,6 @@ function settings() {
   document.documentElement.classList.toggle('dark', prefs.dark);
   toggle('#theme', prefs.dark ? 'الوضع الفاتح' : 'الوضع الداكن', prefs.dark ? 'sun' : 'moon');
   toggle('#sound', prefs.mute ? 'تشغيل الصوت' : 'كتم الصوت', prefs.mute ? 'mute' : 'sound');
-  all('[data-key=seconds] button').forEach((b) =>
-    b.setAttribute('aria-pressed', +b.value === prefs.seconds),
-  );
   $('#hint').textContent = '';
   $('#selectAll').setAttribute('aria-pressed', mode() === 'mix');
   all('[data-key=category] button').forEach((b) =>
@@ -187,7 +185,7 @@ $('#settings').addEventListener('click', (event) => {
       return;
     }
     prefs.selected = [...next];
-  } else if (b.parentElement.dataset.key === 'seconds') prefs.seconds = +b.value;
+  }
   else prefs.difficulty = b.value;
   settings();
   save();
@@ -326,29 +324,7 @@ function draw() {
   return previous;
 }
 let challenge = null,
-  pulse,
-  deadline,
-  expired;
-function startClock() {
-  const bar = $('#clock');
-  const seconds = challenge ? 0 : prefs.seconds;
-  deadline = seconds ? Date.now() + seconds * 1000 : 0;
-  bar.hidden = !seconds;
-  if (!seconds) return;
-  bar.max = seconds;
-  let last = seconds;
-  function tick() {
-    const remaining = Math.max(0, (deadline - Date.now()) / 1000);
-    bar.value = remaining;
-    bar.classList.toggle('urgent', remaining <= 3);
-    const whole = Math.ceil(remaining);
-    if (whole && whole <= 3 && whole !== last) tone(470, 0.035, 0, 0.018);
-    last = whole;
-    if (!whole) answer(0);
-  }
-  pulse = setInterval(tick, 60);
-  tick();
-}
+  pulse;
 function localDay() {
   const d = new Date();
   return [d.getFullYear(), d.getMonth() + 1, d.getDate()].join('-');
@@ -495,9 +471,8 @@ function round() {
   [reference, target] = challenge ? challenge.questions[challenge.answers.length] : draw();
   $('#label').textContent = challenge ? 'الصحيح' : 'السلسلة';
   $('#second').textContent = challenge ? 'السؤال' : 'الأفضل';
-  $('#skip').hidden = !!challenge || skipped || !!prefs.seconds;
+  $('#skip').hidden = !!challenge || skipped;
   $('#badge').textContent = '';
-  startClock();
   $('#score').textContent = score;
   $('#best').textContent = challenge ? challenge.answers.length + 1 + '/10' : best();
   $('#question').textContent =
@@ -548,9 +523,8 @@ function answer(direction) {
     }
   }
   clearInterval(pulse);
-  expired = !!deadline && Date.now() >= deadline;
   phase = 'count';
-  win = !expired && (target.value - reference.value) * direction >= 0;
+  win = (target.value - reference.value) * direction >= 0;
   if (challenge) {
     challenge.answers.push(win);
     score = challenge.answers.filter(Boolean).length;
@@ -603,10 +577,7 @@ function reveal() {
   if (!challenge && !win && score > 0)
     ranking.finish(
       score,
-      selectionName() +
-        ' • ' +
-        levels[prefs.difficulty] +
-        (prefs.seconds ? ' • ' + prefs.seconds + 'ث' : ''),
+      selectionName() + ' • ' + levels[prefs.difficulty],
     );
   $('#next').onclick = next;
 }
@@ -614,7 +585,7 @@ function next() {
   if (phase !== 'revealed') return;
   if (challenge) return challenge.answers.length === 10 ? summary() : round();
   if (win) return round();
-  $('#end h2').textContent = expired ? 'انتهى الوقت!' : 'انتهت السلسلة';
+  $('#end h2').textContent = 'انتهت السلسلة';
   $('#share').lastChild.textContent = ' شارك نتيجتك';
   $('#report').hidden = false;
   $('#again').hidden = false;
@@ -713,7 +684,7 @@ fetch('./data.json', { cache: 'no-cache' })
   .then((rows) => {
     initCategories(rows);
     prepare(rows);
-    ranking.init(prefs.bests, categories);
+    ranking.init();
     $('#trophy').disabled = false;
     $('#daily').disabled = false;
     $('#start').disabled = false;
@@ -763,7 +734,7 @@ $('#statsButton').onclick = () => {
 };
 let skipped = false;
 $('#skip').onclick = () => {
-  if (phase !== 'play' || challenge || skipped || prefs.seconds) return;
+  if (phase !== 'play' || challenge || skipped) return;
   skipped = true;
   round();
 };

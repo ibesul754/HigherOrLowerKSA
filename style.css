@@ -358,7 +358,7 @@ article p,
 }
 .actions button:hover,
 #next:hover {
-  transform: translateY(-2px);
+  border-color: var(--ink);
   outline: 2px solid var(--line);
 }
 #next {
@@ -658,16 +658,6 @@ article h3 {
   display: flex;
   margin: 15px auto 0;
   color: var(--muted);
-}
-#clock {
-  display: block;
-  width: 100%;
-  height: 5px;
-  margin: 0 auto 14px;
-  accent-color: var(--good);
-}
-#clock.urgent {
-  accent-color: var(--bad);
 }
 #result {
   font-size: clamp(48px, 11vw, 78px);

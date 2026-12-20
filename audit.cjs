@@ -88,7 +88,7 @@ async function audit() {
   for (const path of shell) if (path !== './') asset(path);
   for (const [key, total] of Object.entries(totals)) assert(total.items >= 45, key);
   assert(Object.keys(totals).length >= 12);
-  assert(read('service-worker.js').includes("CACHE_NAME = prefix + 'v2.4'"));
+  assert(read('service-worker.js').includes("CACHE_NAME = prefix + 'v2.5'"));
   for (const path of ['config.js', 'ranking.js', 'game.js', 'data.json']) assert(shell.includes(path));
   console.table(totals);
   console.log(data.length, 'items', groups.size, 'groups', pairs.size, 'questions');

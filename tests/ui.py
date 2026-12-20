@@ -31,13 +31,14 @@ def check_ui(browser, width, height):
     watch(p)
     p.goto(url)
     p.wait_for_selector('#start:enabled')
-    p.evaluate("""localStorage.removeItem('ksa-top');localStorage.setItem('ksa-game-v1',JSON.stringify({
-       bests:{mix:37},selected:['gaming','anime','tv','football','history','cars','creators','nostalgia']
+    p.evaluate("""localStorage.removeItem('ksa-board-reset');localStorage.setItem('ksa-top','[{"streak":99}]');localStorage.setItem('ksa-game-v1',JSON.stringify({
+       seconds:10,bests:{mix:37},selected:['gaming','anime','tv','football','history','cars','creators','nostalgia']
     }))""")
     p.reload()
     p.click('#options')
     choices = '[data-key=category] button'
     assert p.evaluate("best()===37 && prefs.selected.length===keys.length")
+    assert p.evaluate("!('seconds' in prefs) && !document.querySelector('#clock,[data-key=seconds]') && localStorage.getItem('ksa-top')==='[]'")
     buttons = p.locator(choices)
     assert set(buttons.evaluate_all('bs=>bs.map(b=>b.value)')) == expected
     for idx,b in enumerate(buttons.all()):
@@ -71,11 +72,12 @@ def check_ui(browser, width, height):
         p.click('#up' if higher == (i < 2) else '#down')
         feedback = p.locator('.pairFeedback').inner_text()
         assert ('سؤال جديد' if i < 2 else '33٪') in feedback, feedback
+    p.wait_for_timeout(2500)
     p.click('#next')
     p.click('#trophy')
     assert p.input_value('#player') == 'مجهول'
-    assert p.locator('#board td').nth(2).inner_text() == '37'
-    assert p.locator('#board tr').count() == 2
+    assert p.locator('#board td').nth(2).inner_text() == '2'
+    assert p.locator('#board tr').count() == 1
     for value, result in [('<b>bad</b>', 'مجهول'), ('ريم', 'ريم'), ('', 'مجهول'), ('سعود','سعود')]:
         p.fill('#player', value)
         p.click('#nickname button')
@@ -89,7 +91,7 @@ def check_ui(browser, width, height):
     p.keyboard.press('Escape')
     p.click('#leaders')
     assert p.locator('#board tr').count()==20
-    assert p.evaluate("JSON.parse(localStorage.getItem('ksa-top')).at(-1).streak===11")
+    assert p.evaluate("JSON.parse(localStorage.getItem('ksa-top')).at(-1).streak===10")
     p.keyboard.press('Escape')
     p.keyboard.press('Escape')
     p.evaluate('navigator.serviceWorker.ready.then(()=>true)')
