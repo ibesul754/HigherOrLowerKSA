@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'higher-lower-' + scope;
-const version = prefix + 'v2.2';
+const version = prefix + 'v2.3';
 const shell = [
   './',
   'index.html',

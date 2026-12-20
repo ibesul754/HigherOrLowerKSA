@@ -64,6 +64,7 @@ const metrics = {
   critic: 'تقييم ميتاكريتيك • PS4',
   subscribers: 'عدد المشتركين',
   release: 'سنة إصدار اللعبة',
+  gameMonth26: 'ترتيب شهر الإصدار في 2026',
   air: 'سنة بداية الأنمي',
   birth: 'سنة ميلاد اللاعب',
   channelYear: 'سنة إنشاء القناة',
@@ -262,7 +263,7 @@ function schedule(deck) {
   const size = Math.ceil(sorted.length * 0.4);
   const stock =
     prefs.difficulty === 'hard'
-      ? sorted.slice(0, size)
+      ? sorted.filter((pair) => pair.gap > 0).slice(0, size)
       : prefs.difficulty === 'easy'
         ? sorted.slice(-size)
         : sorted;
@@ -451,6 +452,7 @@ function watermark(card, item) {
   image.src = item.image;
   layer.append(image);
 }
+const monthNames = 'يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر'.split(' ');
 function number(el, value, item) {
   const digits = document.createElement('bdi');
   digits.dir = 'ltr';
@@ -458,6 +460,9 @@ function number(el, value, item) {
   el.classList.toggle('large', item.value >= 10000);
   const unit = document.createElement('span');
   unit.textContent = item.displayUnit === 'مواسم' && value > 10 ? 'موسمًا' : item.displayUnit;
+  if (item.metricGroup === 'gameMonth26') {
+    unit.textContent = value ? monthNames[value - 1] : '';
+  }
   unit.classList.toggle('year-unit', item.displayUnit === 'م');
   el.replaceChildren(digits, unit);
   if (item.approximate) {
